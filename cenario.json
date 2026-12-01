@@ -1,7 +1,129 @@
 {
  "versao": 2,
- "geradoEm": "2026-11-30T23:30:05.772Z",
+ "geradoEm": "2026-12-01T06:23:52.989Z",
  "fontes": {
+  "ipcaMes": {
+   "v": 0.14,
+   "ref": "2026-10",
+   "hist": [
+    [
+     "2025-10",
+     0.09
+    ],
+    [
+     "2025-11",
+     0.18
+    ],
+    [
+     "2025-12",
+     0.33
+    ],
+    [
+     "2026-01",
+     0.33
+    ],
+    [
+     "2026-02",
+     0.7
+    ],
+    [
+     "2026-03",
+     0.88
+    ],
+    [
+     "2026-04",
+     0.67
+    ],
+    [
+     "2026-05",
+     0.58
+    ],
+    [
+     "2026-06",
+     0.16
+    ],
+    [
+     "2026-07",
+     0.07
+    ],
+    [
+     "2026-08",
+     -0.32
+    ],
+    [
+     "2026-09",
+     0.82
+    ],
+    [
+     "2026-10",
+     0.14
+    ]
+   ],
+   "at": "2026-12-01T06:23:52.989Z",
+   "fonte": "IBGE via Banco Central · SGS 433",
+   "url": "https://www.ibge.gov.br/explica/inflacao.php"
+  },
+  "ipca12": {
+   "v": 4.63,
+   "ref": "2026-10",
+   "hist": [
+    [
+     "2025-10",
+     4.68
+    ],
+    [
+     "2025-11",
+     4.46
+    ],
+    [
+     "2025-12",
+     4.26
+    ],
+    [
+     "2026-01",
+     4.44
+    ],
+    [
+     "2026-02",
+     3.81
+    ],
+    [
+     "2026-03",
+     4.14
+    ],
+    [
+     "2026-04",
+     4.39
+    ],
+    [
+     "2026-05",
+     4.72
+    ],
+    [
+     "2026-06",
+     4.64
+    ],
+    [
+     "2026-07",
+     4.44
+    ],
+    [
+     "2026-08",
+     4.22
+    ],
+    [
+     "2026-09",
+     4.58
+    ],
+    [
+     "2026-10",
+     4.63
+    ]
+   ],
+   "at": "2026-12-01T06:23:52.989Z",
+   "fonte": "IBGE via Banco Central · SGS 13522",
+   "url": "https://www.ibge.gov.br/explica/inflacao.php"
+  },
   "cdi": {
    "v": 13.65,
    "ref": "2026-11-27",
@@ -87,234 +209,19 @@
      13.65
     ]
    ],
-   "at": "2026-11-30T23:30:05.772Z",
+   "at": "2026-12-01T06:23:52.989Z",
    "fonte": "Banco Central · SGS 4389",
    "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicotaxasjuros"
   },
-  "ipca12": {
-   "v": 4.63,
-   "ref": "2026-10",
-   "hist": [
-    [
-     "2025-10",
-     4.68
-    ],
-    [
-     "2025-11",
-     4.46
-    ],
-    [
-     "2025-12",
-     4.26
-    ],
-    [
-     "2026-01",
-     4.44
-    ],
-    [
-     "2026-02",
-     3.81
-    ],
-    [
-     "2026-03",
-     4.14
-    ],
-    [
-     "2026-04",
-     4.39
-    ],
-    [
-     "2026-05",
-     4.72
-    ],
-    [
-     "2026-06",
-     4.64
-    ],
-    [
-     "2026-07",
-     4.44
-    ],
-    [
-     "2026-08",
-     4.22
-    ],
-    [
-     "2026-09",
-     4.58
-    ],
-    [
-     "2026-10",
-     4.63
-    ]
-   ],
-   "at": "2026-11-30T23:30:05.772Z",
-   "fonte": "IBGE via Banco Central · SGS 13522",
-   "url": "https://www.ibge.gov.br/explica/inflacao.php"
-  },
-  "ipcaMes": {
-   "v": 0.14,
-   "ref": "2026-10",
-   "hist": [
-    [
-     "2025-10",
-     0.09
-    ],
-    [
-     "2025-11",
-     0.18
-    ],
-    [
-     "2025-12",
-     0.33
-    ],
-    [
-     "2026-01",
-     0.33
-    ],
-    [
-     "2026-02",
-     0.7
-    ],
-    [
-     "2026-03",
-     0.88
-    ],
-    [
-     "2026-04",
-     0.67
-    ],
-    [
-     "2026-05",
-     0.58
-    ],
-    [
-     "2026-06",
-     0.16
-    ],
-    [
-     "2026-07",
-     0.07
-    ],
-    [
-     "2026-08",
-     -0.32
-    ],
-    [
-     "2026-09",
-     0.82
-    ],
-    [
-     "2026-10",
-     0.14
-    ]
-   ],
-   "at": "2026-11-30T23:30:05.772Z",
-   "fonte": "IBGE via Banco Central · SGS 433",
-   "url": "https://www.ibge.gov.br/explica/inflacao.php"
-  },
-  "dolarBcb": {
-   "v": 5.5501,
-   "ref": "2026-11-30",
-   "hist": [
-    [
-     "2026-10-30",
-     5.4212
-    ],
-    [
-     "2026-11-03",
-     5.4935
-    ],
-    [
-     "2026-11-04",
-     5.4778
-    ],
-    [
-     "2026-11-05",
-     5.4621
-    ],
-    [
-     "2026-11-06",
-     5.5013
-    ],
-    [
-     "2026-11-09",
-     5.5146
-    ],
-    [
-     "2026-11-10",
-     5.584
-    ],
-    [
-     "2026-11-11",
-     5.5606
-    ],
-    [
-     "2026-11-12",
-     5.6143
-    ],
-    [
-     "2026-11-13",
-     5.6518
-    ],
-    [
-     "2026-11-16",
-     5.7324
-    ],
-    [
-     "2026-11-17",
-     5.7851
-    ],
-    [
-     "2026-11-18",
-     5.8102
-    ],
-    [
-     "2026-11-19",
-     5.8889
-    ],
-    [
-     "2026-11-23",
-     5.9708
-    ],
-    [
-     "2026-11-24",
-     5.8573
-    ],
-    [
-     "2026-11-25",
-     5.8825
-    ],
-    [
-     "2026-11-26",
-     5.7446
-    ],
-    [
-     "2026-11-27",
-     5.543
-    ],
-    [
-     "2026-11-30",
-     5.5501
-    ]
-   ],
-   "at": "2026-11-30T23:30:05.772Z",
-   "fonte": "Banco Central · SGS 1",
-   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
-  },
   "selic": {
    "v": 13.75,
-   "ref": "2026-11-30",
+   "ref": "2026-12-01",
    "vigenteDesde": "2026-09-17",
    "ant": {
     "v": 14,
     "ref": "2026-09-16"
    },
    "hist": [
-    [
-     "2026-11-01",
-     13.75
-    ],
     [
      "2026-11-02",
      13.75
@@ -430,11 +337,104 @@
     [
      "2026-11-30",
      13.75
+    ],
+    [
+     "2026-12-01",
+     13.75
     ]
    ],
-   "at": "2026-11-30T23:30:05.772Z",
+   "at": "2026-12-01T06:23:52.989Z",
    "fonte": "Banco Central · SGS 432",
    "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  "dolarBcb": {
+   "v": 5.5501,
+   "ref": "2026-11-30",
+   "hist": [
+    [
+     "2026-10-30",
+     5.4212
+    ],
+    [
+     "2026-11-03",
+     5.4935
+    ],
+    [
+     "2026-11-04",
+     5.4778
+    ],
+    [
+     "2026-11-05",
+     5.4621
+    ],
+    [
+     "2026-11-06",
+     5.5013
+    ],
+    [
+     "2026-11-09",
+     5.5146
+    ],
+    [
+     "2026-11-10",
+     5.584
+    ],
+    [
+     "2026-11-11",
+     5.5606
+    ],
+    [
+     "2026-11-12",
+     5.6143
+    ],
+    [
+     "2026-11-13",
+     5.6518
+    ],
+    [
+     "2026-11-16",
+     5.7324
+    ],
+    [
+     "2026-11-17",
+     5.7851
+    ],
+    [
+     "2026-11-18",
+     5.8102
+    ],
+    [
+     "2026-11-19",
+     5.8889
+    ],
+    [
+     "2026-11-23",
+     5.9708
+    ],
+    [
+     "2026-11-24",
+     5.8573
+    ],
+    [
+     "2026-11-25",
+     5.8825
+    ],
+    [
+     "2026-11-26",
+     5.7446
+    ],
+    [
+     "2026-11-27",
+     5.543
+    ],
+    [
+     "2026-11-30",
+     5.5501
+    ]
+   ],
+   "at": "2026-12-01T06:23:52.989Z",
+   "fonte": "Banco Central · SGS 1",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
   },
   "focusSelic": {
    "v": 13.75,
@@ -448,7 +448,7 @@
     "v": 13
    },
    "ano": 2026,
-   "at": "2026-11-30T23:30:05.772Z",
+   "at": "2026-12-01T06:23:52.989Z",
    "fonte": "Banco Central · Boletim Focus",
    "url": "https://www.bcb.gov.br/publicacoes/focus"
   },
@@ -464,75 +464,75 @@
     "v": 5.1885
    },
    "ano": 2026,
-   "at": "2026-11-30T23:30:05.772Z",
+   "at": "2026-12-01T06:23:52.989Z",
    "fonte": "Banco Central · Boletim Focus",
    "url": "https://www.bcb.gov.br/publicacoes/focus"
   }
  },
  "estado": {
-  "cdi": {
+  "ipcaMes": {
    "ok": true,
-   "em": "2026-11-30T23:30:05.772Z",
-   "ms": 692
+   "em": "2026-12-01T06:23:52.989Z",
+   "ms": 629
   },
   "ipca12": {
    "ok": true,
-   "em": "2026-11-30T23:30:05.772Z",
-   "ms": 715
+   "em": "2026-12-01T06:23:52.989Z",
+   "ms": 629
   },
-  "ipcaMes": {
+  "cdi": {
    "ok": true,
-   "em": "2026-11-30T23:30:05.772Z",
-   "ms": 737
-  },
-  "dolarBcb": {
-   "ok": true,
-   "em": "2026-11-30T23:30:05.772Z",
-   "ms": 741
+   "em": "2026-12-01T06:23:52.989Z",
+   "ms": 635
   },
   "selic": {
    "ok": true,
-   "em": "2026-11-30T23:30:05.772Z",
-   "ms": 946
+   "em": "2026-12-01T06:23:52.989Z",
+   "ms": 676
+  },
+  "dolarBcb": {
+   "ok": true,
+   "em": "2026-12-01T06:23:52.989Z",
+   "ms": 730
   },
   "focusSelic": {
    "ok": true,
-   "em": "2026-11-30T23:30:05.772Z",
-   "ms": 849
+   "em": "2026-12-01T06:23:52.989Z",
+   "ms": 832
   },
   "focusIpca": {
    "ok": true,
-   "em": "2026-11-30T23:30:05.772Z",
-   "ms": 926
+   "em": "2026-12-01T06:23:52.989Z",
+   "ms": 838
   },
   "dolar": {
    "ok": false,
-   "em": "2026-11-30T23:30:05.772Z",
+   "em": "2026-12-01T06:23:52.989Z",
    "erro": "HTTP 429 (2 tentativas)",
-   "ms": 5447
+   "ms": 5403
   },
   "mercado.ibov": {
    "ok": true,
-   "em": "2026-11-30T23:30:05.772Z"
+   "em": "2026-12-01T06:23:52.989Z"
   },
   "mercado.ifix": {
    "ok": true,
-   "em": "2026-11-30T23:30:05.772Z"
+   "em": "2026-12-01T06:23:52.989Z"
   },
   "noticias.g1 Economia": {
    "ok": true,
-   "em": "2026-11-30T23:30:05.772Z",
+   "em": "2026-12-01T06:23:52.989Z",
    "itens": 100
   },
   "noticias.InfoMoney": {
    "ok": true,
-   "em": "2026-11-30T23:30:05.772Z",
+   "em": "2026-12-01T06:23:52.989Z",
    "itens": 10
   },
   "noticias.Google Notícias": {
-   "ok": true,
-   "em": "2026-11-30T23:30:05.772Z",
-   "itens": 100
+   "ok": false,
+   "em": "2026-12-01T06:23:52.989Z",
+   "erro": "HTTP 429"
   }
  },
  "mercado": {
@@ -541,7 +541,7 @@
    "ref": "2026-11-30",
    "cot": 1796073600000,
    "var": 1.0053802110175454,
-   "at": "2026-11-30T23:30:05.772Z",
+   "at": "2026-12-01T06:23:52.989Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://finance.yahoo.com/quote/%5EBVSP"
   },
@@ -550,12 +550,26 @@
    "ref": "2026-11-30",
    "cot": 1796073600000,
    "var": null,
-   "at": "2026-11-30T23:30:05.772Z",
+   "at": "2026-12-01T06:23:52.989Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://www.b3.com.br/pt_br/market-data-e-indices/indices/indices-de-segmentos-e-setoriais/indice-de-fundos-de-investimentos-imobiliarios-ifix.htm"
   }
  },
  "noticias": [
+  {
+   "titulo": "Bolsa Família 2026: veja calendário de pagamentos em dezembro",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/01/bolsa-familia-2026-veja-calendario-de-pagamentos-em-dezembro.ghtml",
+   "fonte": "g1 Economia",
+   "ts": 1796094000000,
+   "resumo": "Governo antecipa pagamento do Bolsa Família A Caixa Econômica Federal inicia os pagamentos de dezembro do Bolsa Família no dia 10. Os primeiros a receber serão os beneficiários com Número de Identificação Social (NIS) com final 1. 📱Baixe…"
+  },
+  {
+   "titulo": "FII VGHF11 dispara 4% na Bolsa e confirma dividendos de dezembro; veja valor",
+   "url": "https://www.infomoney.com.br/onde-investir/fii-vghf11-dispara-4-na-bolsa-e-confirma-dividendos-de-dezembro-veja-valor/",
+   "fonte": "InfoMoney",
+   "ts": 1796083180000,
+   "resumo": "Os rendimentos distribuídos por fundos imobiliários são isentos de Imposto de Renda para pessoas físicas."
+  },
   {
    "titulo": "A disputa em torno da política fiscal do governo Lula IV",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNVpXVGV6c1pPb2hidTRUd1d1SkI3dm9NclJZcTM5Sm5Dc3J4V3pPUHJxUEVDNUtiYUJGZFMyQzJ0cHJQdkszREloWnllYWM2dTdGWWhiVHhsaW1hc2E0d0tYR3BvVFZ1OU42SHM0SzctUUU5SGdOMVFsVndOR3lWUzFsUEpEdVhMaXpLQ3lfa1lSd3ZsaV9aM0JFNEVXMkZsNWc?oc=5",
@@ -788,18 +802,6 @@
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVEZ0bDlmR0wySWNpcEdwa1VuTHM2MjF3WEY1NXRiTFU2cTZMRVJHNk5EZVRvcnk5OVJ3amhleHhzdmtkTGI5T1ZGNVdoSjFySkNnTUFLSk96SC1KYUZKbmFWUHZZbzEwc05CWGcyTUY2T1VneFJOSHhFaHVnbUZuMU40WU1abFpsSWprenpJdENXX2lSQTFmRnFDaVBkeHN3b3lBaE1HV3ZaaXE0VFVxUXlmWjMwcGo1eDIyVlVXN3pITmVpQkJZcWtnT3VFVUhSYmNMVDd4RHFURFpXX2I5QUZSdVNHLVNEQW5JWFl5VnrSAf8BQVVfeXFMTk52U1BtZEJLekoxU2hTMXQ1aE1VTjE1Y2RTQWJBQnhJdjU2Y2JSWjdselZfTEZmbTFfTlJsRGxPMGlpWUVIOERMQTlGMk9EVVBTUmQ0dGdNVjJEMm5JQmVFcTJzR3pXWTZDNHdlM2QtUXpraDhKWEg5VndxeHhYTGR1UE5OTlpwS25kSVdja0paUm44a2NsU0steEtxRmNUeEx4aTFKdlRJX2JKb05EUHZqU1dHQ2R2OWlIdU0tNU1uS3VLNlhFMS1DRU1FeF9XZkJFXzIwM3JQSmF2Tm9JTUNDOU5UTTBobDVJbmplekREUVBrU1FwTHJncGtpbWs4?oc=5",
    "fonte": "Valor Econômico",
    "ts": 1796069424000
-  },
-  {
-   "titulo": "Boletim Focus: projeção de inflação de 2026 sobe a 5,17%; Selic em 13,75%",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5SXB3VklVLU1YRzJLTEpkTmZEVi1aN1FFWmlvMkpLdFB3T294UXp6RVFhRnc3S2F0ZG9yUjVNTWdGN2YwZkhGd1Yzc3VoUmcxX1JGTC1RR3V6ZGpaN1VYOUJPa2hFWFdpOTQ4NXRkNmJkUQ?oc=5",
-   "fonte": "Safra",
-   "ts": 1796068557000
-  },
-  {
-   "titulo": "Trabuco na Fazenda: banqueiro defende nova reforma da Previdência e mais austeridade fiscal",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNmZKRy1JYmM0ZklvNVRZaG40MFhXWkpuZ1Z3VDQtWU5GMFR3NVZOUFZTZlpnc0wzN2ViXzNfcHdoUk9COHlQQnV6MUdxZ0ZMLV9kMW5vdEx3X05ESVVERlZEaUN2NTlEVXJ3dnprSHNsSS1HYVZ0X2tQZXhUYTM3STgyMEdJdHVIaFVrVEt2YmFfOWVNV3RCUEZVX1o1ZFZ0ZmV6a3ZWRExLS2lTX2dUc2lFZzVZc0dUbzdBaW5ZN3ZQTFU?oc=5",
-   "fonte": "CSP-Conlutas",
-   "ts": 1796068415000
   }
  ]
 }
