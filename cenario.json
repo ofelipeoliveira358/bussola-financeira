@@ -1,6 +1,6 @@
 {
  "versao": 2,
- "geradoEm": "2026-12-08T04:46:20.267Z",
+ "geradoEm": "2026-12-08T07:09:41.671Z",
  "fontes": {
   "cdi": {
    "v": 13.65,
@@ -87,191 +87,9 @@
      13.65
     ]
    ],
-   "at": "2026-12-08T04:46:20.267Z",
+   "at": "2026-12-08T07:09:41.671Z",
    "fonte": "Banco Central · SGS 4389",
    "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicotaxasjuros"
-  },
-  "dolarBcb": {
-   "v": 5.6706,
-   "ref": "2026-12-07",
-   "hist": [
-    [
-     "2026-11-09",
-     5.5146
-    ],
-    [
-     "2026-11-10",
-     5.584
-    ],
-    [
-     "2026-11-11",
-     5.5606
-    ],
-    [
-     "2026-11-12",
-     5.6143
-    ],
-    [
-     "2026-11-13",
-     5.6518
-    ],
-    [
-     "2026-11-16",
-     5.7324
-    ],
-    [
-     "2026-11-17",
-     5.7851
-    ],
-    [
-     "2026-11-18",
-     5.8102
-    ],
-    [
-     "2026-11-19",
-     5.8889
-    ],
-    [
-     "2026-11-23",
-     5.9708
-    ],
-    [
-     "2026-11-24",
-     5.8573
-    ],
-    [
-     "2026-11-25",
-     5.8825
-    ],
-    [
-     "2026-11-26",
-     5.7446
-    ],
-    [
-     "2026-11-27",
-     5.543
-    ],
-    [
-     "2026-11-30",
-     5.5501
-    ],
-    [
-     "2026-12-01",
-     5.5686
-    ],
-    [
-     "2026-12-02",
-     5.5912
-    ],
-    [
-     "2026-12-03",
-     5.6065
-    ],
-    [
-     "2026-12-04",
-     5.6934
-    ],
-    [
-     "2026-12-07",
-     5.6706
-    ]
-   ],
-   "at": "2026-12-08T04:46:20.267Z",
-   "fonte": "Banco Central · SGS 1",
-   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
-  },
-  "focusSelic": {
-   "v": 13.75,
-   "ref": "2026-12-04",
-   "ant": {
-    "v": 13.75,
-    "ref": "2026-11-27"
-   },
-   "prox": {
-    "ano": 2027,
-    "v": 13
-   },
-   "ano": 2026,
-   "at": "2026-12-08T04:46:20.267Z",
-   "fonte": "Banco Central · Boletim Focus",
-   "url": "https://www.bcb.gov.br/publicacoes/focus"
-  },
-  "focusIpca": {
-   "v": 5.1822,
-   "ref": "2026-12-04",
-   "ant": {
-    "v": 5.1715,
-    "ref": "2026-11-27"
-   },
-   "prox": {
-    "ano": 2027,
-    "v": 5.316
-   },
-   "ano": 2026,
-   "at": "2026-12-08T04:46:20.267Z",
-   "fonte": "Banco Central · Boletim Focus",
-   "url": "https://www.bcb.gov.br/publicacoes/focus"
-  },
-  "ipcaMes": {
-   "v": 0.14,
-   "ref": "2026-10",
-   "hist": [
-    [
-     "2025-10",
-     0.09
-    ],
-    [
-     "2025-11",
-     0.18
-    ],
-    [
-     "2025-12",
-     0.33
-    ],
-    [
-     "2026-01",
-     0.33
-    ],
-    [
-     "2026-02",
-     0.7
-    ],
-    [
-     "2026-03",
-     0.88
-    ],
-    [
-     "2026-04",
-     0.67
-    ],
-    [
-     "2026-05",
-     0.58
-    ],
-    [
-     "2026-06",
-     0.16
-    ],
-    [
-     "2026-07",
-     0.07
-    ],
-    [
-     "2026-08",
-     -0.32
-    ],
-    [
-     "2026-09",
-     0.82
-    ],
-    [
-     "2026-10",
-     0.14
-    ]
-   ],
-   "at": "2026-12-08T04:46:20.267Z",
-   "fonte": "IBGE via Banco Central · SGS 433",
-   "url": "https://www.ibge.gov.br/explica/inflacao.php"
   },
   "ipca12": {
    "v": 4.63,
@@ -330,7 +148,7 @@
      4.63
     ]
    ],
-   "at": "2026-12-08T04:46:20.267Z",
+   "at": "2026-12-08T07:09:41.671Z",
    "fonte": "IBGE via Banco Central · SGS 13522",
    "url": "https://www.ibge.gov.br/explica/inflacao.php"
   },
@@ -464,74 +282,256 @@
      13.75
     ]
    ],
-   "at": "2026-12-08T04:46:20.267Z",
+   "at": "2026-12-08T07:09:41.671Z",
    "fonte": "Banco Central · SGS 432",
    "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  "ipcaMes": {
+   "v": 0.14,
+   "ref": "2026-10",
+   "hist": [
+    [
+     "2025-10",
+     0.09
+    ],
+    [
+     "2025-11",
+     0.18
+    ],
+    [
+     "2025-12",
+     0.33
+    ],
+    [
+     "2026-01",
+     0.33
+    ],
+    [
+     "2026-02",
+     0.7
+    ],
+    [
+     "2026-03",
+     0.88
+    ],
+    [
+     "2026-04",
+     0.67
+    ],
+    [
+     "2026-05",
+     0.58
+    ],
+    [
+     "2026-06",
+     0.16
+    ],
+    [
+     "2026-07",
+     0.07
+    ],
+    [
+     "2026-08",
+     -0.32
+    ],
+    [
+     "2026-09",
+     0.82
+    ],
+    [
+     "2026-10",
+     0.14
+    ]
+   ],
+   "at": "2026-12-08T07:09:41.671Z",
+   "fonte": "IBGE via Banco Central · SGS 433",
+   "url": "https://www.ibge.gov.br/explica/inflacao.php"
+  },
+  "dolarBcb": {
+   "v": 5.6706,
+   "ref": "2026-12-07",
+   "hist": [
+    [
+     "2026-11-09",
+     5.5146
+    ],
+    [
+     "2026-11-10",
+     5.584
+    ],
+    [
+     "2026-11-11",
+     5.5606
+    ],
+    [
+     "2026-11-12",
+     5.6143
+    ],
+    [
+     "2026-11-13",
+     5.6518
+    ],
+    [
+     "2026-11-16",
+     5.7324
+    ],
+    [
+     "2026-11-17",
+     5.7851
+    ],
+    [
+     "2026-11-18",
+     5.8102
+    ],
+    [
+     "2026-11-19",
+     5.8889
+    ],
+    [
+     "2026-11-23",
+     5.9708
+    ],
+    [
+     "2026-11-24",
+     5.8573
+    ],
+    [
+     "2026-11-25",
+     5.8825
+    ],
+    [
+     "2026-11-26",
+     5.7446
+    ],
+    [
+     "2026-11-27",
+     5.543
+    ],
+    [
+     "2026-11-30",
+     5.5501
+    ],
+    [
+     "2026-12-01",
+     5.5686
+    ],
+    [
+     "2026-12-02",
+     5.5912
+    ],
+    [
+     "2026-12-03",
+     5.6065
+    ],
+    [
+     "2026-12-04",
+     5.6934
+    ],
+    [
+     "2026-12-07",
+     5.6706
+    ]
+   ],
+   "at": "2026-12-08T07:09:41.671Z",
+   "fonte": "Banco Central · SGS 1",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
+  },
+  "focusIpca": {
+   "v": 5.1822,
+   "ref": "2026-12-04",
+   "ant": {
+    "v": 5.1715,
+    "ref": "2026-11-27"
+   },
+   "prox": {
+    "ano": 2027,
+    "v": 5.316
+   },
+   "ano": 2026,
+   "at": "2026-12-08T07:09:41.671Z",
+   "fonte": "Banco Central · Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  "focusSelic": {
+   "v": 13.75,
+   "ref": "2026-12-04",
+   "ant": {
+    "v": 13.75,
+    "ref": "2026-11-27"
+   },
+   "prox": {
+    "ano": 2027,
+    "v": 13
+   },
+   "ano": 2026,
+   "at": "2026-12-08T07:09:41.671Z",
+   "fonte": "Banco Central · Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
   }
  },
  "estado": {
   "cdi": {
    "ok": true,
-   "em": "2026-12-08T04:46:20.267Z",
-   "ms": 274
-  },
-  "dolarBcb": {
-   "ok": true,
-   "em": "2026-12-08T04:46:20.267Z",
-   "ms": 353
-  },
-  "focusSelic": {
-   "ok": true,
-   "em": "2026-12-08T04:46:20.267Z",
-   "ms": 421
-  },
-  "focusIpca": {
-   "ok": true,
-   "em": "2026-12-08T04:46:20.267Z",
-   "ms": 510
-  },
-  "ipcaMes": {
-   "ok": true,
-   "em": "2026-12-08T04:46:20.267Z",
-   "ms": 606
+   "em": "2026-12-08T07:09:41.671Z",
+   "ms": 334
   },
   "ipca12": {
    "ok": true,
-   "em": "2026-12-08T04:46:20.267Z",
-   "ms": 609
+   "em": "2026-12-08T07:09:41.671Z",
+   "ms": 632
   },
   "selic": {
    "ok": true,
-   "em": "2026-12-08T04:46:20.267Z",
-   "ms": 683
+   "em": "2026-12-08T07:09:41.671Z",
+   "ms": 692
+  },
+  "ipcaMes": {
+   "ok": true,
+   "em": "2026-12-08T07:09:41.671Z",
+   "ms": 682
+  },
+  "dolarBcb": {
+   "ok": true,
+   "em": "2026-12-08T07:09:41.671Z",
+   "ms": 753
+  },
+  "focusIpca": {
+   "ok": true,
+   "em": "2026-12-08T07:09:41.671Z",
+   "ms": 848
+  },
+  "focusSelic": {
+   "ok": true,
+   "em": "2026-12-08T07:09:41.671Z",
+   "ms": 847
   },
   "dolar": {
    "ok": false,
-   "em": "2026-12-08T04:46:20.267Z",
+   "em": "2026-12-08T07:09:41.671Z",
    "erro": "HTTP 429 (2 tentativas)",
-   "ms": 5361
+   "ms": 5397
   },
   "mercado.ibov": {
    "ok": true,
-   "em": "2026-12-08T04:46:20.267Z"
+   "em": "2026-12-08T07:09:41.671Z"
   },
   "mercado.ifix": {
    "ok": true,
-   "em": "2026-12-08T04:46:20.267Z"
+   "em": "2026-12-08T07:09:41.671Z"
   },
   "noticias.g1 Economia": {
    "ok": true,
-   "em": "2026-12-08T04:46:20.267Z",
+   "em": "2026-12-08T07:09:41.671Z",
    "itens": 100
   },
   "noticias.InfoMoney": {
    "ok": true,
-   "em": "2026-12-08T04:46:20.267Z",
+   "em": "2026-12-08T07:09:41.671Z",
    "itens": 10
   },
   "noticias.Google Notícias": {
    "ok": true,
-   "em": "2026-12-08T04:46:20.267Z",
+   "em": "2026-12-08T07:09:41.671Z",
    "itens": 100
   }
  },
@@ -541,7 +541,7 @@
    "ref": "2026-12-07",
    "cot": 1796678280000,
    "var": -0.8328508089379577,
-   "at": "2026-12-08T04:46:20.267Z",
+   "at": "2026-12-08T07:09:41.671Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://finance.yahoo.com/quote/%5EBVSP"
   },
@@ -550,12 +550,31 @@
    "ref": "2026-12-07",
    "cot": 1796678280000,
    "var": null,
-   "at": "2026-12-08T04:46:20.267Z",
+   "at": "2026-12-08T07:09:41.671Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://www.b3.com.br/pt_br/market-data-e-indices/indices/indices-de-segmentos-e-setoriais/indice-de-fundos-de-investimentos-imobiliarios-ifix.htm"
   }
  },
  "noticias": [
+  {
+   "titulo": "Como o plano fiscal compra tempo para Trabuco, o adiamento da indicação de Lula ao STF e os melhores livros de não ficção de 2026",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNbmdJekdLSVlWMFZ0cVkzY0JyUGhoYW5rMl9EaUd1bEhpdlhaRm51WFpPS0F2S1JVMnowa2FYMU9keHFlZ0xFVEZFb2xabDZMMjd4YkxVRkhaT0dpeUgzRVhCcDJOTzlNdllBaEZSYXZUYUsta0lrNXhldmx3Y0RERUNHSlZBT0VjdnRIV3c0ZEtrZmhydWF5WHk0UFdnaGpNVlhvalhhMUQ0cmhlcFItZHlsTndQX0hmZDBPc2ZUSVVQUy0zRmxGQ1h3QmE0YmVFUjZCcXNHeXZ5MGlWdG5uUHdrXzE5cW9xek5Za3FWWDF5TTNIX3pTQzROV2FqcXd2UkVwbk15ZWNyc1d2clNxeEdHOG90Tjk5cEEzRnBfVEZRLXM4bkHSAbQCQVVfeXFMT0EtT1hFY2JxR1JDYThqU3Y2WXVSbmpLNWJ0WmdZQ0RpZXVkX0p3Q0RabHFBNWlSd0hVOV9HeTZseHNnSDJKcGN3RE9fUS1SUFhrS2NuWTA3Q0F0endBU2Q4MV9OSWo2elZVZjZEWTZ3WllwZlBpS1JpSkV4clI3Q0d4TU52NnVVXzVINjJUbEdOYXNqTTRZUWV6b2JoRklCTTFXaXlzQTl4VkJlanFPU2d4ejU3M2ZfUVJ4SlpnR3pWSVhPRzhoeUtSRldhUk9ERl9iUmxmLUJPR2d6TTJvODc5NGE4UzY2SG1SVUs0NktNSDdRdXBOSnE3RXAxZmZuOVZYV1FaTWNHeGkwUzNYVGRqcHZYTkRlNzFyMFNRRldNMG1BVUQtcEN5bDNOeGU3VENtMVY?oc=5",
+   "fonte": "O GLOBO",
+   "ts": 1796711400000
+  },
+  {
+   "titulo": "Governo Lula propõe imposto de 5% sobre a receita de big techs que atuam no Brasil",
+   "url": "https://g1.globo.com/politica/noticia/2026/12/08/governo-lula-propoe-imposto-de-5percent-sobre-a-receita-de-big-techs-que-atuam-no-brasil.ghtml",
+   "fonte": "g1 Economia",
+   "ts": 1796706000000,
+   "resumo": "Da esquerda para a direita: o líder do governo Lula na Câmara, Paulo Pimenta, o ministro do Planejamento, Bruno Moretti, e o ministro da Fazenda, Dario Durigan. Gabriela Pires/MPO O líder do governo na Câmara, Paulo Pimenta (PT-RS),…"
+  },
+  {
+   "titulo": "Crédito subsidiado do governo Lula afeta taxa Selic e inflação",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYV9kUkVfRFhvT3pYZzZhWGNJR2JXX0todU1JQ3R4WlNPdEk4eEdRV1NpemxVaTN3NGxmY2c4UzVxRTlqZUhJSEJlNHlYQkJ5QTRJcTgwY0lLQy1DU3FDX0ZQQ0xaT05iR1VURzlxb3lWT1FHV1FmZGc5MzA4S2E1UHRtRV9fcGlicXNxaS0tUWpjd01PZkZHQ05KamhzUzBhdy15TWZVNEZ3QmY1Z3Vhbk54ejZvVUFXa0xSRWl0dw?oc=5",
+   "fonte": "Gazeta do Povo",
+   "ts": 1796701800000
+  },
   {
    "titulo": "Com Orçamento pendente, Braga cobra clareza sobre pacote fiscal",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbm5lZTZka29ieVZHRHgwUERTN2tyWFZJUURzMFlIRHpXc3NuOUFoRjBkNXZpMXFvZzNGM1d2cDM4N3h4cE9ZQWpFUVhwR21xMUtCQTYxa1kzZ1BjcC1vaHNCajBmVWtGa1U4ZmNtZENlWjB5Qkl6ZXlmaEVBa25YRURqWVB6NWN0bzRKSFQzMklXTmJyN3pIYkl1ODlDVlZQY3lhUUJBbHd0WGs?oc=5",
@@ -601,15 +620,21 @@
    "ts": 1796698800000
   },
   {
+   "titulo": "Pacote fiscal: relator do Orçamento se reúne com Alcolumbre em meio à expectativa sobre reação do Congresso; governo tem pressa",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZnRrTW5rdGpuazh0SEhCVFRDMDlmVUZfNlJfUWtJM1c5ZVkwakZtaXR1SThnX0l4cjJTcDl5MHY5RC1BUDM3eG9rSERoeDg3REFhdUF0b1QxcHd3OGlFZEQ0X3VhaHpMNFNybWlzaVUyam9CZDJCYzZCQXg4UFJJc1NqbXIyYXR1SEhnZU81aFZlS21BU00tUGhSd3JBVm4wYS03WW9sLVFnWHk2YjAxX3hEa0E1VzJGNExZQkZtUmNPb2tBRTkybnAxRzhNQ3pLQ2VtdnlZXzJIWURZMmxtR3dkcjJxWnNpdGYwXzVKMXZCcGphX01QNlZpRHJjb0xyQ1dhUUNTeXo2SVpv0gGbAkFVX3lxTE5iX0ZrOFoxWm5rOW9VaE1rMXhjTFI4dFRYQVZVTTRLNFlzYk5qdnhwSzgyczVHOW1BSWprU0o1SHBQbktPS3kyN1ZsVUZIMXRUMDJKdXpfUVlzSVdIeVhHYkFzUkhjOG9nLXY2Vm1Jcm9BRWlSakN5aXFseTNGLVhBTldoNnRHTkRiMGU4TUt5ZFIwaTBBdkh2WEhYTUc5aU5tYlFkS1FsZE1DZEtobE1HQ19YOUM2c3F4a1JNN3AyU0lCdVJLRTFKdFFvU3ZUSzZZRnY0N3paYldyQlVKYkNBeTBXZVI2Tkh0UzRuUGdibHk3SVczOFpKLWM5ZXFDSndQSzFsWUV6b2R3ZkJFVVg4d0FZMWxjc0NpZlU?oc=5",
+   "fonte": "G1",
+   "ts": 1796698800000
+  },
+  {
    "titulo": "Primeiro pacote fiscal deu ferramentas ao governo; segundo corta emendas e mexe em benefícios; entenda diferenças",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTnptcUlsR2xueElFSjlPSXNhU2UtTGVMQkp3aEQwMnhmR1RTa3ZQSUpYRDZLUHhhRW83WE03RExkYU9iaGFyY1VjYUN2SXVPTVBEaWZNN2FzUnV2T3JtYWRZdkRZMUhQUFczRVBSclNwSnJKemdmaTBHeFNlaXAxM2VxaDh3YUxuZU01SEQ2aHRXUmlQUWZTd195UWF1UW9HT3MwT29EU21ZODNmZEU5RDRWci0wUWxTcGhaWmp4Q0g4Z20xWkZJZUpseDY5cEd4aUlaRFdLZVF3YTlYd0tWaC1MUjhPWnBLcWt3b2s0ZXp3WDh1bkJraGUtZUROWnfSAY4CQVVfeXFMTm9US3N4d2ZyLXIzdnpXR1BHNS1uR1lXUzBnYk93Y3praE4tV3RRYjBvcmw2ZUJlUVZkVHV0a3d4czVmTl85dlZnaEo2NHhxLUMyVTJ4TE95Nnk2X1czNEg0R3NLVkUwXzFfel95RkdweEw5b2g4TVB6SldZTXFFTzZ2eC0xczJZTXprS3BzQUFMM2Fhbk12WFluZGhZX2Nabm9naXB4RTRPVHk5cklhbWMxZ3FsU0RzNUl0c3BxSUJ1ZjNnVDRZZDZvQmZRdTNiUUdaeXlyN200aG5YTWstaVlpSW13VDZzWVRCQUt5TDNKSVVZTkxXTG9DOFZZRWEzeWpISWVYWEZxMl9VbEVR?oc=5",
    "fonte": "O GLOBO",
    "ts": 1796698800000
   },
   {
-   "titulo": "Pacote fiscal: relator do Orçamento se reúne com Alcolumbre em meio à expectativa sobre reação do Congresso; governo tem pressa",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZnRrTW5rdGpuazh0SEhCVFRDMDlmVUZfNlJfUWtJM1c5ZVkwakZtaXR1SThnX0l4cjJTcDl5MHY5RC1BUDM3eG9rSERoeDg3REFhdUF0b1QxcHd3OGlFZEQ0X3VhaHpMNFNybWlzaVUyam9CZDJCYzZCQXg4UFJJc1NqbXIyYXR1SEhnZU81aFZlS21BU00tUGhSd3JBVm4wYS03WW9sLVFnWHk2YjAxX3hEa0E1VzJGNExZQkZtUmNPb2tBRTkybnAxRzhNQ3pLQ2VtdnlZXzJIWURZMmxtR3dkcjJxWnNpdGYwXzVKMXZCcGphX01QNlZpRHJjb0xyQ1dhUUNTeXo2SVpv0gGbAkFVX3lxTE5iX0ZrOFoxWm5rOW9VaE1rMXhjTFI4dFRYQVZVTTRLNFlzYk5qdnhwSzgyczVHOW1BSWprU0o1SHBQbktPS3kyN1ZsVUZIMXRUMDJKdXpfUVlzSVdIeVhHYkFzUkhjOG9nLXY2Vm1Jcm9BRWlSakN5aXFseTNGLVhBTldoNnRHTkRiMGU4TUt5ZFIwaTBBdkh2WEhYTUc5aU5tYlFkS1FsZE1DZEtobE1HQ19YOUM2c3F4a1JNN3AyU0lCdVJLRTFKdFFvU3ZUSzZZRnY0N3paYldyQlVKYkNBeTBXZVI2Tkh0UzRuUGdibHk3SVczOFpKLWM5ZXFDSndQSzFsWUV6b2R3ZkJFVVg4d0FZMWxjc0NpZlU?oc=5",
-   "fonte": "G1",
+   "titulo": "Ajuste de R$ 100 bi é viável? Veja como analistas de mercado e empresários reagiram ao novo pacote fiscal do governo",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORmgyb2g1cFZzb0VwYV9UR1hVQnktalZ4WkZ6bTRJd0xGSFlMNjlwYzFkQUl6Nks0S2NPMmN0Q2pIYkt5MW1qZ0Y5VDN6YTNSSTRMSk9nZHJyQzZzX1R5dGJHMy03RlhMY2tLSkNLY05TYzJkZG9kX2NxTFh1V1FnSTZwRmllbkw2X1hUMVRUVnJnQ0o5d1h6cFEtaHB4NDI3U3VvaHRwdXJ5dnJ1Mk5iZHU1cnhDLXh3ZDQ4d3ZDY25qZ0MySlktd21sSHFMMkJ5OXNFc3NjUWlKZlNfRmk5dWIwcjNRNGdkX3UwWnhzTHcwYTRJdUF5OHlzSjZGQmxLVmk00gGSAkFVX3lxTE9kTzVPMVlfRDR5TXRXQkMyVDZKNS13UmhSYVVWNnp0bWFyVldHaUs1SmdGQWtTUkZkLXFlaDEzTTJ6VFVvZGxzSmpaRUxDcFoyY2dhV0lvYXl2ZjNRXzV2cDBUR0Rzdk0zcTJBUVhoUUJjUGhmaE1XWm9qQ0dFQUN0Y1VseUJNMm04bWFLcTV6Xy1FdTJOU0Q0c3pENnBsN1FNbkxxVnk2TXlCeGtKUUlZMkRiNkU5bktVM1JCd0h4SmE2bU9jNEZXdDRjUUxpbER1XzEweS1MaFJYc3o4NjJYY3p0T2drTV9lVTQ2dkRIVkpQOG02NlRIampERnRYQWM0eU9iVjdUOG9RUTVFbTduYVE?oc=5",
+   "fonte": "O GLOBO",
    "ts": 1796698800000
   },
   {
@@ -772,35 +797,10 @@
    "ts": 1796681352000
   },
   {
-   "titulo": "Juros futuros fecham em leve baixa após detalhamento do pacote fiscal",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQUVIVlU4Ui00UXhrRGwtMEFtR3l5bTBfQVlkTGpkRUk2RmlyZmNFR1dkT2dScWJvcFJOOE82aWZ5X1VzWFZqX2VwOXVJSEQ4LTRyZ3FGMk9LbzdSQi1FVm9jNDFtVjRab3JscXhKN0R5ajlEdUp6VjlKNGlISlluckdtTjdqVE1udjM3SWszQld3ZjlncTFWOEhyTGg5NW9aWENWbV8xaTZGaXpWUFE?oc=5",
-   "fonte": "Canal Rural",
-   "ts": 1796680401000
-  },
-  {
-   "titulo": "Dólar fecha em queda de 0,30% nesta segunda-feira",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcEg0aW1vY1cxUWlWMFkxUGFPOG9kMWotV24tYXRSTnJyMXFqaWh4YmV0TW1CODRPaUhmTVhmdk5xZTdEUTFlTFBGLTZFZ1FrYmJlWDdmcUNNSHM2T2V6ekFfNHczRU5FSDN5dUdqaEVRMmdhOV9yODhBNk56LUJmRnNzYkNxNE9nWDNZZi1BZGRBeEhPc2F3Qk9ZMlUwclE?oc=5",
-   "fonte": "Agrolink",
-   "ts": 1796679960000
-  },
-  {
-   "titulo": "Ibovespa perde 9,5 mil pontos em cinco pregões e Magalu (MGLU3) despenca 12,8%",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSUVmSlMxR2hLaTBkcHFsWnhjUkY4MmNsMEZ6c3Ezd0lQSkk2THhFVlFUT0UzVGtwbkpRcnVqbFgxRzBla3lnbEdWMVVzNWxiSWI3OUdXX295T1Q5RlRWSlZwaUlpa001WGp5VGJqN2twcktsZDJQQjBnS0RyUDk4eDllU0lZUdIBiwFBVV95cUxPZE42MllqSGpPeXhVNXRjOUNESjBrc1JOUVBnSVB6WWZHMHJEMGVLbTdrQVFxVmEzM05pb0h5QjB2bEV5dGRmNVdBZUpadF9CZXhnVzJLTUVFMENmd0hUa1dXSkd6OTduQXdWckhjQVlpc2doQUprNzFXSDQzLVpDNVFlbHMtNDVjS1JN?oc=5",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "ts": 1796679914000
-  },
-  {
-   "titulo": "Itaú, Bradesco, BB: ações de bancos caem com proposta para elevar CSLL para 25%",
-   "url": "https://www.infomoney.com.br/mercados/itau-bradesco-bb-acoes-de-bancos-caem-com-proposta-para-elevar-csll-para-25/",
-   "fonte": "InfoMoney",
-   "ts": 1796679467000,
-   "resumo": "Embora a medida tenha potencial de aumentar a arrecadação e ajudar a compor o pacote fiscal em discussão, pode atingir a lucratividade, os dividendos e as avaliações das instituições financeiras"
-  },
-  {
-   "titulo": "Pacote fiscal: Tributação pode encarecer crédito, alerta especialista",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV1k0dEJLeTVDUWdSQXBuS0x6eVpCRzZjVXhYTlY0ZGtYTXMxbkk2cDVjVVAwY1F6amNwZi1tX3BXbzFoSVpzMlJ6eTAyMTNuZ0N6T2lyUkQ1UVB4d2JQa2NJbDdXa1QwQjBuOWtnVzNudjFwMHRmT3R3MFBvWlVSRUhRakx1OWlUSE0wc3VWYWhacHBVUzBEcVBiUXdneUVvM1ptUmNsZWV1QUd2Ukpr?oc=5",
-   "fonte": "Migalhas",
-   "ts": 1796679413000
+   "titulo": "Governo anuncia pacote fiscal com impacto de R$ 100 bilhões em 2027",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWjhWLXBTWGV3NlhscjR4Y1hLMkNleXJJY3BjamxJUXRmdktHN3hfLXFJZ295LXhBY2FBODB3SDFDLWhNRHJFVmRCMm9oY09jbjhiUkhBXzViNWhIalVhTnFlUGFLc2hSTHpaNkNOaUE2MU1vREN3UmtfYjhrdjNRaUo2UVhzN1hTS09rWlBQYlptV2dXcGxEZzdfb056b2JmRFJhNjdlQW1tT05NRFVtTFNxX1ZPRENBS0E?oc=5",
+   "fonte": "TV Brasil |",
+   "ts": 1796680800000
   }
  ]
 }
