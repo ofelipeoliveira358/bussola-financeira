@@ -1,15 +1,72 @@
 {
  "versao": 2,
- "geradoEm": "2026-12-08T07:09:41.671Z",
+ "geradoEm": "2026-12-08T21:59:21.449Z",
  "fontes": {
-  "cdi": {
-   "v": 13.65,
-   "ref": "2026-12-04",
+  "ipcaMes": {
+   "v": 0.14,
+   "ref": "2026-10",
    "hist": [
     [
-     "2026-11-06",
-     13.65
+     "2025-10",
+     0.09
     ],
+    [
+     "2025-11",
+     0.18
+    ],
+    [
+     "2025-12",
+     0.33
+    ],
+    [
+     "2026-01",
+     0.33
+    ],
+    [
+     "2026-02",
+     0.7
+    ],
+    [
+     "2026-03",
+     0.88
+    ],
+    [
+     "2026-04",
+     0.67
+    ],
+    [
+     "2026-05",
+     0.58
+    ],
+    [
+     "2026-06",
+     0.16
+    ],
+    [
+     "2026-07",
+     0.07
+    ],
+    [
+     "2026-08",
+     -0.32
+    ],
+    [
+     "2026-09",
+     0.82
+    ],
+    [
+     "2026-10",
+     0.14
+    ]
+   ],
+   "at": "2026-12-08T21:59:21.449Z",
+   "fonte": "IBGE via Banco Central · SGS 433",
+   "url": "https://www.ibge.gov.br/explica/inflacao.php"
+  },
+  "cdi": {
+   "v": 13.65,
+   "ref": "2026-12-07",
+   "hist": [
     [
      "2026-11-09",
      13.65
@@ -85,9 +142,13 @@
     [
      "2026-12-04",
      13.65
+    ],
+    [
+     "2026-12-07",
+     13.65
     ]
    ],
-   "at": "2026-12-08T07:09:41.671Z",
+   "at": "2026-12-08T21:59:21.449Z",
    "fonte": "Banco Central · SGS 4389",
    "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicotaxasjuros"
   },
@@ -148,7 +209,7 @@
      4.63
     ]
    ],
-   "at": "2026-12-08T07:09:41.671Z",
+   "at": "2026-12-08T21:59:21.449Z",
    "fonte": "IBGE via Banco Central · SGS 13522",
    "url": "https://www.ibge.gov.br/explica/inflacao.php"
   },
@@ -282,79 +343,14 @@
      13.75
     ]
    ],
-   "at": "2026-12-08T07:09:41.671Z",
+   "at": "2026-12-08T21:59:21.449Z",
    "fonte": "Banco Central · SGS 432",
    "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
   },
-  "ipcaMes": {
-   "v": 0.14,
-   "ref": "2026-10",
-   "hist": [
-    [
-     "2025-10",
-     0.09
-    ],
-    [
-     "2025-11",
-     0.18
-    ],
-    [
-     "2025-12",
-     0.33
-    ],
-    [
-     "2026-01",
-     0.33
-    ],
-    [
-     "2026-02",
-     0.7
-    ],
-    [
-     "2026-03",
-     0.88
-    ],
-    [
-     "2026-04",
-     0.67
-    ],
-    [
-     "2026-05",
-     0.58
-    ],
-    [
-     "2026-06",
-     0.16
-    ],
-    [
-     "2026-07",
-     0.07
-    ],
-    [
-     "2026-08",
-     -0.32
-    ],
-    [
-     "2026-09",
-     0.82
-    ],
-    [
-     "2026-10",
-     0.14
-    ]
-   ],
-   "at": "2026-12-08T07:09:41.671Z",
-   "fonte": "IBGE via Banco Central · SGS 433",
-   "url": "https://www.ibge.gov.br/explica/inflacao.php"
-  },
   "dolarBcb": {
-   "v": 5.6706,
-   "ref": "2026-12-07",
+   "v": 5.7726,
+   "ref": "2026-12-08",
    "hist": [
-    [
-     "2026-11-09",
-     5.5146
-    ],
     [
      "2026-11-10",
      5.584
@@ -430,9 +426,13 @@
     [
      "2026-12-07",
      5.6706
+    ],
+    [
+     "2026-12-08",
+     5.7726
     ]
    ],
-   "at": "2026-12-08T07:09:41.671Z",
+   "at": "2026-12-08T21:59:21.449Z",
    "fonte": "Banco Central · SGS 1",
    "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
   },
@@ -448,7 +448,7 @@
     "v": 5.316
    },
    "ano": 2026,
-   "at": "2026-12-08T07:09:41.671Z",
+   "at": "2026-12-08T21:59:21.449Z",
    "fonte": "Banco Central · Boletim Focus",
    "url": "https://www.bcb.gov.br/publicacoes/focus"
   },
@@ -464,343 +464,343 @@
     "v": 13
    },
    "ano": 2026,
-   "at": "2026-12-08T07:09:41.671Z",
+   "at": "2026-12-08T21:59:21.449Z",
    "fonte": "Banco Central · Boletim Focus",
    "url": "https://www.bcb.gov.br/publicacoes/focus"
   }
  },
  "estado": {
+  "ipcaMes": {
+   "ok": true,
+   "em": "2026-12-08T21:59:21.449Z",
+   "ms": 394
+  },
   "cdi": {
    "ok": true,
-   "em": "2026-12-08T07:09:41.671Z",
-   "ms": 334
+   "em": "2026-12-08T21:59:21.449Z",
+   "ms": 889
   },
   "ipca12": {
    "ok": true,
-   "em": "2026-12-08T07:09:41.671Z",
-   "ms": 632
+   "em": "2026-12-08T21:59:21.449Z",
+   "ms": 902
   },
   "selic": {
    "ok": true,
-   "em": "2026-12-08T07:09:41.671Z",
-   "ms": 692
-  },
-  "ipcaMes": {
-   "ok": true,
-   "em": "2026-12-08T07:09:41.671Z",
-   "ms": 682
+   "em": "2026-12-08T21:59:21.449Z",
+   "ms": 1037
   },
   "dolarBcb": {
    "ok": true,
-   "em": "2026-12-08T07:09:41.671Z",
-   "ms": 753
+   "em": "2026-12-08T21:59:21.449Z",
+   "ms": 1048
   },
   "focusIpca": {
    "ok": true,
-   "em": "2026-12-08T07:09:41.671Z",
-   "ms": 848
+   "em": "2026-12-08T21:59:21.449Z",
+   "ms": 1107
   },
   "focusSelic": {
    "ok": true,
-   "em": "2026-12-08T07:09:41.671Z",
-   "ms": 847
+   "em": "2026-12-08T21:59:21.449Z",
+   "ms": 1109
   },
   "dolar": {
    "ok": false,
-   "em": "2026-12-08T07:09:41.671Z",
+   "em": "2026-12-08T21:59:21.449Z",
    "erro": "HTTP 429 (2 tentativas)",
-   "ms": 5397
+   "ms": 5561
   },
   "mercado.ibov": {
    "ok": true,
-   "em": "2026-12-08T07:09:41.671Z"
+   "em": "2026-12-08T21:59:21.449Z"
   },
   "mercado.ifix": {
    "ok": true,
-   "em": "2026-12-08T07:09:41.671Z"
+   "em": "2026-12-08T21:59:21.449Z"
   },
   "noticias.g1 Economia": {
    "ok": true,
-   "em": "2026-12-08T07:09:41.671Z",
+   "em": "2026-12-08T21:59:21.449Z",
    "itens": 100
   },
   "noticias.InfoMoney": {
    "ok": true,
-   "em": "2026-12-08T07:09:41.671Z",
+   "em": "2026-12-08T21:59:21.449Z",
    "itens": 10
   },
   "noticias.Google Notícias": {
    "ok": true,
-   "em": "2026-12-08T07:09:41.671Z",
+   "em": "2026-12-08T21:59:21.449Z",
    "itens": 100
   }
  },
  "mercado": {
   "ibov": {
-   "v": 168866.78,
-   "ref": "2026-12-07",
-   "cot": 1796678280000,
-   "var": -0.8328508089379577,
-   "at": "2026-12-08T07:09:41.671Z",
+   "v": 167726.17,
+   "ref": "2026-12-08",
+   "cot": 1796764680000,
+   "var": -0.6755790059632654,
+   "at": "2026-12-08T21:59:21.449Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://finance.yahoo.com/quote/%5EBVSP"
   },
   "ifix": {
-   "v": 3584.52,
-   "ref": "2026-12-07",
-   "cot": 1796678280000,
+   "v": 3569.49,
+   "ref": "2026-12-08",
+   "cot": 1796764680000,
    "var": null,
-   "at": "2026-12-08T07:09:41.671Z",
+   "at": "2026-12-08T21:59:21.449Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://www.b3.com.br/pt_br/market-data-e-indices/indices/indices-de-segmentos-e-setoriais/indice-de-fundos-de-investimentos-imobiliarios-ifix.htm"
   }
  },
  "noticias": [
   {
-   "titulo": "Como o plano fiscal compra tempo para Trabuco, o adiamento da indicação de Lula ao STF e os melhores livros de não ficção de 2026",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNbmdJekdLSVlWMFZ0cVkzY0JyUGhoYW5rMl9EaUd1bEhpdlhaRm51WFpPS0F2S1JVMnowa2FYMU9keHFlZ0xFVEZFb2xabDZMMjd4YkxVRkhaT0dpeUgzRVhCcDJOTzlNdllBaEZSYXZUYUsta0lrNXhldmx3Y0RERUNHSlZBT0VjdnRIV3c0ZEtrZmhydWF5WHk0UFdnaGpNVlhvalhhMUQ0cmhlcFItZHlsTndQX0hmZDBPc2ZUSVVQUy0zRmxGQ1h3QmE0YmVFUjZCcXNHeXZ5MGlWdG5uUHdrXzE5cW9xek5Za3FWWDF5TTNIX3pTQzROV2FqcXd2UkVwbk15ZWNyc1d2clNxeEdHOG90Tjk5cEEzRnBfVEZRLXM4bkHSAbQCQVVfeXFMT0EtT1hFY2JxR1JDYThqU3Y2WXVSbmpLNWJ0WmdZQ0RpZXVkX0p3Q0RabHFBNWlSd0hVOV9HeTZseHNnSDJKcGN3RE9fUS1SUFhrS2NuWTA3Q0F0endBU2Q4MV9OSWo2elZVZjZEWTZ3WllwZlBpS1JpSkV4clI3Q0d4TU52NnVVXzVINjJUbEdOYXNqTTRZUWV6b2JoRklCTTFXaXlzQTl4VkJlanFPU2d4ejU3M2ZfUVJ4SlpnR3pWSVhPRzhoeUtSRldhUk9ERl9iUmxmLUJPR2d6TTJvODc5NGE4UzY2SG1SVUs0NktNSDdRdXBOSnE3RXAxZmZuOVZYV1FaTWNHeGkwUzNYVGRqcHZYTkRlNzFyMFNRRldNMG1BVUQtcEN5bDNOeGU3VENtMVY?oc=5",
-   "fonte": "O GLOBO",
-   "ts": 1796711400000
-  },
-  {
-   "titulo": "Governo Lula propõe imposto de 5% sobre a receita de big techs que atuam no Brasil",
-   "url": "https://g1.globo.com/politica/noticia/2026/12/08/governo-lula-propoe-imposto-de-5percent-sobre-a-receita-de-big-techs-que-atuam-no-brasil.ghtml",
-   "fonte": "g1 Economia",
-   "ts": 1796706000000,
-   "resumo": "Da esquerda para a direita: o líder do governo Lula na Câmara, Paulo Pimenta, o ministro do Planejamento, Bruno Moretti, e o ministro da Fazenda, Dario Durigan. Gabriela Pires/MPO O líder do governo na Câmara, Paulo Pimenta (PT-RS),…"
-  },
-  {
-   "titulo": "Crédito subsidiado do governo Lula afeta taxa Selic e inflação",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYV9kUkVfRFhvT3pYZzZhWGNJR2JXX0todU1JQ3R4WlNPdEk4eEdRV1NpemxVaTN3NGxmY2c4UzVxRTlqZUhJSEJlNHlYQkJ5QTRJcTgwY0lLQy1DU3FDX0ZQQ0xaT05iR1VURzlxb3lWT1FHV1FmZGc5MzA4S2E1UHRtRV9fcGlicXNxaS0tUWpjd01PZkZHQ05KamhzUzBhdy15TWZVNEZ3QmY1Z3Vhbk54ejZvVUFXa0xSRWl0dw?oc=5",
-   "fonte": "Gazeta do Povo",
-   "ts": 1796701800000
-  },
-  {
-   "titulo": "Com Orçamento pendente, Braga cobra clareza sobre pacote fiscal",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbm5lZTZka29ieVZHRHgwUERTN2tyWFZJUURzMFlIRHpXc3NuOUFoRjBkNXZpMXFvZzNGM1d2cDM4N3h4cE9ZQWpFUVhwR21xMUtCQTYxa1kzZ1BjcC1vaHNCajBmVWtGa1U4ZmNtZENlWjB5Qkl6ZXlmaEVBa25YRURqWVB6NWN0bzRKSFQzMklXTmJyN3pIYkl1ODlDVlZQY3lhUUJBbHd0WGs?oc=5",
-   "fonte": "Poder360",
-   "ts": 1796699507000
-  },
-  {
-   "titulo": "Congresso conseguirá aprovar o novo pacote fiscal ainda neste ano? Presidente de comissão do Senado responde",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeUFxTm5sbHJOaERRQ1BOTVJCYnNjWVcxUmZGQzBQcVBBSTAwa0VkNk1sZU9qcjlJYTRxQ1ppYUM4ZllSeEdHUDdJMnlMMEVYb3VKZUlpdEt4N2tZT2lpQlNfbEFSU2JEV1Zwc1JITmVmMVFKenBsOFMxRk41SjI3SEZkOHExbkRJbzhkaHU0ZEtVQ1JFY0tmbVZ5ZXNrMkhyRjRuUlk1dklBeFlqdk5BMk5jQ04tMExSNFJNOXdOeGJGSWNTWmQxbXFKSU1WVktXZ2dWakEwcnVlcElRWDVnQVhrNmctNm1XZEllWDU0cnRJVEFOYW9Rcmdn0gGIAkFVX3lxTE1PbXlndzRTNjJWYTFpaVY0TENKNWRJbEc3aXMtV0sxMWJURUFnRW1PX01ZU3VqU3pwRUZfWGJNdFRKVUQ0WmFvWG1sQTdBZVZ3M3RBS2xpNHZIUGJOMURHakxDVWI4RmhUWHo2QzFBSTZTcmEtSm8zN2xzcjFEY0lBRUNtQVc1clhubVJjRzQxN1VIWWpzNHdxQzd3bFVFa2lhM2ZGTTVqLS1jVWdXSmVmRmxlRi1IWXZyemFlN1c0bDFWY3FRTXNXWTZfYmdxaVpNQ09qNC1aRmh6cVZnaUJuMHpiXzNpODVndFJ4ZDd3VXJPTEtnQU1sbC14ZEtwZ3hXM25zWXFOag?oc=5",
-   "fonte": "O GLOBO",
-   "ts": 1796698860000
-  },
-  {
-   "titulo": "Pacote fiscal: além das emendas, corte de 30% nos fundos partidário e eleitoral gera resistências entre políticos",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMkxKcDF4S2h6TERESUpYQVRWdkZyR2ZNT3NuRkEzUmZWWFNaUW1UNjl4bExaaFJoeHVuMEp6aEJfa1h2d1l5dkFkcXFZVWxfMDdPMzlvclpUQnk5UmNHNUhuTE5aaUYyTXozNHhmMExLSGd4YjBLMnZ4c180UHotQ2ZNQnEyWllORTNaODZGNTF4c1VLX2I2Qmg5dVhHN2ZtWlg1T2dmZ244MXR0bzREdG1Yc1k3aHdaQmRpcnFYTHVJT1l1U18tY0JZd1ZuRUdveWg4cFBMOEZXUlBwcl80MUttVWw5d242VU9peDRzRmN4YmdjWjAyekpUUm9nY3JidWVuN3p0RdIBlgJBVV95cUxOZnFkNVVSaFk5algyREVSVGw3QmNudnV2ZHJjMTE2UEl0QlpMTnkyLUdWcV9fTC1sbTE4ZlhUOTVOSlpIdVl6UU8wSVNzbkt5cWg1UDMzOFo5NGN1YlRrWFB0ZkVoMUJPSXlyWWNsOWxDWmFLcXRMUGd2UnRiTVg5LTRoSnhNTS1TbzdXQlpjZlp3YXAxbDZ3OENmMDBvaUFURWJyS2NuN3lKd0pHUXhKeUFKUmRUUWZaX3JFSHZYVnhrU01aaG80d0hOQjRjUlVCQlJLVGpVaDJzNTNDY09hOW9UNHdpVzZtY2VacE04aGhfdkJ3MndDVkp1MG1OUlFWUkdHMXZWVGFTMEdqVktRdFpCekpsQQ?oc=5",
-   "fonte": "O GLOBO",
-   "ts": 1796698801000
-  },
-  {
-   "titulo": "Trava nos gastos, corte de emendas e alta de impostos: analistas apontam prós e contras do novo pacote fiscal",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObFMtQWhRZkJnQkR3ajg3M1Nldk1qMkZxYlprWFFCZHMzdzJlVHljSGx0T1RjUm41amZXbTFxUEprNHg5WFZHOFlvT0xydzFFVnptVVBZS3AxYWJfS2lFaTRKRkM5cDRqOUcxSGJsUXJ2Q3JZS01SU1BHSjNiSzBIbjlTT3VPeDNrU3BBbl9BSkZjNFdMQTVBSm5rOEMwVHdBUlg0c29DTGZsUUU0T1lJWnNjUF9BWGtndW1sT25TbXMwVmZndm1ZNXB3a3lua0VWRjJhdnN3dEdMUzdiQ0RkemJEMDVCd2tyZHdiUnJzZUVHYXFNZ3N2T2lR0gGIAkFVX3lxTE95bG01LTJyUmY3VVpqRWlnTlgtakt2X1ZoQllnZzY3SkI5eW44YlpKVklmQkd6S0tYNzFnV2daa0lZbFRHdFcycFQzV1JKYXpDR3dSVGpmSUF2TGNYS2oyQTJQcEd3S2JtY3NyLTFFbDZwQjVOZ1BnT1FXV3pMR3NyOUN5N1RveGtHR01YTEVhUU9ZTGs5cWpGdTJXZGZlbXpfMFV6eVI3dkFOUm41cHVGZEMwd3c4WTU0Z3h2VmIwLWhqdGpOUHlRdGdXLUlKRmdrZmtBMU82aXBZR3Z4eTU0R19qT1Zpcnl5N3JiTzVNaGJGeUFWZ213ZFRycWpDWFlzNVQ2eGNEaA?oc=5",
-   "fonte": "O GLOBO",
-   "ts": 1796698801000
-  },
-  {
-   "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
-   "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula.ghtml",
-   "fonte": "g1 Economia",
-   "ts": 1796698800000,
-   "resumo": "Economista analisa pacote fiscal anunciado pelo governo O governo do presidente Luiz Inácio Lula da Silva (PT) anunciou nesta segunda-feira (7/12) um novo pacote de ações para equilibrar as contas públicas, com um conjunto de cortes de…"
-  },
-  {
-   "titulo": "Moretti mantém protagonismo na elaboração e negociação do segundo pacote fiscal de Lula",
-   "url": "https://g1.globo.com/economia/noticia/2026/12/08/moretti-mantem-protagonismo-na-elaboracao-e-negociacao-do-segundo-pacote-fiscal-de-lula.ghtml",
-   "fonte": "g1 Economia",
-   "ts": 1796698800000,
-   "resumo": "'Toda vez que a dívida subir, ativaremos gatilhos', explica Moretti sobre novo ajuste fisc O ministro do Planejamento e Orçamento, Bruno Moretti, mantém protagonismo no governo do presidente Luiz Inácio Lula da Silva (PT) com a…"
-  },
-  {
-   "titulo": "Ajuste fiscal abre nova frente de atrito entre Lula e bancada ruralista. Entenda por quê",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM2JqckYtMFdpQ252NkJTSl9IclpSbWVLS3piVmU1MXhIMmtwQVRlYnJlNktWSThrTW93QlVvR2ZsMzdRU215dDFKZGVKaExjdW83U1V6YWVqNzd3aDNwR1l2WDBEdUxmTVc2bmxSVXY5akpIUmNBZExuWTZQUGVJX2FDR1FoSzE2UFJ1cjh1clZoeTAzWFVhYTZOeWxlNFZNS1M5NFZDREVJOWhnYkZqYVJpV3ZPRE5TWlZqWEVuM1dJcTZGOS1La1VldHdEaHJkOGxVNW5IS3I3ZWd4VXpr0gHuAUFVX3lxTE94N2NUZGFfdldsZ0pNdUJmb3pZYl9JNHZHSTZuZUg5U2Y5ekp5TXRiZXB2QzM2cEpNa3BnZ2RiXy1mUFBKbEZON3lUaFR2cjRheExObTlVS2NIQmh2UFlnaGd5Q0c5d0tLdzRxZkdYYXJVdTI1UWlYVGFZeFVFbHlkSFBrTFJKRmUxUml5d2JSakhobEFfd3VlSm45R192WkloNV93aS1JbENlWFlxU25VS0dzLU55bXkyRHYwZU9QbXhjOEpoWU9FY285Q1BCUzU2WWxFajdScVVVOFZhdHFpTnNXTW1VUW5MM2J4TGc?oc=5",
-   "fonte": "O GLOBO",
-   "ts": 1796698800000
-  },
-  {
-   "titulo": "Pacote fiscal: relator do Orçamento se reúne com Alcolumbre em meio à expectativa sobre reação do Congresso; governo tem pressa",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZnRrTW5rdGpuazh0SEhCVFRDMDlmVUZfNlJfUWtJM1c5ZVkwakZtaXR1SThnX0l4cjJTcDl5MHY5RC1BUDM3eG9rSERoeDg3REFhdUF0b1QxcHd3OGlFZEQ0X3VhaHpMNFNybWlzaVUyam9CZDJCYzZCQXg4UFJJc1NqbXIyYXR1SEhnZU81aFZlS21BU00tUGhSd3JBVm4wYS03WW9sLVFnWHk2YjAxX3hEa0E1VzJGNExZQkZtUmNPb2tBRTkybnAxRzhNQ3pLQ2VtdnlZXzJIWURZMmxtR3dkcjJxWnNpdGYwXzVKMXZCcGphX01QNlZpRHJjb0xyQ1dhUUNTeXo2SVpv0gGbAkFVX3lxTE5iX0ZrOFoxWm5rOW9VaE1rMXhjTFI4dFRYQVZVTTRLNFlzYk5qdnhwSzgyczVHOW1BSWprU0o1SHBQbktPS3kyN1ZsVUZIMXRUMDJKdXpfUVlzSVdIeVhHYkFzUkhjOG9nLXY2Vm1Jcm9BRWlSakN5aXFseTNGLVhBTldoNnRHTkRiMGU4TUt5ZFIwaTBBdkh2WEhYTUc5aU5tYlFkS1FsZE1DZEtobE1HQ19YOUM2c3F4a1JNN3AyU0lCdVJLRTFKdFFvU3ZUSzZZRnY0N3paYldyQlVKYkNBeTBXZVI2Tkh0UzRuUGdibHk3SVczOFpKLWM5ZXFDSndQSzFsWUV6b2R3ZkJFVVg4d0FZMWxjc0NpZlU?oc=5",
-   "fonte": "G1",
-   "ts": 1796698800000
-  },
-  {
-   "titulo": "Primeiro pacote fiscal deu ferramentas ao governo; segundo corta emendas e mexe em benefícios; entenda diferenças",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTnptcUlsR2xueElFSjlPSXNhU2UtTGVMQkp3aEQwMnhmR1RTa3ZQSUpYRDZLUHhhRW83WE03RExkYU9iaGFyY1VjYUN2SXVPTVBEaWZNN2FzUnV2T3JtYWRZdkRZMUhQUFczRVBSclNwSnJKemdmaTBHeFNlaXAxM2VxaDh3YUxuZU01SEQ2aHRXUmlQUWZTd195UWF1UW9HT3MwT29EU21ZODNmZEU5RDRWci0wUWxTcGhaWmp4Q0g4Z20xWkZJZUpseDY5cEd4aUlaRFdLZVF3YTlYd0tWaC1MUjhPWnBLcWt3b2s0ZXp3WDh1bkJraGUtZUROWnfSAY4CQVVfeXFMTm9US3N4d2ZyLXIzdnpXR1BHNS1uR1lXUzBnYk93Y3praE4tV3RRYjBvcmw2ZUJlUVZkVHV0a3d4czVmTl85dlZnaEo2NHhxLUMyVTJ4TE95Nnk2X1czNEg0R3NLVkUwXzFfel95RkdweEw5b2g4TVB6SldZTXFFTzZ2eC0xczJZTXprS3BzQUFMM2Fhbk12WFluZGhZX2Nabm9naXB4RTRPVHk5cklhbWMxZ3FsU0RzNUl0c3BxSUJ1ZjNnVDRZZDZvQmZRdTNiUUdaeXlyN200aG5YTWstaVlpSW13VDZzWVRCQUt5TDNKSVVZTkxXTG9DOFZZRWEzeWpISWVYWEZxMl9VbEVR?oc=5",
-   "fonte": "O GLOBO",
-   "ts": 1796698800000
-  },
-  {
-   "titulo": "Ajuste de R$ 100 bi é viável? Veja como analistas de mercado e empresários reagiram ao novo pacote fiscal do governo",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORmgyb2g1cFZzb0VwYV9UR1hVQnktalZ4WkZ6bTRJd0xGSFlMNjlwYzFkQUl6Nks0S2NPMmN0Q2pIYkt5MW1qZ0Y5VDN6YTNSSTRMSk9nZHJyQzZzX1R5dGJHMy03RlhMY2tLSkNLY05TYzJkZG9kX2NxTFh1V1FnSTZwRmllbkw2X1hUMVRUVnJnQ0o5d1h6cFEtaHB4NDI3U3VvaHRwdXJ5dnJ1Mk5iZHU1cnhDLXh3ZDQ4d3ZDY25qZ0MySlktd21sSHFMMkJ5OXNFc3NjUWlKZlNfRmk5dWIwcjNRNGdkX3UwWnhzTHcwYTRJdUF5OHlzSjZGQmxLVmk00gGSAkFVX3lxTE9kTzVPMVlfRDR5TXRXQkMyVDZKNS13UmhSYVVWNnp0bWFyVldHaUs1SmdGQWtTUkZkLXFlaDEzTTJ6VFVvZGxzSmpaRUxDcFoyY2dhV0lvYXl2ZjNRXzV2cDBUR0Rzdk0zcTJBUVhoUUJjUGhmaE1XWm9qQ0dFQUN0Y1VseUJNMm04bWFLcTV6Xy1FdTJOU0Q0c3pENnBsN1FNbkxxVnk2TXlCeGtKUUlZMkRiNkU5bktVM1JCd0h4SmE2bU9jNEZXdDRjUUxpbER1XzEweS1MaFJYc3o4NjJYY3p0T2drTV9lVTQ2dkRIVkpQOG02NlRIampERnRYQWM0eU9iVjdUOG9RUTVFbTduYVE?oc=5",
-   "fonte": "O GLOBO",
-   "ts": 1796698800000
-  },
-  {
-   "titulo": "Novo pacote fiscal: governo prevê economia de R$ 100 bi em 2027",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTEdEODJNV0NMcW1BcElEa1BNb0tHc1UzQ2FsMW10dU1FdGdkd1pzejRySXZUb2Zoalo5dU92bmVpWnhUTlItR0ZfeHBWR3BudHVuTnB4cFFQb2g4aXZ1VHJETmNGSllfV19ZN25wcXhVT3kwb0wzYzZ4SHZWLTBwUHp5YnVqQXRUS3Z6UWU0Y1ZPSjVLUTU1R05xTEF5UUpXcVJLclFodjhEYWVwc29pUHJSZVBMQzZzNEZoQWRR?oc=5",
-   "fonte": "Senado Federal",
-   "ts": 1796697490000
-  },
-  {
-   "titulo": "Trabuco defende ajuste fiscal para reduzir juro e estabilizar dívida",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzJrZndBcDF6WDZ1RjA0Z29MSnloZjhkTl93SWFaZW1DSGpHQzJPMjgxMkRQRlk3cEx1b3hGOGZOUWdDaFl3Y2tma1VHRE8xRWJtSnl4V21PSlBvMy11V3REcG9wOVhnZG40OVpocWtKZnJScDhwM2doUVBZQ2Rva2d2cGQtbHlBdWhkbFVJS1ZVeF8wQ2pENWU0LXhvWHZWNHIzSnZubHJvdE9LTHhkUHJR?oc=5",
-   "fonte": "Poder360",
-   "ts": 1796696923000
-  },
-  {
-   "titulo": "Centrão articula incluir Judiciário em novo pacote de ajuste fiscal e resiste à tributação de LCI e LCA",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTzVzU1diTExTNW1palItMUpodzZVYjFZZzVRSUozOXM1TEJxZ2pwMWZORXhPTkxoZUVHS21Ib1ZMaExzQjBlQURnc01DaHhMQ2RQWUdFVGdTXzJrd3hERmlESFFVNzV2dGN4cC1aMlBsT2dsRDl4cG00VVQ4OVM1ZHRHRzg1T3RtZ3Q1U3RwblBnaGdRQnhfU2Y1TWdVbGVOdjN5UTBnTmJCWGtWT0xER1hMRnhoYjJ6Zlk2bUFRSVdHcU9rZ3NjSHJ0QW5uM0VXNzNCMlhVVF9IZThuZkdjaHRQV2xCbmtIeE0w?oc=5",
-   "fonte": "Folha de S.Paulo",
-   "ts": 1796695200000
-  },
-  {
-   "titulo": "Projeto de lei do ajuste fiscal estabelece alíquota de 5% da Cide sobre receita bruta de big techs",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeEc3T3ZvMnh0TXU5ZkY1VmZsaTJISWI2d25YSlJFQmlLMEJ3aDVGZmdPNlg5bEhYVjBEejJnRFMyUEJkbnA2MUNGVm9EbDI3LUZSZUtLN3B0eHY1TThlOFRrUmlOVDJsWTJZb3laRzZGdWJEbFdDNl9FVmxTVzZ4ZEpwSktkNzhHTmxkeUZBVlBtSFJyeFlObmJVbFMtenVudXNiSWRyNUV6RXpjS0o1TlJZUDEtSWFaT24zakp5YnBYZDh1eXJPR0hIYjdHandaQkYtWlF2NGM2ZVBJdkJObHpHS3A4RW1pMXFKZ1ZReVFvVDJIdlZ6Y0l4bjVQckEzT2pN0gGSAkFVX3lxTFBaaTBkOXZsTHNyYWRsc3NUd2NYVFZucUROY3lCX3pPckJFVnkzZUFMUGVYMlQydU8yUlM3dmp3b1Y3V3BSOTJOZVd4c1E1dGdtZ1luOXllblZhVHBFV1RCQmFNbGt5WTEtb2d5XzItc240OURUTFlZNnJVZ2NsRmxSU0JaeGF3ZXNEZ3hPVXZGZWFJOTY3NnJtOE5ac3BwbXgwcWlTVXlCRkJkNUVLczdRNWdRMFFuMkluZTBoTXkwQnc3WVZvREg3bDJQV2NpQjRWYWJTUUNGMURZS3JjbFdpcFJiSzVscU81Q0JteFFocS1DZjk4ckZ1QmtfbzdLOHRUMWk1a21oaVRhbGQwR3BHb1E?oc=5",
-   "fonte": "Valor Econômico",
-   "ts": 1796694335000
-  },
-  {
-   "titulo": "Pacote de ajuste fiscal de Lula: produtores rurais ricos, bancos e Big Techs vão pagar mais impostos; entenda as medidas",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YVFpGX2o4RWQ2UW1TQXJUTWZtLWFLc09rSUJzTkEyQmgxX0tHN0pDQW5aWTJnRDRIQzBQekJ6cFd6YzFuRG45eGNYM29NY0NoVUNqeldNZlRCTEhaN2s3cVd4VdIBaEFVX3lxTE1PV1NfNGg2RkpWeHRtSnNRSnJWNUh5UGxybDZXZ3U5T3FVam5OUkJUcUdHQWNPVFVfdlBLNUtKUmQ1bzdKaFVodGR1TnhNMUItemhRanJTcXNjQ2tnaUplOXdXWDVnaG5k?oc=5",
-   "fonte": "BBC",
-   "ts": 1796691313000
-  },
-  {
-   "titulo": "Resumão diário do JN: Em novo pacote de ajuste fiscal, governo propõe cortar R$ 78 bilhões em despesas; Anvisa afasta diretor suspeito de favorecer empresas de canetas emagrecedoras",
-   "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQMkJ1bHRVX0I3UXRJejNyQ1ZvNGJNSzZDdkc4dmZWZFltT0ozdzVkYVN6SnFMaDN3SWMtYkNYLTBoa3B6bXBaMWNlZUZYeDhVMU5GZzZLTnA5T3hqQ2pKMExIcDVyUTZMekJpbnVFaXIwbDAtSW80SDFXVHJtVUdEWGhqVldCVjg5UXdRRkl0OWxqa1BkMmpadWtPS2VvNE9pQ3doaHptNGwxRjhHalowU0ZSTGZkODk3anN4Q20xaVA0aGZpSlBNNVVmTDFsX29ZSVdTWW85TXM1ZTVRc3Y0S1hvRFpNRFRVUWo0M0RsR2ZWbmdyUFotSXF2X3BHbDE5aGdtQ21xanp2SXlNQ3BxOXpacG41UUpKUzhjXy1GVHFXMDN6QVBhek51amp6dGd5eW5XaXRPVEtzUk5RRmtGVGRTakk5Y1E4Vk5NbGxZdUFPUmlFZm9rZGh0TdIB6gJBVV95cUxPWUU3TkZCU3Z0VlFCNUR0QUZWQUlnQ1d2RldLdE1PUlJlaFFoVV9sQ0RaQmxZX1RoRG1PeUxWM19JT2w1bFRGcGplM0tVMEI4RjJndkJycF9jZURTYzc1MVVuNkgzeHBINVFrVnd0NnA3ZU5aOW03YWd6OHB1Mk8tV3pZaVgtNnhKMlJTU2F4NzBQNnlsTWtFc0d3S29DakdYVFhTSXdncjhVYm1fRHptYUxaRXVkSHNQcXNRSzRfd19MaEV1QjBsZzhoa1R0R0hmT1NOVnI1VWlqY2Q4S0RHay1RR2NtalVDbG54QWJ2UDdaZHRENjBZZ3FRSDlxUVh6bmZfa2oxLVNaa2NXNWd0RjFtSzcwMWtrbGRUU0hkNnlCUkVWQVBnNlkzcFdkby12YlZMY05sNE83T1BYUEdNc09jcTJpVE9BM0RacVRJSWhvcVo2bk44d1RURDZ1ZlVnMHExUkhjb3VYdw?oc=5",
-   "fonte": "G1",
-   "ts": 1796690258000
-  },
-  {
-   "titulo": "Agronegócio na reforma sobre o consumo pelo prisma da equidade fiscal",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUnpYM1cxM2stLVFidHZVbG04Umczb21fRXNPRTY0ZTJEUENrVk1xNk5JVFN4MzRqVnBDZW84cmhqbzQyQmk4QnhmMWhWVGREeW1Jd1pWNU5PbEhraDJuR2ppNXVzUlVzMTZxelAyQVhsY3FIZ25CS3R0eHZnLXpnejRzOWZ4OEN1VXlJdUJySTZ3QjNLU2E3WC0xcXNfZ1BFR0FrcTRLTjFZRWZwY09WeG1tS2FMR1Bib0NGVA?oc=5",
-   "fonte": "Consultor Jurídico",
-   "ts": 1796689089000
-  },
-  {
-   "titulo": "Novo pacote de ajuste fiscal do governo prevê esforço de R$ 100 bilhões em 2027, com aumento na arrecadação e cortes nas despesas",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRGNZT0xJOTFkWnd6UjZ2NWRqNGdqaTV3UGdOUnhkclVmamtPN2NLTGQ4TUI1SmdtUk1jVnllaUVSeUtMcWNSMlBleFFOT1QtRDRzU1RBNXZlclBfMG5SdE5OZTR1aWx5VmVGZzdVUGN3NEVfaFVGVGlmLWNlUElnTjRsSnRLUVZFVzdjWXY1U2F0NzE4ZGdNSVdBT0NyY0tWLXYwSGpZNlAwem5XMkJKcF9OODBEVzViSFd6RDlVZHhkbEUzbzN5QlRGWXo3MzZ1NVBJM1ZIV3dSTDAweWNma1Vpdjh6azNsS2lUWEdBaF9BNVJHdnZMamZkRlRlbDhpS2xyQzZQMVVDY1UydFFYN0ZvYVNrUGJm0gGnAkFVX3lxTE5xZk1scmZzX3prRzcwSnc4US1XakpQeUM5NWtiaDdyeUIyN2d4VHEyb003MGtpN2Y4N0c4azVxa1RlR3ZUMkNqSVZrcEE2ZHBDZ2RVdzEtMnpVVm1BZkNOMVAtOHRoQ005aU1MTHd1b0xLRFNfTUZMOU0yUVRkRjRhS2lobTdRQVlibVROOHVwY2RDWVBRSkRKNDJFSEdZeHN2Z3p1OG11MzRJTDhac0s1QlBqcG9pRjRRVXNGNnBQV3dVSzhKQUZrUnJGbU9VOW11X0I5S3czZmNtQWVVcWtxM1R0dEtiNXdqazBCQ2l3N0pBZ2FxNEE2QUpwc0dmMGtrN2Q0S2k1ZDNIbVI3NXJ6amFFRC1hNGtqNXpqc2FVVjlhX3BXR2M?oc=5",
-   "fonte": "G1",
-   "ts": 1796688849000
-  },
-  {
-   "titulo": "Políticos e economistas se manifestam sobre pacote de ajuste fiscal do governo que prevê corte de R$ 78 bilhões em despesas",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNdFZwbW1tQlFkSzdpM0FjUzdFUFo3UUo0cWoxVDFLWjc3UkNnaHUtSjZUUWtCeVRZNXg2dXdtV2MxQ29VeFBTbl8tN0Yzd0JsaU1wd2Y2ajVaU3U4SXM3bTBHUTN1Vl8wYXJGLTlGekY4Wnpxb2YxcjlyREpqSUtnQTFkeEY3LVgxaDFJd3BicEdIVzdZZzBYOUNXTGZseDJ2WHpKV0Z5Q1FvUEwyd3o2RGdkcDFlWHFVUE9PM01JLS1yZkpnejdfUUpITW9hdUw5OUN6QlNjNFYxUl93ams2TDBqbnBwMmRBMHFuOVVaODVLQWxXbHkwTmdiTkZjLUZQLUFQbGNZMXR1ZjBLUEowdFR30gGgAkFVX3lxTE5BZ2FsSHNDQ3llcDNxSnJ2S0M5NGtReUdlSW5ram5XUFJmTjBTQXRDRE5BWlVNLUo0N1U0emhTdG1HaWJid3JXUVQ3Zk10bjBTSDJ6MllaaGU0ZU1FQ0RsRmNwU284SVVSU2t3bGFSVjJuUFdqekpvWjltTU1fYkpKV3NNbl9udEdGa3J1TUtIdmVIb3dhcERDUGhoNDBxWWFLT1RjU1NtSFVFbXR4cXU5WHozLVRCU0trQ0RPMmo4NXlLbTNSQUVjbkJ5RjJ3XzJXUS0wT1hsRkZnVktJdXdwUmtjbE03c25MZExMamJXRWtNdXNMOHE2RzJpOGQ3eTFWSjZEcFBrUmVJOGdqZVpUd3poZXdydjZhRDE0U25aeA?oc=5",
-   "fonte": "G1",
-   "ts": 1796687806000
-  },
-  {
-   "titulo": "Pacote fiscal: um tiro de festim",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jSjU3YVVKOTA3QVcwU244U0t3TDlXRFdqdUdfU3l6bU1xWEVTaVN5a3d2YUMzejZiYk1xSGtNXzM2VDctSEZNRG5pRUNleDNKRlhLRGR6cXEteFg3QXRSQnI2RDFaem9o?oc=5",
-   "fonte": "Brazil Journal",
-   "ts": 1796686380000
-  },
-  {
-   "titulo": "Governo Lula aposta em tramitação célere do novo pacote de ajuste fiscal no Congresso",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUVdBSjVjNjB3dFltVUZwVW1nYXFjQV9FdmFQaE04UGtCUzJhOGFfbHd3c2tNYzFwOExxbURnMk5yQUxRNS1LeC1DMTgzd0ZsMmR3Y1FLZm9IV01KTUFLQktlY3VHZTUxZHdWSEVuTkptYWNkZ1dTV3U1MW92V0hIUkRvR21QX2hmaHN2RFZkZHNhN0VfT0hUeHVtTEpLOFZMWGREb1JGTElTQUlWblJqZl9SVGJZcDJTTHR4UEJUQ3VPWVBzbXdSTldNOWxERHNwQ0lzMlQyQdIB5gFBVV95cUxPREJaQUdCeDctWXVwMld3UnhvUmNnd0FycXBvcVNrcklPdThhRXdYMkZFTHljWjR5SC1zbVV0RzR0RjRlUnJrMkpXd0UwRTdTaTRZZFBsakduM2pISGFXRXZlWDJvNHZCS2hZRU1MUWx1dUxFZWM2d0NQaHpZVUd5OVlmQjRsVlNDTThmNzZtTEFxNl8xSlVOaTl2Q3ZOQlBqazdBWGg2ZTg1RFFmcnFBbUJGX2FiQUlYUER4NkJEQUlKQWxxZEFMN1lBWjNyaUdQekxjV3V3LXVQaUIxS3h6bE82Z012Zw?oc=5",
-   "fonte": "Valor Econômico",
-   "ts": 1796685981000
-  },
-  {
-   "titulo": "Governo anuncia pacote fiscal com impacto de R$ 100 bilhões",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYmJUUTVEcWRLQ2lydmF2TTdxOFBYQkVYZVhibGZzRGtTTTh6d0JfU2I2ajc1YWZfU2J0UVRkMmpqY3Z3QkNiZXZJUXF1MXF1TWFXRWZBXzZzZjM5YWQyS09VN0lwejRjVk9VZXYtckZzRXpidnF5QlJNSUp1MFJSNGUwdjM3RC1FS3pxUWt0Q3lNbndJRmZUbThJOEU5cXRJYVdNSHJMME5yZ2VHLUp4am5kWHV2Q3VucTVRUFJhSGZPcGloZ05vdkVVbEtrcDdzbGc?oc=5",
-   "fonte": "Agência Brasil",
-   "ts": 1796685420000
-  },
-  {
-   "titulo": "Governo defende pacote fiscal, mas economistas criticam &#8220;mais do mesmo&#8221;; ASSISTA",
-   "url": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-economia-selic-inflacao/",
-   "fonte": "InfoMoney",
-   "ts": 1796684720000,
-   "resumo": "Primeira noite do evento gratuito do InfoMoney discutiu o cenário econômico e político do país no início do novo mandato, incluindo o novo pacote fiscal, com Guilherme Mello, Gustavo Franco, Jeferson Bittencourt e Caio Megale"
-  },
-  {
-   "titulo": "Governo defende pacote fiscal, mas economistas criticam “mais do mesmo”; ASSISTA",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSTV1Q0wweDluQlhwbzdDcW1mZWtSWkRMd1lQbDBleTlNdGFScUYxMTEyTXlsSEVGX2ROYzFOOHR3WFhWcVI1VnFEV0Mwb08yMW9SUTZJWXozN3JiR091cnhBdWxoN2xEeUhWUmVuNjFfWTNWdUl6bjhiNDJ4VllVR2s0Z01XTElmLVhrbE9UY9IBlAFBVV95cUxNUlp5TmtQYmc5ZVR1a051OEVkMDhud3pyTm5TX2owX0VBczRBcXFxc3FneEFQdDluc0lQS0wyTXA3c0hOazRLamdENU9KcmJ6bUdPMnplbFdUb0o3aHA3SjNnVFhpRkVGZHc0dXotd3NaM3F5b3dzczVGZ1N5V1c4b1M3bWV6TXlmYzIybHljbGlDUkph?oc=5",
-   "fonte": "InfoMoney",
-   "ts": 1796684720000
-  },
-  {
-   "titulo": "Pacote fiscal dá uma mordida nos títulos incentivados e mexe com um mercado de R$ 1,1 trilhão",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSGd1WlhCbl95ejhpcDdFUUtZbW41a0dKMXk4SXpiUXFLT2tUVkEwc2RTNHBCcVJLaVlPamVXSVFtSEREelVUMjVSV214UG1jNHZxMHQ4V2JvWWlqTkI4MmVQTWtzaC1HWXc4RnEtNTFlUUtfQ2VZbU44dlVheTJKcDRqSTlhNUFxRzl4bjV3ckdrOVN1QWZKX1p1V3Bka1FfakEtYVY0SEF0SDBPcXRrSk0wdWdwVFlGbHVYZlQzNmNXdw?oc=5",
-   "fonte": "NeoFeed",
-   "ts": 1796683920000
-  },
-  {
-   "titulo": "Juro alto é &#8220;anticorpo&#8221; contra irresponsabilidade fiscal, diz Gustavo Franco",
-   "url": "https://www.infomoney.com.br/economia/gustavo-franco-juro-alto-anticorpo-irresponsabilidade-fiscal/",
-   "fonte": "InfoMoney",
-   "ts": 1796683787000,
-   "resumo": "Ao InfoMoney, ex-presidente do BC defende que governo deve provar que é possível unir equilíbrio das contas públicas e combate à pobreza, e faz críticas após anúncio de novo pacote fiscal"
-  },
-  {
-   "titulo": "Juro alto é “anticorpo” contra irresponsabilidade fiscal, diz Gustavo Franco",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNamk3amIydUpoMWxxSmpsY052RkVEekp6Wl85cHdDbWY0N2FqQ0VaelpvbUdTQjlBWWkyamtmdlNtZzJZRjhOOHZJTk1NOHNlQ0M2RlVTX3dKSm1ZNWhVWmMyb3Fzc2VUNWJvNnBWQTdyc3ZFOERKNVc5R041d1JxRVNPYmhTZXFFTlRxbFV4WkJCRE5MTVBwdmNpSW9pMkZI0gGmAUFVX3lxTFBNZDJFaWpXNXpWMnVISkh5LUJpYUctU0lBWEgwYllHdXE1UENhaWpMRzBYM2N3XzNCUDV4MDRDWVRZdE52MFJsYlJINjBQLTJ0OU5fSU9IY2JPekxQSnVsMVJsdGJoT2xpR3ZhUTZhQWR3M1BEZWtKNGpTUjRpOXJqS0t2YVpUTFVyYlcyM1JSLV9kdFRNaGgwaV9pOTVCT25fMkhqLWc?oc=5",
-   "fonte": "InfoMoney",
-   "ts": 1796683787000
-  },
-  {
-   "titulo": "Citi corta projeção do PIB do Brasil para 0,8% em 2027",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUFhOYzdGWmFhTWdTeExpVTg2MkQ3Q0NMQTJoam1xSGp1TUFJUVRMTUxLZWtwM0RVY2QzQVdCbmF5RXhOLWlMendTN2szbU02eGpzejFPSkc1WWlvVmtUcWwzbUlKZHF5V05QRXlfWEh1bXNrcjR4TWQ4RTF3cUZrNWUyUktaM2hWNkIxUGZuaFBzcFp2blVr?oc=5",
-   "fonte": "Canal Rural",
-   "ts": 1796683070000
-  },
-  {
-   "titulo": "Dólar tem leve queda e cai 0,24% com reação a pacote fiscal",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZm1mdjNhRU0wYy1DN2l3SF80RkY4M1NDd2JCdmlpTGlQSG1tYllzNjY3bzJja2xaRnNHSzRrSGloUkxxbl9GX1IwMDNVRFlIQ3B2MklNb0x0VG03MzJLRXFOS1gtblJoSW04UlZXYVc1SEhodF9WTmRrNVpqSWZBelU4WlFRdEY1WmNZOXhwZlk5eUpsNVo1MTNra0ViVHlWNzRKbEJB?oc=5",
-   "fonte": "Agência Brasil",
-   "ts": 1796682840000
-  },
-  {
-   "titulo": "Salto anima, pacote fiscal desanima: Ibovespa perde 3,4 mil pontos no fechamento e dólar cai",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aeW9rWl9halgxM1NVT1hGdjJTZmgwdFVzQmtKa1pXRWFwdDdBOUZ6Ujh0NEtJUEhLNnRGdnlVSHh3SERXM0VCenUzckpmX0ozbE5malNxMFdHUGFRRVhLdE5CZWdUaXN1M2N6WDYzVVhEXzZpZ1E?oc=5",
-   "fonte": "Seu Dinheiro",
-   "ts": 1796682621000
-  },
-  {
-   "titulo": "Pacote fiscal prevê fundo para investimentos com economia de recursos",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTUM3TGpwVzhhVkJ0SzBYUE94NjNIczVZU2sxYmhXMHdsdW9nUnJzN2M4UEZsVTljX0s4bXY0MWRURGEwa0k4SG9CWXQ2dmFsSlBBMHhlUGgtVF9jVGpnck9ZazlsVklITVAwTFN2MEhMTkhrMzRnV1dEY3lYTFMtNkoyOFdNZERRam1lcDJVVmRCNndlOEJwSHFQX0dKRHNMejhWdHpMSm1jMDJMRFJweG9Ld1dEODlHVVhUSW5TN2pwRzZ6Q1E?oc=5",
-   "fonte": "Agência Brasil",
-   "ts": 1796682600000
-  },
-  {
-   "titulo": "Ajuste fiscal: Entenda a nova proposta apresentada pelo governo",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSm1ZZjdTTVV5Tnh5M3JIOHhveUlDRFAwUFVIN3JwNEY2MEFOLVF1YjJfQWNidWt4bmZBU19CUldRVEN1dDhVUTlNX2F6dG85OUlPcHItTFc3dXZub2cyNGFiU1dHcWF3MU42ck9lVWo1UW9WMlY2TDdaSDh6aWV3NXJmLWlmazNxNzJHYW1oSlpKbjE5UjhJSmliQWF4UTFsd24tdEN5Yk5KdTRFWVZvc25R?oc=5",
-   "fonte": "Congresso em Foco",
-   "ts": 1796682585000
-  },
-  {
-   "titulo": "Ibovespa cai pelo 5º dia seguido com frustração sobre pacote fiscal; dólar recua",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84ZHRyNDlIcWl4Tk55cGJTWWJlUWlmTzluVXlUdWFGVzJianRMMHRZeGhBM0xjMExLU2dQR1g4WlczQ292d0FxOVhhbW9jaTVMc1NMSHAwVl9zMERiVUt3bFQ1WnpiVVMyZWFJ?oc=5",
-   "fonte": "Exame",
-   "ts": 1796682313000
-  },
-  {
-   "titulo": "Como o mercado avalia novo pacote fiscal do governo e por que as medidas fizeram o Ibovespa cair",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOGlfcFNDZFpXeXFuZWVrUlRjcFZhelRGd0g0by1xMldTTkdEcFdrRVNpMTRKbjFENnRiMlJGeHh1dmY4SDVyc2pTUWNvU01xNmd1ZGNuZDZDUUljanRYRGxmcEMwSEhxWmw0b2JkQUdQREYzdnZoVllSMXBkTlU1ZkhDUmxiV0pfRWQ4T0VlTHZKXzkzQVM3b2xWS09YbE9paDNaNktEekh1QUhlRkIwRjdBRDR0QjMwM3ZlRHducUZhU2U3X2FiZU03TGlfTG1EYVBYblBDSHFVTG15QVBvT0hKRDBBRWdZTEVIOGQ4V0dCcGJLemc?oc=5",
-   "fonte": "Estadão",
-   "ts": 1796682077000
-  },
-  {
-   "titulo": "Pacote fiscal sozinho não estabiliza a dívida, diz Guilherme Mello, do Planejamento",
-   "url": "https://www.infomoney.com.br/politica/pacote-fiscal-sozinho-nao-estabiliza-a-divida-diz-guilherme-mello-do-planejamento/",
-   "fonte": "InfoMoney",
-   "ts": 1796681835000,
-   "resumo": "A proposta de emenda à Constituição (PEC) limita a 1,8% ao ano o crescimento real das despesas, sempre que a dívida bruta subir em relação ao PIB"
-  },
-  {
-   "titulo": "Ibovespa desvaloriza 0,83% com apresentação de novo pacote de ajuste fiscal",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOallMS2R2U3hOczJlNFJfcFQybllabTBFaEtWNENuUEFpYXFIY1VWTEtucFZDZUFBTWlBcE5tcVlwcXJNR3pQelZ3MC1wUDVkVzhiamRCQU9DQ1pNNVh2OE9pU1NsYmVmeWJtU1V6VUYzZlBaVVpRMUxGb2I0QTNEZGNfdmIyRDZEYWV2S19Da2p2TUVfempWSjhockMyeHZfVjloOWJkRVhYT3ZGeXc?oc=5",
+   "titulo": "Ibovespa desvaloriza de olho em pacote fiscal e Super Quarta",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNzM1TmJ0WTBGeFYwLUphTmxGdGpKQzhEOHV1Ukp1TlZ2UHRzTDQxU2dmWHUwbUdxVV90ZzNKbkkxMXlGN0lDV2dDdlZjUzV0MzJzLWJWX0Vrb3dFeUl1blJnU0lMMU9PczZYd2hGZXplLUs3WlVvZXRLbzE4c21kRHQ1TlgxZTVaajIyTUxTcTlGZ1RFbUlyMVR4TkE?oc=5",
    "fonte": "VEJA",
-   "ts": 1796681352000
+   "ts": 1796766823000
   },
   {
-   "titulo": "Governo anuncia pacote fiscal com impacto de R$ 100 bilhões em 2027",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWjhWLXBTWGV3NlhscjR4Y1hLMkNleXJJY3BjamxJUXRmdktHN3hfLXFJZ295LXhBY2FBODB3SDFDLWhNRHJFVmRCMm9oY09jbjhiUkhBXzViNWhIalVhTnFlUGFLc2hSTHpaNkNOaUE2MU1vREN3UmtfYjhrdjNRaUo2UVhzN1hTS09rWlBQYlptV2dXcGxEZzdfb056b2JmRFJhNjdlQW1tT05NRFVtTFNxX1ZPRENBS0E?oc=5",
-   "fonte": "TV Brasil |",
-   "ts": 1796680800000
+   "titulo": "Quais brigas o governo compra com seu novo pacote fiscal",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZTBMTUFEUGRxb3ljNnBHM1N1MkotZHpod2Y0RGcyams1U0FpNnp0Y1dTbFcxb0xlYUdMZEhZcXFOX2stZ1RoQ0xIQTdTZ1ZUVUVfYUtNNF9nZHZDcHNTZ01DSWFZZXpFVkROWmNaSXVFSGM0dXFZWkd0R0NKeWU0cGZYaFNoSnhZZG54SkhJMDh2QmNFSF8teHBFOE5kT1RIZ1NhakdwNy0?oc=5",
+   "fonte": "Nexo Jornal",
+   "ts": 1796766753000
+  },
+  {
+   "titulo": "Ibovespa B3 cede 0,68%, com cautela antes da Super Quarta; dólar vai a R$ 5,72",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWUpVMkd4ZTgwMGdrWm9ibUJXRGJSODRzYlo5Rng3V2dKWi1WTGtuckl2UFlRaGN3QlROdGN6OEVNTUhxY2RxY3RHUmlNZEJLWFNHd2ozVndWXzJuR1hoeVFKcGlWRk5KYUZuX3hDQzhVLWZ2VkhKQTVIaWI3YnlBem1vcVJ4Ylc3cjA5aXRuTjgtdHZNdEZWeGlJcXRXZm9VRFNWSjhsNGpuOHlvXzlFTkRjajlHWGVOYnFCQ3pR?oc=5",
+   "fonte": "Bora Investir B3",
+   "ts": 1796766720000
+  },
+  {
+   "titulo": "Brazil Journal lança ‘O PIB’, um videocast com Felipe Miranda",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1ZKc0hLbTRVR2xqTVhKMnBUY0hEY3J1YTA4MWJESkUyT0xBS2h0VUMwN0wzWDM1clpiNmx3VVFNS21EY3NwQ0ZqS21MeVhSQXp1THBER3Z4eEU0MXZfMllPa1JwR0ZQckFldkVUZ1R0Zml4UXdaMHBiZENucV9INnNUMlk0YkVhYTY1RQ?oc=5",
+   "fonte": "Brazil Journal",
+   "ts": 1796766660000
+  },
+  {
+   "titulo": "Ibovespa cai pela sexta sessão seguida com pressão fiscal, PETR4 em baixa e BBAS3 e PCAR3 disparando",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TbGlHMHhXbUZXbk1wWUZ1WkZhR3FVUjBENFJTVjVBUUtRUDRlWGdtdk5IOC14aHpGU2E4YlVhUFpKTS1McENnNGtvVkxoZmxnY3czMWJVbFJUYWtkOFJJNF9KRFNIN3h2NC1ZREZ4dzE0b2VWSnhYMmY1OA?oc=5",
+   "fonte": "ADVFN",
+   "ts": 1796766473000
+  },
+  {
+   "titulo": "Dólar fecha em alta e chega a R$ 5,72",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdlVpcDh4dXAzT0NOdmVZYUowZXdSNE51dUZ4R0tpVzRfVjlRYnV5dURCUFN5MVVlNTJhT2Z4b2xuYjYwMThyM0pxQ0RSRDRzN0JZTjVjemtQb1NVWWVoT0NzUVZwZGhBZW5ieXNMQm82SFpoN1JYRG1QUUoxc2lROV92dzdLandsV0xHT3hxcw?oc=5",
+   "fonte": "Agrolink",
+   "ts": 1796766120000
+  },
+  {
+   "titulo": "Ibovespa: desconfiança com fiscal pesa e Ibovespa atinge menor nível desde novembro",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-081226-frustracao-com-novo-pacote-fiscal-queda-forte/",
+   "fonte": "InfoMoney",
+   "ts": 1796765990000,
+   "resumo": "Ainda que o pacote esteja na direção correta, agentes do mercado avaliaram que parte das medidas é de aprovação complicada no Congresso e de difícil aplicação"
+  },
+  {
+   "titulo": "Diagnóstico de que existe uma crise fiscal no Brasil é ‘mentiroso’, afirma economista",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFZmcUE0a0VuXzh5aU1BR3FWWDlrRDJNYWVwSzQ4dnZXYldkU1JqdDY4d0ZXcWVmZ1ZYNjcxRjJFZEZKdGJUYkUxdGg0RUV5dE5YQVhQbGJ1ZXMwTDlVZzZUZmtYZU16eWpmT2xTRDFFN2pEdVFicHNRZWRfcWx2RXBmZVFkT2ZrTkV4T3VGZTVZVjdfdXJHbm0ydjl1M1FIQVZ4WS1GSmlNRkFlRHZ6Q1R1SWdKcmNvWmFSal9NVllWYVVV?oc=5",
+   "fonte": "Brasil de Fato",
+   "ts": 1796765700000
+  },
+  {
+   "titulo": "Wall Street sobe com recuperação de techs enquanto investidores aguardam Fed",
+   "url": "https://www.infomoney.com.br/mercados/wall-street-sobe-com-recuperacao-de-techs-enquanto-investidores-aguardam-fed/",
+   "fonte": "InfoMoney",
+   "ts": 1796765659000,
+   "resumo": "Gigante Nvidia oscilou entre pequenos ganhos e perdas durante o pregão, ⁠depois que a líder em chips de IA perdeu mais de 16% nas últimas quatro sessões."
+  },
+  {
+   "titulo": "Ibovespa cede com maior aversão a risco fiscal; ações do BB sobem mais de 7%",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbVRUQjJEbVRJUk9MQ01uUjc4YmwwY0hhdVVfNEx3b0lpd01FbFJUSTJ1bW1BU2lMclZheTdfRnRkQ3ZDZkRhRlJjc0x2M25tRHhsWVVITFdRRFJMdTl0cTctWkkyTTRSTE1xRjkxdmU3MmF5dlRYNjZYZnNrV3F0RG9fT3E0UDBDeWxYWFBmem8zZ0pGSFEtRUJ4aUM2cVE3M3dlSjRWdEMyMGdJNXI0MlhVdUI0cHFnamVtcUhXOGZXU2RPRmUyRHVhNlJ2bzlOWENOVkxB0gHkAUFVX3lxTFBzdUZ2cFViTGdoaWlwUUpFMGMwZ3Fub3ZmMVRncjc4bHdCM1BIUnNZa1A3LWFkNk9hdWI2VTJ2YklWMUJRcE5IZHZqZGdMSjdrSHBKR0t0elFfXzBhalMzQzhBS1Q0dGxZTExhaUU2dnV0X1cyYkpnblc5TzdhdUZMOFdMMlN6VklBVnpncGg2RXFiOUt4bWk1WlUtSTdRaUVySXotV292bjU3NkYtZTBGekJLd2xLc0VlM2llQlNNbEtrOVJ2TmU0b3hkWGpDaFVtblcwZEVxaVJaNnhVN2xmS2VHUQ?oc=5",
+   "fonte": "Valor Econômico",
+   "ts": 1796765495000
+  },
+  {
+   "titulo": "Ibovespa cai mais uma vez, ainda na esteira do pacote fiscal; dólar sobe a R$ 5,72",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/",
+   "fonte": "InfoMoney",
+   "ts": 1796765286000,
+   "resumo": "Índices nos EUA fecham com altas confortáveis, antes da decisão do Fed"
+  },
+  {
+   "titulo": "Dólar sobe e volta a superar R$ 5,70 com desconfiança sobre pacote fiscal",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNjBUUVMyaFdhemZWM3I0SWlJZ0FuQ0h0b2RGNTl0T3hDaDEwOG1LS29oMVEzTmFvaE0zYzFhR1FqcUd5QnpwWFh4VGQ3MW5vd3RLczhBX05MeUNHc21yNHpSV2Z4dDZ3UzBTamx4T1k4RTRoRlYyRGZmUTRWbE5weFVVQXJ2aG5KVHEtVTlNV1hkeU9UT21Oeno2RjNua2pfeExJM3loTk1KUkl1RUQ0cXpaYXNXNjhma18wVFBCZlVRVXpDdlRXM3Y2d3VoeHh5V2syaUhjcw?oc=5",
+   "fonte": "UOL Economia",
+   "ts": 1796765280000
+  },
+  {
+   "titulo": "Ibovespa registra sexta queda consecutiva com cenário fiscal e decisões de juros no radar",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBicUN0V0pMczFnWlF6bC02Z3ZQVDRlODl5TEpKN1lUTHNtWXdTdmNVUENubFFDRXlta1BQVjJVY1M2bDBLcl9QU09xdUFwakZXUDZCSGFRVlg?oc=5",
+   "fonte": "TradeMap",
+   "ts": 1796765160000
+  },
+  {
+   "titulo": "Descontentamento com pacote fiscal faz Ibovespa cair na véspera da Superquarta",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb1lCSVZWajV1RVppaldHYUE2dHJqQnFnTlNEQ1NwV0VIT3dUQVlTUnYydXJiOGgwMkNHNDRhd1JTUU1sbHFzeGI3MEIycjJiNl8yVjVOX1M3bnJKX0NQOFZvcjZ3N3ZTcTVpTEU0TDFPVU9PLVo5QmdIbFVTTElrZFBUa0Z4TlUwTUdfU0laZ2IxRDBHVHd5TmkwTl9KdTlPQWtjdUlXM1FMLTBOaFNUZWFNVW41WmVwXzZieHJqTmI4MThCRUpMeURwNXBVUWM4ZDFOQjlaRDllZ0o5dV9RRw?oc=5",
+   "fonte": "UOL Economia",
+   "ts": 1796765040000
+  },
+  {
+   "titulo": "Relator da PEC do novo ajuste fiscal diz que há acordo para votação nesta semana",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbXlteDZZbUR6Yi1VUDVLV0RaZ284Ty1DblE3d3Axd3JlRzY4bk5fN1h4SlFmM1paYmlMY3F4S3M4c09kblhQMlZrVVRlN19CWGRDMkp3WFRqOGhyb3pHX2xfbnJqX195YnNQMGhHa2E1dVlpSjB0Q2ZKQjNXemFiZE1HaVF0Slk4Y0RPUGRwbmNJVUxyV1BwcmQwQUlfemFRVk1SQlUxMjVVc3AxYnpkZHhZbWUtb1ZvTTlTb1pydkF0bjBRZ0VDRkx1LTBoWVpMTk1UQtIB4wFBVV95cUxNLUVNQzBoRmpsVS1xaGd2UlVKek94X0t5cnFZTFpqOFpOMFpldTlMOXZ1cGNmQWJFN3N0dFV4cEVlcmZ4Z3hPUE56R2tHUUJJQ2k5S3FraTZhanFMdC11VTdnNFJKWmQ1amJ6WXd6QldGSVZ1d1RvY1NrX0dDZURsSkVDTnEyYi1RRmtZTnE2LVlJRUVqNWRTVmtDZDZObFVxUkxpX29sTGRNZEZKOG9mZDk2NV95eDFRVHBIYjNkdUJmUTR5R3dVZ3VZMWpwM1FkOFY0c3pySW9uLVB3ZWxWVjZCQQ?oc=5",
+   "fonte": "Valor Econômico",
+   "ts": 1796764408000
+  },
+  {
+   "titulo": "Copom encerra primeiro dia de reuniões em Brasília",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3d3SjVfVW41cU9pQVI2NXNGRXA1dWdlOUdNS1ctY2dTOW9fV3dpSDAyTkJtQTROZEJfcHVTYUVJM3hQT25iaGhURGZ5RFlnUzlpcENmNEhabERqU3JoMWRCdmR2eWpPekw4VmhENGVqR3hUQlA2b1BRbm9iMF9rSUlMOVkzMm5ydnRGNmJFYVFGcVk4TEkwVkVkTHRfbTdVQ0I1MzVJVlo3RS1t0gG7AUFVX3lxTE1ZeXNoVmpRM014bWNhSS1yYkw1V0tsYjEtWWd6RU9iUk10QkNESFB0eDB1ZGU5RUswVEhBMUhPT01DZ1M2dkdkSkRfYUV3TkNmZ09BM2I4VS1ST3YybXEySGVNVkptZ0JzYXByV3FvTWNJak12blNTY2c2Nlo3RzJfSUhQbTg4X3h1X05pVkFXVXAtV2JxSUZ4R01NTWFRTkFLWUhNN2xZcWFFVnhwbFktbFdkY0NnLVdvYUU?oc=5",
+   "fonte": "Valor Econômico",
+   "ts": 1796764370000
+  },
+  {
+   "titulo": "Ibovespa fecha em queda ainda sob efeito de pacote fiscal; BB dispara",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaDY5Z3dQc1ZmcGlocnB1YXg1Tnp6ZVNHZk1RMjg0Q3BDcDRBdjRjaDl6ajExSFU1ZkhTQmh0V3Q2cV95LUwtR1VqZFZUU2RTLVNVcnRRcVFWMENwTldDX3ZtR2tVYzRHQlRmQTM1eHhFVk1xQmhYNEM3aVdmS2Z2UEFnaVpBdGJZcFAxMDl0dFo2MV9YWncxWEdpRjhaTVJNRm9xa3d2SEFKY2FFOWJnVmd1eXZYNWtRWi1yblh4LXVSTEVBSkFr?oc=5",
+   "fonte": "UOL Economia",
+   "ts": 1796764089000
+  },
+  {
+   "titulo": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
+   "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
+   "fonte": "g1 Economia",
+   "ts": 1796763342000,
+   "resumo": "MIlho pronto para colheita. Wenderson Araujo/Trilux/CNA O novo pacote fiscal apresentado pelo governo federal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram Imposto de Renda (IR) no país. A projeção é da…"
+  },
+  {
+   "titulo": "Dólar fecha em alta a R$ 5,72 com desconfiança sobre pacote fiscal",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZFlZcmZiYW4ycjBJNHZmeEZYMVlnLW9aT2F4dWtiSF9YWmJjWTFaUFpFRWJrLW0yZV9sczBLbklWcTRVZXVmTHozLUxTSXROWjdKS0xPYXNyeE82NjZRWUt4ZDZYazdJVFZFRUxkY3NoRHBZSTBWb202N00?oc=5",
+   "fonte": "ADVFN",
+   "ts": 1796763223000
+  },
+  {
+   "titulo": "RD Saúde (RADL3): GLP-1 voltam a oferecer potencial de valorização para as ações",
+   "url": "https://www.infomoney.com.br/mercados/rd-saude-radl3-glp-1-voltam-a-oferecer-potencial-de-valorizacao-para-as-acoes/",
+   "fonte": "InfoMoney",
+   "ts": 1796762700000,
+   "resumo": "Para os analistas, potencial dos medicamentos emagrecedores ainda não conseguiu ser incorporado às projeções"
+  },
+  {
+   "titulo": "Petróleo sobe com tensões no Oriente Médio e recuperação das importações chinesas",
+   "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-08122026/",
+   "fonte": "InfoMoney",
+   "ts": 1796762660000,
+   "resumo": "Segundo o analista de Inteligência de Mercado da StoneX, Bruno Cordeiro, dados oficiais mostraram que as importações chinesas de petróleo superaram 12 milhões de barris por dia em novembro"
+  },
+  {
+   "titulo": "Novo ajuste fiscal do governo terá impacto no FPM, na educação e em repasse direto aos Municípios",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM2UyTUJ6M2llNzJ6bk9RdHlQZm10NGhKQmIwUmN3aFlLX1dsdHBFeXhvN3IyX29NaDBmLWhFTWVfbzNRZU44OVdDRkdXTWVjQTh6Y2NsM09URmlTSWpGdGpzS2U0bTVuMlhWRXJHOWZlemI4a3RKWG1PY2owWnhYWVNYdFlsa05QdmtEOXBicUdOWjA5Y3BabDFkNFJITEh1Y1d0SjNKTFE0Z2hrSUZocWlYZlZnVlVoclFEWDIzQzNtUXdUTDF4V1I4WWVnc1VHaHc?oc=5",
+   "fonte": "Confederação Nacional de Municípios",
+   "ts": 1796762588000
+  },
+  {
+   "titulo": "Mirar no salário mínimo teria baixo efeito fiscal no curto prazo e afetaria justiça social, diz ministro do Planejamento",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcEVCX1UyRFF0MGY5VkNmXzhSbGphb2FneVVweHNlaVBmSzNZeDJIRXlJNUdwUU9pa0htekdncW1VSUdocTBLSmpzSXpxTW1pX1VWbG9ha0FsU3I4VWlEV1BjU1dTTTN2S1hjQ3p2X3JQcDhBWk9hUHhzZEM4VnBKdzVZWXRoZWpPZDBDYXVBR2E5M2NPOXdVWNIBpwFBVV95cUxOQjR0M2F2OVZDNWJvNmZ6ei1xd3FPN29OckMtd3hXQmw3MU9LOEhiSGNKM1hwVnhSRTNFSndPSlBoQkJrQ0NINGs5UVUzSWF0T1l4bmdPdHI4MnBNaHFjeFNKcGZxQ1FFeXE4MXRMS2ZRa3dRaWVNWml3WHhpelFSSjV2MHlKTUc0Zmh2X3g4NXJOcjVLNEVtUTVmS3RVeUJFRER4cVE2WQ?oc=5",
+   "fonte": "O GLOBO",
+   "ts": 1796762549000
+  },
+  {
+   "titulo": "Taxas dos DIs fecham em alta com desconfiança do mercado sobre pacote fiscal",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcDBQaFViRXJxOWJoYW5uaWlWM3lPaTFkMjVVWkVVbmdUWDJfUXRJdTYwYzJ5amFHSHlEUVo4eXFSRnJhYjQ3YkY5WF90U1NUajVvOWpwd3JOaGRHNDB2ZDg1RGhaYWI2RGgtNTlfd3ZnRlYzT2k2RjBOQVA4SGx4QXJabVJPTnNmN2lVUElDY1NSWXhTaTNCVThkbUxlUU5ZMWx2WVUzbU5mdEVGck04RnNWekFGQQ?oc=5",
+   "fonte": "InfoMoney",
+   "ts": 1796761989000
+  },
+  {
+   "titulo": "Setores criticam imposto sobre web e tributo a bancos em ajuste fiscal",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcFk1VHh6M2cxeDRjbDctOWdfblBBVzlVem5VdWFrbHF3LUJ5OW9MZnBlMTBmNTFSVVhZNnJzSUZSMWVHLXp4SWVJbWZELU80eE9KbnpHdDhTYXRwb082dmdNTW85VUE2MUU1VF93dzBJTWN0NmE0bDFDc2g5R3FXQ2hDdWRFX2pDZDJWcWFIU1VRRjFEVmVVVDF2WGNlU3NzcVJ2U05QMHJ2T2wxcHBHTGlVS3kxc3Y2TlVOMWQ0OGp4azB6ajhtcjB1UnU5QQ?oc=5",
+   "fonte": "UOL Economia",
+   "ts": 1796761927000
+  },
+  {
+   "titulo": "Dólar fecha em alta de 0,58%, a R$ 5,7246, com novo pacote fiscal",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXV6T1N0OTBMNzVWdTFqcnJCUG9peGNjNWstQTMwQ1RJNmt6WS1DTXZ0SlZXamwwaC1JelA0V296cm1OUDB5b18yTTZTOV9qbmhyTm9WNmUwZjhpTzM3M0FQV1hWSzJqVkRWVGdZSzZKbmZ3ZWNBbS1UQ3l6N2s1MnFMOVdBeEg1eHktZ05aeXpTa0VGcnlHcENCRQ?oc=5",
+   "fonte": "Money Times",
+   "ts": 1796761920000
+  },
+  {
+   "titulo": "Mercado reage mal a pacote de Lula: Bolsa cai e dólar vai a R$ 5,72",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTTd3QjBzN0E3QVJlalF2VVBaYjU1Rk9PdGhTZkpWVDVNcEdLYzRVN0YxME5td2QwUVdMRE0wczBKbkFwa3ZjYzc5MmhnUGpibGtId0ZVOFR5RTJnckpudzNEVDRUbmxlTzdUSENEUFNnTWdBN1otLWFmaWd6TTNKeTJzN3ktd1FBZEV5V09MS0dhM3phdThtNmxNaF9HT1Z6WkNqZm1xaWYyMXpy?oc=5",
+   "fonte": "Poder360",
+   "ts": 1796761905000
+  },
+  {
+   "titulo": "Pacote fiscal deve prejudicar 55% de produtores rurais do Brasil, prevê CNA",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSkw0QW55YWlkTk5yYmRYRk1GMGszSUlEeDJhYk50cG85a0RXa1E5X0lrSmtaejE1cmJxRVdLVXE1UFhOYXp5cFhqeDFSXzF5ejFyaFJCYkF0WHQwRVp5VkRLY1dhdXc4UHRNZVI1U0JpZkhTNU5tQ2VVdGR0R21nWVRrMmF0WlplSGdRX3FFV0R2N0tuRFo2SXlXNWtlRktQZFpValYyRlFKbHRr?oc=5",
+   "fonte": "CNN Brasil",
+   "ts": 1796761748000
+  },
+  {
+   "titulo": "Dólar fecha longe das máximas, mas sobe a R$ 5,72 em meio a críticas ao pacote fiscal",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcm5yVVktMHNBdDRtd3NCdVk1bGt6QjVyZERYVlJVMzRQRmpNakt5YWg2ejVtZXZKU2hxQThSMmJoekxqWVV3ckR4R1dUcVhWQlgtWmc5WTdYb3BSOUhmanlnbFB5Sm9VUVFOODhiOFhtSm1fWXFCdUJDSmplbDRrU3FZeFVYT0tXRGZzV1RVME5URzlqNENLMnlmaUHSAaIBQVVfeXFMUFZHSzI1VkJmaE13Y1VzVmNud092cXRnMU90UjZUb3lzRzNaV1JaMUpEOEhGbDVsVUtwbWV2aGZ5MGtUX2pxdlYyNlpVNHVaMXFRcEpGaUN4VGJGMjV2QTkyYzdVY0cyY0NJaGZ2X3h2US1raGgzbjJ5MzhhTHN3YWtIQkVleHlFMXg4WS1naVhUa2szY3V5ZWhjcjZxS01yQlZ3?oc=5",
+   "fonte": "InfoMoney",
+   "ts": 1796761650000
+  },
+  {
+   "titulo": "Febraban diz que medida do pacote fiscal vai enxugar crédito",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT2RpMkxhamJUUHZYQ3Bxbzh2NXdqTWlpZmFWalBqY0NiYTN3RVQtV2lVNDRVN0RFVjdMbFAwOWF6ejc3QTU0bTlMZ0ZYYTkydmoxdXRvUi1uOXB1QVQ5Y25uMFRzOFRCN1dsVmVXWnktWHVIbzhhT092RldVSUM4d3lVMWFWeE5yS21sSHl2VkRCNDkzRE9YVjl0TGFIdlNDRnVXRHViRjR0QkZwSzJKQUF1TElaVzh6X3fSAcgBQVVfeXFMTVVERWVxYmFFUnJRUlJJOXJPeFFhSGpvLUo2Q21Fa19kVEoxOEk4YnpsNlpQWUhyTkVfa2gyeFpyQjctdGJFOGxTNVN5YWtPU0FfTjZRZ0RfMUFHQUczVklHVGpYal9ZNVVvUGZXM2NrMmNCaUhaRkVUUnRoSVIxQUVTb0ROQy1MNVlmQVBBY3draWR4SEhvZzJZUU40b0Z2RUY0RGV4ZDJPMTc1ekpWNmlZc3NKWWFyQ1NUbXF2RjlVdkVZQUZiSHo?oc=5",
+   "fonte": "O GLOBO",
+   "ts": 1796761619000
+  },
+  {
+   "titulo": "Motta define relator e diz que novo projeto de ajuste fiscal é prioridade na Câmara",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb2poeERnY05NZWxsaXdLZUszbWlDM1A4S3p4TTFHVkRrMGE1TnN1b2pwS1c0bVVRQnNFQkZ0TDF0Nmw1S0YyMldQaEpvekRWMmF4bDNVWU1uNF9kc0gtTnkxRUZXRVlBeEdWRVMxSHp3ckdMSEJvenJaUkk0UGk3ZGVJQVZwb3ZYaVRCTXJLY2pXU1JtV0s0bkk5bWR3NjI4dVM1dHBRWE41aUdfaXdlSGRHNElvS21tb3pJWWotWFhQVVBZV1E?oc=5",
+   "fonte": "Brasil de Fato",
+   "ts": 1796761500000
+  },
+  {
+   "titulo": "Dólar termina sessão em alta, mas se afasta da máxima de R$ 5,80",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSnZvNHNFQ2pXRjE5STAzS2FROVNqcElqTzU4TWxFc1BYcHV1c1hlVlMzNWVlT1ZRQ185d2huSkI2TG1tRjA1Y2FPbGc4d2Q5Y0VnUDVRREZRQjVLOHVJTkkxd3gzdGt4VjloR0RmWC1CNExrMzlCZGxzempQTkMtYWtCZUxwaUlfLXoycUpaUnI0Umh3ZHFQZ2lsbEZhMXJfcTNCUU81d3dnLW9xZ2pmd1VQV3VhZ1hIVnRj?oc=5",
+   "fonte": "Valor Econômico",
+   "ts": 1796761036000
+  },
+  {
+   "titulo": "Dólar sobe 1,54% e se aproxima de R$ 5,80; Ibovespa recua",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWGwyWmxieTJHSjRmTlNlYlRjcFFKOThHQjlBTjZROHplRGM5WVZ4NXI1M1c5YWt5OEpMaU1EenVjVmhUcmJKUldPWDh1Q2h1WnZ2MkZoR3FncFJZYzhaZ2o0TERlRkpGT3I1SllRaHVXY0VHdG55SXpOc2tzWHo3NWwwb3hBQTVlXzFLcV9qcDVXMjg?oc=5",
+   "fonte": "Canal MyNews",
+   "ts": 1796760960000
+  },
+  {
+   "titulo": "O novo pacote de ajuste fiscal anunciado pelo governo",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOVllOXI2eHRlMzdCMUxSMFVyQUpFVWUydDlVdEt2YUhWcHdnVEJlNXg3dXVMckNzLW8waEpaSi1WZFpSaUlTT2FselYxQVpXT0dnZmtPcktPeUpiTlE0Nk1CUXdQVjN4UzZudFdpdHhqY3dVdV8tZW9uaE9kR0JTMkxMOUd2R0x6d3dMcmxLcw?oc=5",
+   "fonte": "Monitor Mercantil",
+   "ts": 1796760700000
+  },
+  {
+   "titulo": "Dólar sobe a R$ 5,72 e Bolsa cai com pacote fiscal e superquarta",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmtfWl9MNmdFRHlHMVRSeWRlZUluRVRHNmV3NDh4NGQ3NmR1X3Vnemp1aUlFdkhPbGJTa0V1LWJrQXRyT25Sa0Jlblp3N1ozcjhBVkJwWFhGRmpOQ09mTmZYc2FwUnRlYjNEYUJPWE93Qk9NSHRXYTZQbkRwV1kzU1dHNWNBaHZYdjlsNl9YVVBXRERIaWtLME1xaUxUYlFzYWFaWTBtaFN1T2o5RXlEVjU4MUpVZw?oc=5",
+   "fonte": "UOL Economia",
+   "ts": 1796760511000
+  },
+  {
+   "titulo": "Hugo Motta prevê votação do pacote de ajuste fiscal nesta quarta",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1lOS0VfSHRvR0xIMVBVeXIzRDdHSE9fekg4aGRMbE1QQjY0a0puMkdsSUdxNmd1anQwVEZwTk5uZEpXUVg1RlY5ZDNXdW1IbzYyRnRrSXJCN3RJT25ZTy1rVEFhcExSRU9ROVBWaEV2ekJQV1VKeUVEc0RjeWpCdlcxQUlhQ0Y4VVMzeWJma0oyQ0RUTk5aM0NqTTlqZF93U0M1TnJ4aVlKWEpSd2RiOE9kWmY?oc=5",
+   "fonte": "Congresso em Foco",
+   "ts": 1796760242000
+  },
+  {
+   "titulo": "Bancada ruralista fará oposição à tarifaço fiscal proposto pelo governo",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON2ttYUJqLUVET09RLVNMZmhZSEZsSHdrUF9wdzY2WjRjdmgtUmsyWGVJU3J4ekVFazVJWWdldUZvQjg2c2txLUdSQklUS3RQbml0NU9lMm1UQmhCYWlnMlNVdTU3b3NsZ1FWNmxpVE9PNnFWVTFTOTZPT09iMEpSdmQ3NVVFNGFkYXJuTVVwSk9DSDBibHNzSHpGczZyRVZheVVxN0VGTTlBMVBBQlAwODRWUFNhVlBnazFsVTB3?oc=5",
+   "fonte": "Agência FPA",
+   "ts": 1796760238000
+  },
+  {
+   "titulo": "PIB negativo, inflação acima do teto e emprego: os dados que o BC tem em mãos para decidir a Selic",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS1V3UEJ0SFk1MjNjWlVvSlRmeEJBU3R4ZUt6Qm9ranVBVWxhNWJNU2VVcFI5WEZJdEFXNUdLcG8zSF9LNUZEV3d1bUxUa05Ba0dMbXlsbk54R0Z1eXdWYVFtVHVzaEkzc2VDU1dXbWxEVnl4OFFhbFl6R21XVU5WZWdjb1gwLXEyMzAyVDFBYlZfZ0NFX0dZXzFtRTVNVUJzN21Ic2dOc3FBVnZFUURQM05JM01vS0N1MWNZS3dHckVNdFpWTVViMVBiRWc?oc=5",
+   "fonte": "Money Times",
+   "ts": 1796760000000
+  },
+  {
+   "titulo": "Motta diz que Câmara dará 'total prioridade' para PEC do ajuste fiscal",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeklydGJtMmU1cHU2dkI2blgycFp1TWo0TVZSYUJOZk9YTlM0a3U4elNhcnQ3b1d5NjlxUFRJMjFjc2pRUVVyLXZSc2ZkaGNNcXlTdEFMOFVob3pKTkE1cFdzYktta2J5dkZicFpVbTlYcHhWV1E2QThXMjJJeGFwaGQxUnJMVmpfdmUyYVJVRTJscVhkX3NFSkxVTVJTTkFNWHJZWVFpNE5leHotOUFxRWI4MnB5T1N0N3JueDBlckVXcTlUdTU0?oc=5",
+   "fonte": "UOL Economia",
+   "ts": 1796759563000
+  },
+  {
+   "titulo": "Crédito tributário para bancos no pacote fiscal deve ficar restrito a calotes do agro",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdHlNNTEybk16LTJCd3dYRGh0X2MtMnU2b25fSlJsUW1RY3dVQTAzNWJtd2swTXFVdUxReWROUExYalpqd3N5UWhDNDlyTlpJMnlWWnFtNkRuQnpaaUpBYUo4UE1TN3ZVeDY2LUJMOHZrTTFZTG9QLUhhMGhtLUREVnZIR3g0MU5mQzg0RW9xVWN3RDZ4X25XOWx2MERESllUTmUtOHF1V2dMX0VKblRYSlRjTjAzSjRtZlJsS1RsNFdKcVUtWHJ3VUJSS0tNMkc2X2pUQ0EyYlhweEXSAeoBQVVfeXFMUE1IZ3RjbEo3NUtEMmh2UjA1Q0FHdElFLUpCSW5xYXJzZGFBRXFyVTRaX1pXTjJLOFRwV1NvZ0VvRGtZd2JWOEowbEkycm0yUEZGSktLS0FFTXpWbWZqUUJ0aUtSRlJRT2lRVkY1TUhvTnM2WUJFMi04dkFJTFBCU2NSajFaNXo1QTdubnpCbVNuUW9TWU01RTE0VE5KSGZ6TTVOenJXai1qT29oaFo5Nm9DUFpGV0tTVmtqeXJCbnA4QXMwOEFoM1Qza05lYnZjeEo0X1ltVlhpcUg2WGl3U0xjZDJiVUp3Z1VR?oc=5",
+   "fonte": "O GLOBO",
+   "ts": 1796759380000
   }
  ]
 }
