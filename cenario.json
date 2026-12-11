@@ -1,68 +1,7 @@
 {
  "versao": 2,
- "geradoEm": "2026-12-11T07:53:50.273Z",
+ "geradoEm": "2026-12-11T10:57:29.336Z",
  "fontes": {
-  "ipcaMes": {
-   "v": 0.14,
-   "ref": "2026-10",
-   "hist": [
-    [
-     "2025-10",
-     0.09
-    ],
-    [
-     "2025-11",
-     0.18
-    ],
-    [
-     "2025-12",
-     0.33
-    ],
-    [
-     "2026-01",
-     0.33
-    ],
-    [
-     "2026-02",
-     0.7
-    ],
-    [
-     "2026-03",
-     0.88
-    ],
-    [
-     "2026-04",
-     0.67
-    ],
-    [
-     "2026-05",
-     0.58
-    ],
-    [
-     "2026-06",
-     0.16
-    ],
-    [
-     "2026-07",
-     0.07
-    ],
-    [
-     "2026-08",
-     -0.32
-    ],
-    [
-     "2026-09",
-     0.82
-    ],
-    [
-     "2026-10",
-     0.14
-    ]
-   ],
-   "at": "2026-12-11T07:53:50.273Z",
-   "fonte": "IBGE via Banco Central · SGS 433",
-   "url": "https://www.ibge.gov.br/explica/inflacao.php"
-  },
   "ipca12": {
    "v": 4.63,
    "ref": "2026-10",
@@ -120,7 +59,7 @@
      4.63
     ]
    ],
-   "at": "2026-12-11T07:53:50.273Z",
+   "at": "2026-12-11T10:57:29.336Z",
    "fonte": "IBGE via Banco Central · SGS 13522",
    "url": "https://www.ibge.gov.br/explica/inflacao.php"
   },
@@ -209,7 +148,7 @@
      13.65
     ]
    ],
-   "at": "2026-12-11T07:53:50.273Z",
+   "at": "2026-12-11T10:57:29.336Z",
    "fonte": "Banco Central · SGS 4389",
    "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicotaxasjuros"
   },
@@ -343,7 +282,7 @@
      13.75
     ]
    ],
-   "at": "2026-12-11T07:53:50.273Z",
+   "at": "2026-12-11T10:57:29.336Z",
    "fonte": "Banco Central · SGS 432",
    "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
   },
@@ -432,25 +371,9 @@
      5.7344
     ]
    ],
-   "at": "2026-12-11T07:53:50.273Z",
+   "at": "2026-12-11T10:57:29.336Z",
    "fonte": "Banco Central · SGS 1",
    "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
-  },
-  "focusIpca": {
-   "v": 5.1822,
-   "ref": "2026-12-04",
-   "ant": {
-    "v": 5.1715,
-    "ref": "2026-11-27"
-   },
-   "prox": {
-    "ano": 2027,
-    "v": 5.316
-   },
-   "ano": 2026,
-   "at": "2026-12-11T07:53:50.273Z",
-   "fonte": "Banco Central · Boletim Focus",
-   "url": "https://www.bcb.gov.br/publicacoes/focus"
   },
   "focusSelic": {
    "v": 13.75,
@@ -464,74 +387,151 @@
     "v": 13
    },
    "ano": 2026,
-   "at": "2026-12-11T07:53:50.273Z",
+   "at": "2026-12-11T10:57:29.336Z",
    "fonte": "Banco Central · Boletim Focus",
    "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  "focusIpca": {
+   "v": 5.1822,
+   "ref": "2026-12-04",
+   "ant": {
+    "v": 5.1715,
+    "ref": "2026-11-27"
+   },
+   "prox": {
+    "ano": 2027,
+    "v": 5.316
+   },
+   "ano": 2026,
+   "at": "2026-12-11T10:57:29.336Z",
+   "fonte": "Banco Central · Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  "ipcaMes": {
+   "v": 0.14,
+   "ref": "2026-10",
+   "hist": [
+    [
+     "2025-10",
+     0.09
+    ],
+    [
+     "2025-11",
+     0.18
+    ],
+    [
+     "2025-12",
+     0.33
+    ],
+    [
+     "2026-01",
+     0.33
+    ],
+    [
+     "2026-02",
+     0.7
+    ],
+    [
+     "2026-03",
+     0.88
+    ],
+    [
+     "2026-04",
+     0.67
+    ],
+    [
+     "2026-05",
+     0.58
+    ],
+    [
+     "2026-06",
+     0.16
+    ],
+    [
+     "2026-07",
+     0.07
+    ],
+    [
+     "2026-08",
+     -0.32
+    ],
+    [
+     "2026-09",
+     0.82
+    ],
+    [
+     "2026-10",
+     0.14
+    ]
+   ],
+   "at": "2026-12-11T10:57:29.336Z",
+   "fonte": "IBGE via Banco Central · SGS 433",
+   "url": "https://www.ibge.gov.br/explica/inflacao.php"
   }
  },
  "estado": {
-  "ipcaMes": {
-   "ok": true,
-   "em": "2026-12-11T07:53:50.273Z",
-   "ms": 873
-  },
   "ipca12": {
    "ok": true,
-   "em": "2026-12-11T07:53:50.273Z",
-   "ms": 880
+   "em": "2026-12-11T10:57:29.336Z",
+   "ms": 798
   },
   "cdi": {
    "ok": true,
-   "em": "2026-12-11T07:53:50.273Z",
-   "ms": 885
+   "em": "2026-12-11T10:57:29.336Z",
+   "ms": 811
   },
   "selic": {
    "ok": true,
-   "em": "2026-12-11T07:53:50.273Z",
-   "ms": 954
+   "em": "2026-12-11T10:57:29.336Z",
+   "ms": 1033
   },
   "dolarBcb": {
    "ok": true,
-   "em": "2026-12-11T07:53:50.273Z",
-   "ms": 890
-  },
-  "focusIpca": {
-   "ok": true,
-   "em": "2026-12-11T07:53:50.273Z",
-   "ms": 975
+   "em": "2026-12-11T10:57:29.336Z",
+   "ms": 841
   },
   "focusSelic": {
    "ok": true,
-   "em": "2026-12-11T07:53:50.273Z",
-   "ms": 1068
+   "em": "2026-12-11T10:57:29.336Z",
+   "ms": 935
+  },
+  "focusIpca": {
+   "ok": true,
+   "em": "2026-12-11T10:57:29.336Z",
+   "ms": 1118
   },
   "dolar": {
    "ok": false,
-   "em": "2026-12-11T07:53:50.273Z",
+   "em": "2026-12-11T10:57:29.336Z",
    "erro": "HTTP 429 (2 tentativas)",
-   "ms": 5393
+   "ms": 5460
+  },
+  "ipcaMes": {
+   "ok": true,
+   "em": "2026-12-11T10:57:29.336Z",
+   "ms": 5963
   },
   "mercado.ibov": {
    "ok": true,
-   "em": "2026-12-11T07:53:50.273Z"
+   "em": "2026-12-11T10:57:29.336Z"
   },
   "mercado.ifix": {
    "ok": true,
-   "em": "2026-12-11T07:53:50.273Z"
+   "em": "2026-12-11T10:57:29.336Z"
   },
   "noticias.g1 Economia": {
    "ok": true,
-   "em": "2026-12-11T07:53:50.273Z",
+   "em": "2026-12-11T10:57:29.336Z",
    "itens": 100
   },
   "noticias.InfoMoney": {
    "ok": true,
-   "em": "2026-12-11T07:53:50.273Z",
+   "em": "2026-12-11T10:57:29.336Z",
    "itens": 10
   },
   "noticias.Google Notícias": {
    "ok": true,
-   "em": "2026-12-11T07:53:50.273Z",
+   "em": "2026-12-11T10:57:29.336Z",
    "itens": 100
   }
  },
@@ -541,7 +541,7 @@
    "ref": "2026-12-10",
    "cot": 1796937720000,
    "var": -1.5142048158370596,
-   "at": "2026-12-11T07:53:50.273Z",
+   "at": "2026-12-11T10:57:29.336Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://finance.yahoo.com/quote/%5EBVSP"
   },
@@ -550,17 +550,105 @@
    "ref": "2026-12-10",
    "cot": 1796937720000,
    "var": null,
-   "at": "2026-12-11T07:53:50.273Z",
+   "at": "2026-12-11T10:57:29.336Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://www.b3.com.br/pt_br/market-data-e-indices/indices/indices-de-segmentos-e-setoriais/indice-de-fundos-de-investimentos-imobiliarios-ifix.htm"
   }
  },
  "noticias": [
   {
+   "titulo": "Minidólar (WDOF27) retoma força compradora e mira novas resistências",
+   "url": "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-11122026/",
+   "fonte": "InfoMoney",
+   "ts": 1796983860000,
+   "resumo": "Contrato avançou 1,80% e voltou a negociar acima das principais médias móveis, mantendo viés de alta no curto prazo."
+  },
+  {
+   "titulo": "Day Trade hoje (11): Ibovespa se aproxima de suporte decisivo com IPCA no radar",
+   "url": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-11122026/",
+   "fonte": "InfoMoney",
+   "ts": 1796983380000,
+   "resumo": "Índice mantém tendência de baixa, enquanto dólar futuro retoma força compradora e Bitcoin futuro volta a recuar."
+  },
+  {
+   "titulo": "Trabuco terá de apresentar novo ajuste fiscal nos primeiros 100 dias, diz cientista",
+   "url": "https://www.infomoney.com.br/politica/trabuco-tera-de-apresentar-novo-ajuste-fiscal-nos-primeiros-100-dias-diz-cientista/",
+   "fonte": "InfoMoney",
+   "ts": 1796983200000,
+   "resumo": "Para Amaro Grassi, da FGV, medidas anunciadas pelo governo devem ser aprovadas pelo Congresso, mas tendem a ser insuficientes para reverter a trajetória da dívida pública"
+  },
+  {
+   "titulo": "Câmara conclui votação do ajuste fiscal que taxa big techs e bancos",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLXhWVEY2b3MtdzkwTXlYTW5uMUhpd2NBLUhqVFhJa0RMZHdsMEd2RVlWSHFOVWFZT0xHTGt1dGFTUUpLMWF0V2pPUTctejJTMkdBb2wzVmdPX0dqdGRFY1otelRvaTZFTjNZZE5lMUloYzdMeC1rWDllTVAwU1k0eXdCYU9WV01fdldZX0tlSDRxRlZYbm1GU2gyVmhBRW5mUjlCV29EaGZtWXJyaDdYTEFZNFJIbVFI?oc=5",
+   "fonte": "Congresso em Foco",
+   "ts": 1796981895000
+  },
+  {
+   "titulo": "Câmara vota mudança na PEC fiscal para liberar doações empresariais a campanhas",
+   "url": "https://www.infomoney.com.br/politica/camara-vota-mudanca-na-pec-fiscal-para-liberar-doacoes-empresariais-a-campanhas/",
+   "fonte": "InfoMoney",
+   "ts": 1796981728000,
+   "resumo": "Centrão articula para superar versão restritiva aprovada por senadores"
+  },
+  {
+   "titulo": "PEC do ajuste fiscal: veja como votou cada deputado e partido",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTnNybXpUdm0wWkJzTm42VllXcXN0YzFEM05DRF8tS090NzZ4MVpycWs4eHYxSjJxU1NLcm4zYUd6UkVCVXZabkk0dHllRkVGOUxmMmNqVEdPT1hYRTJWQ0FiRXpkTm1JNV80QW83Y3dUMDJJRU9zYXBORFZyZkU3a3VoRzlfdFBTQUNKSzZVN3pCSkNFWHNRZHhTZEEyR19S0gGmAUFVX3lxTE1KblVGV3pBTzd3a3RYbzduX1ZZWTNUN3MwVHphWEZ5Mzd1VXd1QS1FNjBWbEhXMTQ1RDFJemdPX0JkSWRKYnA2dFJNaFpqcXhWQ3lETUM3VFFublB1aE1INE5YZy1xT2Q0aHBJallNSjV2Z1BEUXlkcXZHRHpVVmF6UTR1VzFmZi1zMWk3OFJ1Z2lHV0hibmJlWXVQVXNCa2JrbUhKUlE?oc=5",
+   "fonte": "InfoMoney",
+   "ts": 1796981098000
+  },
+  {
+   "titulo": "IPCA, IBC-Br e avanço do ajuste fiscal são destaques desta sexta",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb1pLV2tHQzNVdFlsa3lBdmZCZVAxRFdvMnhUYmR2b19KQ2lMLUdDM1dSVGNFTzIzNkozVVBaQmY1MGJqYkJBV3J5dFEzTURnS2JEcEpSdmhkWjFOOG82V1hnR3FMOG5aQ3k3R0RvRHJLSUhoZHFtaXYyeUFEVzY4Wjhaa1JfSXdoZWZza2FFV1I4d9IBlwFBVV95cUxOc1Y1VC1aVzRQWEJRRHdiMVd6Ul82cWlYd0NMamxMdFFndTlmS3EzNmpkSTBiNl9rOVJpN0dPU0dHWGl5YTU4dENnSkpwaThPSERzOS1kUU5rc18zdnlXMWhHV2ItQmppV0U1em1LcHRabkNXRWZjNGFXUHkwRzZ6Vmt2Y2x1QkI3ellHeV85WlR1azBHX1RB?oc=5",
+   "fonte": "InfoMoney",
+   "ts": 1796980184000
+  },
+  {
+   "titulo": "Inflação anual na França desacelera para 2,8% em novembro",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSDRQMEt2OTFxaVFvdmdLVWlkaWZzXzhXa2h3Z3MwTG8yLWNJcUdydEs4dFBxTGMzUTNOcUp2blNXa1E1SzRXNDczS3RQQkZCd3dHQ01SMGlFNlpxWXBRUGVfdWFnbzRiLVczQUJMUGNEUGtoT1prQm1UUUNYU1NSOWJvdEszRERLbjNHeUxQRkoyUjFqU0lhbGItVnJNQ3BBazZZWkFaNEd6LThRUDhLdDlRVHJxdkVaMnJDYjZ2UXVNVXlC0gHTAUFVX3lxTE9LOGtRRUFjb29zVzlaVXVmdW9xa3BDcFcwM3FoR0xLWFRfSUpFUXpVS1FWeG5wQTRUSndxenJ3eGllZ0h2YjJQX0EtNHlaUDEyR1p3YWtCLXd2SGZlWnBnWnlPb2VGTXRXNVM0bGVLRWY1aUNGN3NUdUVqdGhwQ0cwd0hhZVduSFNVT1dXTUxzbmlGWHNIRVZySHYxLTE1NHN3MHJfY3ZWTzc3R05vU0xPU0tVOVU3bW50ZVdUYnE4Znc1TE96ODREMlctNTJITWNBNFk?oc=5",
+   "fonte": "Valor Econômico",
+   "ts": 1796979669000
+  },
+  {
+   "titulo": "Bolsas da Ásia despencam após dados de inflação derrubarem Wall Street",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNemg4Z2ZMY1pCSG9OUTRmTVR6Y3RRc1NhV3lIc1lfdlpncnkwcFpDTWFpU25JVGNBTUI2Q2pBSGZKdE9XN0YtbjZGZjNseldBN1hsWG9MSGFpOHI0bVZQWjVabW5Yb0xZQ0hoTUlVbGF0cXlrVHpNc2kyWXZhTmk4ejVvb2thRk1HNkRQSW53VWViMm4taFROMXB6T0pSc2lVXzZpMWRKOXRpaDlHYkhIRlJyUVlaRXN1RkdoejFZZ25YMHBodElV0gHWAUFVX3lxTE95WWxSbXFqV21vRVRMMmVhbjVyT2h3Z2VBTkhFWEl6THBWbFFVZjhqMl9SRXJzREZuY3NrMDNkQ1FCMEpLUkRHTFh4NW9EYWV4TmFGVngzQ1FVamF0bUIzNV9lN1BXelNuU1hnZVo0VWpjbFdJLS1JeDJIc3c5b2JHdmgwcE5jZFFveFlCMzFvRGlZb1BCY0VMenNqRmxkaXRiZ3hUZWJhSWczaTBMZXRHM1B6YWhuRE9wMjJadjVyZ3Axa1BJYXhhS2hWaFFCWkVKMGtwWkE?oc=5",
+   "fonte": "Valor Econômico",
+   "ts": 1796979434000
+  },
+  {
+   "titulo": "Frente do agro prioriza defesa da renda rural em pacote fiscal",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaGFFM3hsZ01KS20xVlV0aWZlSVZRdDVkQXQtNTQwRnRjZ1ZROUw0Z1A5V203T3RKWlZya1pRZWJVcUROOTU1V2dKNW42a3lXbmREeV9YT3NBX25faGd6Z2JwZ05oREtvWXVpaWtobDI5MU1ZaHp3X1dQbFE5SmZyRDB0bk1Kam9kSWZmN0V0NFhoYWRxQkMweXlhRVB0SFNNb2xUc3dQZFFqdw?oc=5",
+   "fonte": "brasilagro.com.br",
+   "ts": 1796976266000
+  },
+  {
+   "titulo": "Exterior pesa sobre câmbio e bolsa, mas juros recuam após Copom",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUnBHczNJWUF3WWNReV94Z19NSFRMSDJLYzY3ZHZ4S1FuTXlUeF96UkY1bFhSOEVXMDVKbWlEU2liV3BFNm5wOFIxazRibGZ3WE9vN1ZDS21HNkFoNnd3Y3d6VUdGNXR6R1VKOXhZV0hBMkV0NDlEN0dobjBzcXQ4SlJUSnoybnFnLWdHUTEwUnBEa1NSa0FKLWFvNzRvRUtFUXZCRlEyTXhJbjY3YVp0LVZiZzFUUW9HVzdtONIBywFBVV95cUxPdFctbERqam45dUNualJybElFSU00VEN0dW5aRzE2SHk3TlViYkNTWHJGVk92cU9LRFozWkNwd2dmckxfTmVIZkk4YWQtc3phQm5uZ1pXZkJpSUtJV3hqZ24yRlJhRFlKRDdGWUVvX0JONlBoRU43ZE5odFQ3VnNFT2JaNDZQYUdfUzRxSDVWUUh2TjI1c1cwUUFLUXNLeEhzUFUtNWtkdXFUbmpzRDNzNnZJWVRrM09mSW1CS3VHdFY4N3Q4YnVhT0gzQQ?oc=5",
+   "fonte": "Valor Econômico",
+   "ts": 1796976000000
+  },
+  {
+   "titulo": "Selic Parada e Fed em Alta: o Dólar Já Olha para Brasília",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTzMxZ045Y2FkSGdpekNRNTROdm1LMVIteGdhVmVzYllaVDBZQkQtVjhrY1F6X2o1NVFTVjFMNUM4ZUdNMHpLVjROTkxBdG83RzZUekRQNXVESjRObW03RVN0WHlOd1ZOa0YxekJON1M3aXlnRnN0WkxUZ25tVkVneWt5TFJWU0lSRHJEX09vd0Nlbzg?oc=5",
+   "fonte": "Forbes Brasil",
+   "ts": 1796976000000
+  },
+  {
    "titulo": "Dólar sobe e fecha a R$ 5,78; Ibovespa cai 1,51%",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEdoaFRsWUEtdGRNdVkwVWlJRnpRcXhfZGcxNWdfdUZNTnpaMWpJeFp0ckt5MlVrd1R2YjJWVVBENFllYzk3RVdRMTZObG9XZkkwbjd6LXVtd3hoa2tEdlVRU1JTOUxFOUt2QTZrY0dHZ1dCdkxQOEUtZUVkaFpiUzM3bzZPV1N2OWxjWFBlcGg?oc=5",
    "fonte": "brasilagro.com.br",
    "ts": 1796975363000
+  },
+  {
+   "titulo": "Do risco fiscal ao futuro da Selic: Ibovespa enfrenta mais um teste após semana turbulenta",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdllhejROMGFLbUx2ZXoxT0U4aWtUNVNjeUptaWFDYVZPUWlNOEw2RW1YTHBwcVRES2s3RldmeHM1WFNyekxaOHZENDR6VzdYRmdsZ2RTamUzcXFfMVBobGdmeUlBV2F3STZ6NWVRZWxXek5iQmdTVkk2MG10QlFvbWpUQ1RyOWxEdFJtaDBBcDZZaEhyQVJ3cERYRk5oSmFPY09TdmttZWhJY2QwOWNwVmtBR3V4WGpJMk50WEZjUWFZM3lVYWV4SFZCM3FuSE1GNk5CYjYzQXhLbkxlQ2pRWndxUGFwSDh1Y1lQVA?oc=5",
+   "fonte": "Estadão",
+   "ts": 1796974627000
+  },
+  {
+   "titulo": "Câmara aprova em 1º turno texto-base da PEC do ajuste fiscal",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDA4Mm4zS1pWS21LdXJHSmYyTjI0RFFfMWJVWXFYNThXNC0zLUd4bGo3LThSdHdHVUt6WkdxVERJOW1fRWZ6dDRKQ3ZDWFhHVmk4cUtPNjdCTU1BWWQxc21OSWlseEFFcXZSekNvSlBHeU82dWFuMXJReFB0RC1xQ2JxcFV6MXNsdU8zTEZ3?oc=5",
+   "fonte": "UOL Economia",
+   "ts": 1796974151000
   },
   {
    "titulo": "Qual será o impacto do pacote fiscal no reajuste dos servidores públicos federais? O que dizem os especialistas",
@@ -585,6 +673,12 @@
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYUJhbTJ4MEdRb2tWa3pySUVOc1FNOWtWUnZxLU52b2drcG5ha0FIYzI5QktFNVZJUWF4UFh2dmlaNHozLXVKckxmX1lzWjd5Z0pnRzRPcDk1MTNRTUp5U1F5Ul9GSWo4RHA3dGZQRlZiVTV0MGUzYlI0ZFgzUDM5cWJRbk9pbUdMMkNucHpFMmNEaEFLd1hyRkx6U0x6S2ZvQndHSWFhM2x3ZFBTbVlwdTk4dGJzWExycnhMWm95NTZVMXhMeUZNOFJJTXoydXgyV2tMM0NuR0RSSmppU0ZJSm1ZTkpiTFRlZkRkbmtEdDhhdE1SdmZZMtIBhwJBVV95cUxNUDVwNThudkhzTFUzRThkODJTYnY4WUt5aEhkakk5U25yYmVaUVE5SGRSbjlsRFNSamdPV0F0aTF1ckNjUW95Tm1WLUxPM0FnSjNhWVBkT253cjREXzhQWHhJRjQ2S0E4bFZjMG9HZTB4MGtRUDdRVWpYWDVNUV9TdE96M1NSeHFiZUZDYWUxbFQxd1RTN0pkTUlqcjQwTFJab3NIUVJManlQOXVyRGU3SEFIS1doSDMxRFRmNDFpMXhxeG82M2dZZG5YRGhmdFJ3OEstLXVBZkFmYnJTb2JIX1M5V1g2ZnlNejBMOWpGZHZhV2U0UFFmOHpBazlQSzBfMVI3MWZlYw?oc=5",
    "fonte": "O GLOBO",
    "ts": 1796965201000
+  },
+  {
+   "titulo": "Motta diz que PEC do ajuste fiscal deve ter votação concluída nesta sexta-feira",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZFRDR0FxYms2Rk9WcWRMLW9uUHZJN3lLUjFQRGZsalZzLWpybkYzcFZBcnpqM3RLZHhORXVCbC03X2J6UUNocGxObW9XZ0VERVhPcUpnV2dyZmNYcnVhdEZKYkstaU02c2NVUnZ5Slg4dXFHbDUyUjhKTURLdVpSbkdWQnRVN2dqSGRObmk5dHdDVEljOXlJTTV2c2psdUZwQVByRHBoQ3hPcFNpYkYxeC1YWTZOa09zeE83eGFUX2lMS1B2Z3Nmd2ZGTTNrSG_SAd4BQVVfeXFMTnNlbEtjR0hHMTFsM2xFb0ZXTlNTb2lDRWNBRWwxRElQT3h1b1VYMkxrN1VCMFlpM3JyZ0Z3SnhBeFhoQV9kVFpaMS12ekljZ29OQ21XSXdFVi1Nc0l3WlVINzV3bWdqZGlJTEFWSXVDZmxkZW1Oa3c4RHVCQkpvV0U1RV9HbGl4RnMtSndmN1NfV2w0b3B4MTQyTUlJTW9vbWVIWXc3NGwxX3FSNFNZMUk2bklWZWVYUkZVUUlCM3o4T3BrNmJaQVFkdTNMUnpzSkM5eGVIRGt4X3dkVVd3?oc=5",
+   "fonte": "Valor Econômico",
+   "ts": 1796961122000
   },
   {
    "titulo": "Câmara reverte restrição a benefício para bancos no PL do ajuste fiscal; projeto vai a sanção",
@@ -643,7 +737,7 @@
   },
   {
    "titulo": "Câmara aprova em 1º turno o texto-base da PEC do ajuste fiscal",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZjhtT250MkJsTFYtVTFOTFFBZWJnZV84ZWJXS1VSRDZFVU9fbHdHQlBlWHVTOGNmeS12NlB5NVQtUFVxYVJINXgwMWNRVFpESGFWTkZGOTBqd2FiUTBfWnB0b2lzSS05b2VGZEVvTGdmbGwxczROMklWUi1zRnRaSWNXUzhuWUxWUTVXN0NtYWVEX0ZtdHQ1cUJKdEhNcDE2ZndiNmFyYkhRODNieDMzNEpMS2ExUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYnppR0tLN1NyNUdEQVBOOHBtSEZ1X1pwMHYtbVZaSXBFUnRVSTlpVmJGZUk1bEIzUmE3ZzhrbW51Q09PWm9jMkNMSUtwOGpUalp4Rmo5eHhqNEtvb2tKMkE1REhHZF9CR2N2VFRNUEZtOG1tVE9YU0lFV0tMeXgwM2dVQWhfWFBuaFY1TWFESEQzQ21RZlZwa0NfVW40MFVlandwUEo2VHo?oc=5",
    "fonte": "Portal da Câmara dos Deputados",
    "ts": 1796956440000
   },
@@ -653,18 +747,6 @@
    "fonte": "InfoMoney",
    "ts": 1796956408000,
    "resumo": "Segundo turno da votação ocorrerá na sexta-feira (11)"
-  },
-  {
-   "titulo": "PEC do ajuste fiscal: veja como votou cada deputado e partido",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM0gwZkppbE9tT0xPLXlxV2tELTBaa1FTLXp5YXk4VFBMWjNLZl9hRGJMWFRWU1V6MGNJUzAtYi1DMk5WeUJvcGRvR2JNMXEzU3ZQMWxpbmVKS2hnU2RtRW1YNXdPNEZPZGk4bkM5MW5WdW41c0cxZ29oa282N0EtRENhQmlOZ05mOXFDVDYyZ3B6WVVRM0RzMmRHbDRMaGRuLVlHb3BwMXpGNTQ0MExBT2g5ZDNyUU9IRjJn0gHKAUFVX3lxTE5LM0k3Y3VxTnFudG1Fa0NWY3N0OGlyUHgzaGN6S3QzbV9TcjJ1WmI0LV83RVBaTHdIeTRfNjFTbWt0NnVWdXo1VXU0aXVxMVZlVTlyNjhRNnRscDdJQURnNEhRNmIzeTBCQjh6alh5Ym9SLTN0Uy1WblFXUWhuUU9FWU9iOHc5djZURjFxejFZU3Z6SE1DSV9rQUVvbHE0YVdnTU5KZWdKeFhGVkFnQy1JT0dsQVZNQ0VjMHRqeXExVUxjR3dtbnFxRnc?oc=5",
-   "fonte": "O GLOBO",
-   "ts": 1796956203000
-  },
-  {
-   "titulo": "Câmara aprova em 1º turno texto-base da PEC do ajuste fiscal",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDA4Mm4zS1pWS21LdXJHSmYyTjI0RFFfMWJVWXFYNThXNC0zLUd4bGo3LThSdHdHVUt6WkdxVERJOW1fRWZ6dDRKQ3ZDWFhHVmk4cUtPNjdCTU1BWWQxc21OSWlseEFFcXZSekNvSlBHeU82dWFuMXJReFB0RC1xQ2JxcFV6MXNsdU8zTEZ3?oc=5",
-   "fonte": "UOL Economia",
-   "ts": 1796956151000
   },
   {
    "titulo": "Ajuste fiscal: Câmara dos Deputados aprova texto-base da PEC do corte de gastos em primeiro turno",
@@ -684,12 +766,6 @@
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcmFrenZRM1B1R2g5VG1aVkVEdWd0QUFRcGkxNEhpMUpfMXJrVVhQWmIwbVpsWkllYmJad1lLMUJSY0h2bkhvN0RoSDFtejZJZzlnQzFwTFRYS19FeTRUWGpRVV9GT1ZJX1NVMHVaZmJUZHAyYzFpWEFYWHJVRFR2LVR1Ykh3cGRwSDUwOEhZekl2MG9DR0cwSGhLYTZFWGFKRkZ6U1hUTmdzaENfenpHRGl6eC1Za0lVeW1meHpvN2JzSGNUbWJqV1NDdzcyanI0R2F0UkVqRlpUaTJmLXFYUQ?oc=5",
    "fonte": "Senado Federal",
    "ts": 1796952449000
-  },
-  {
-   "titulo": "Dólar sobe 1,67% e Bolsa cai com dúvidas sobre ajuste fiscal e juros",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOGZUTm5GWjE0ZE90THhGV2VGNmthbmdMVDJzUDNNSHNESW9DLVZualJXWUE0aENyaTNfY0hCWTZwS1R0Zi1nY3hLc3JrWWZwdjBBekVOa01VNHBVUGtYMVdCX0k3ZWw2VXU2QXJiZDBLd1Vja3g5MUVIaUQ3am10MVhNRDUxTzNPWjJVZjNFZUxOdUZlUXZPY1ZvNE9OTzVoV3N3bkNSZ0JoUkRxcnpITlB0VEo0amxDQWc?oc=5",
-   "fonte": "UOL Economia",
-   "ts": 1796951315000
   },
   {
    "titulo": "O que a Folha pensa: Brasil fica encurralado entre os riscos de recessão e inflação",
@@ -717,12 +793,6 @@
    "ts": 1796949540000
   },
   {
-   "titulo": "Senado aprova projeto do ajuste fiscal com taxação de big techs",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTThUODZoN1RHYzFkc1ZDZEJmbFl0N2tDOTI4VWdpMGpObzB0M3ZDQTRtOTdzQ1V5V3lYTmVoamFwMmU5WGxtNzVHN1RWTVJMaFlURUl1YzExcmhyczVSamtJNnAyVWNmdm9OV3hmRHFlOS1PRDhoOGhxalJNTXdqd0lFUlR5NldLczZvZkRpZHJrYVJmdUQ3d3hkSVB1YmdaWjVVejZ5X2JyLWc0TVlIRA?oc=5",
-   "fonte": "UOL Economia",
-   "ts": 1796949298000
-  },
-  {
    "titulo": "Motta anuncia acordo para tirar da PEC do ajuste fiscal trava a repasses para estados e municípios",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeEU4VlI2TG9tMW9BSWZWeWtEbUVBdEVRbmk1VG82S2NYMHRJd2xlMzM4bUpVU19fMHp0MnBHQzRvUWdJNWFJRnZMblpjMVhKejJjaHczcGltU1Y5TE5mbnRtN3NkMFhMQVJxU1BOOFBHSnVkVGZLWURlMHI0bC02TXItUXBvOTlRQkVqcWZDamRFWUpqeU1vTVZldEo5Z3J3cHp6dk9vamlzcWJQaFpSc1Ryd2t1V2xyUDBGbGJFanVXMkNrRkIyUzVSWndOaW9STmw1SnA3enBMaE1iRnZ0SGVkMTNGVVZ5ZWJqRXd30gH8AUFVX3lxTFBNR0RuZnhqdXIxWjVLTzQtYkdyUkx5a1dKcTJ2Y1RoaFZmd2VBandFbVdaTmRTTWZ1YnA0UWtnZ29GVnFDZlFUb2w0TUtWdzVqUEJDM2V3dW02bUEzUF9WSndkWnlLM09nRmw1OXZybEtjQU5jQ2hnX0xILXEwSjFEV3RiRTJVOW5MU3ByTTc4RmVZVzRiSnY4NlVEem5lR1F6bW8tQzBFbl9PMDVOeGJfTk9hTV9YaHgtbXVlU3Blckp6UnoxTmliaENLb2FGMTA0OVBKTEJGcGpKVHc5MVBxUW85aHYta3JQME1VdjJ2eXlaOUhBQWpEZUxvbg?oc=5",
    "fonte": "O GLOBO",
@@ -733,72 +803,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWW5wUk9GUTByQVM0NnlJX0pfclFBeERQdlZpNTk1V0lmdDJjQmR5RFVZa2lDZ1VuTVk3b09kS3l3Yy02ZlFOODFQekpFdUtWZzZ2Wmo5cFpPc0VqWlpVQk05Q3RyWWMxMko0ZUdiZDY4QlloWFZvaW9ZT0VlVU15UFZDX18tMTNKRXY3TTdHRkpuU1NUN2xsUzhfMmdOVE56azNWbHFCaU8?oc=5",
    "fonte": "Congresso em Foco",
    "ts": 1796949213000
-  },
-  {
-   "titulo": "PEC do ajuste fiscal: Motta anuncia acordo para retirar limite a repasses aos estados",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUW5Xc01NMWJ2dDZINkU3enRlT2VFQVc4SHYxRHFBWGswNWxhVk56R0oxNF84SXJDbHcxZ0lFbnZIR2Z3SWs3N3RjbjJfSG04X3RRcmxqUkV1VkJ3TEtpOWtyWS1NX2NLSmZ6bXdMQktaeXJwd0VLWEdaVlJCR29xVkZuU19aZ0x6ZU1ycmVLZ0xUVkVCYlFrbUhneWdTVnRmTXBzLWZGVVM5MTljc1YxcWl4R1l5Rk1pRElrdjVDbVZxbE9pa2c?oc=5",
-   "fonte": "Portal da Câmara dos Deputados",
-   "ts": 1796949060000
-  },
-  {
-   "titulo": "Lindbergh anuncia voto contrário à PEC de ajuste fiscal do governo e diz que é retrocesso",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeXdjTjhZUm56bkVYN0hTZzFqbEN5S1F4YnZ5N3pUVlg2QWRpU1ZPT0J3Q0xEbzZ5M1h0MWxTbkEzaXJJb3NMY21BYkRwNnJNNkhkMUFNdExMZGt1cHJadnI1ZGZOYUZwVW15bHhpVE9tcDlldFBxQVc1czZFeUJleFlLc3lXWE4wVXRqYkp5cm1uTGdvc1RfZ0JsSHVJdUs5VS1aUTVRcFlUYXBMSzh1SG1NQzUxZGFNV2Q5cnpPLWl0YW1uSjJheFJkUHNxUTA1TUVfR1RVOEczd05UMXJzcldn0gHwAUFVX3lxTFBFMGdxZVh1Ul9uVENOUW5rUmhYWWRLalFuV2liTU92Z1BMY09ZTk9FQjU5Qk9aV1VibFVSMWVzYVl5QkpOdnhBSmJGMTJVZU1mSWhSNE9sU1M3U1FMcWFmUnEtaUZ5Nmh5Qi1vTTFfWVJZOU5UeE5CY044V3ZNVGV6dHFTdTVuUC1JQkpXTXo5X1FCeHBxeERMNFFhMFUxOFQzLTJjZXhXTG8wMUhPMjBkUnIyZEhVYUFFVVdOZ2Q4bFFNeV9CR0NpUEoxTFYzRkdSUFowalhSWDF4RE9JZVo2VW9PUkpGdXdtTERNblVDZQ?oc=5",
-   "fonte": "O GLOBO",
-   "ts": 1796949022000
-  },
-  {
-   "titulo": "Senado aprova PEC do ajuste fiscal com apoio do Podemos",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWnhQTHpxc1gtM21zVFZYSWNOWXhsc3V4cjBqdWgyN1NKdmRXTWZTSDdwaFJNZXFENHRHdVZmTlV4cDdOMlRqOHlkNjR2ZFZOanRuTGtpcXpadjNTb2FxenBwaE1POGFZNF9YNTAtTFNyNVBWR2ZuUmVxcGExMVFrRGVoOHJLYnpWYmMyVTd2UQ?oc=5",
-   "fonte": "Podemos",
-   "ts": 1796947901000
-  },
-  {
-   "titulo": "Como os vapes brotaram no debate sobre ajuste fiscal",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2lyWTBVbkxsZGUyR3l1SlR6S1RheFFrR2hNZUhYbEF3MUY0VkxkMXZSSEZnLV96QnFJbndXZkNOeHlDNDR0YlRGOWg2N0ZaSGFobVN4SmdRVXpWOHBKNDZrcHZYRElObTh3UDZ6cUFlWXBVNjcxbkVuTHdTRUlTV2Y3MXZ0LUM3UmtLRFU5aVo5UjdqU2ZYYU9JM1IwRzBXVVFPdWpOTHNndVFnOGtlTGljeWZnZE0?oc=5",
-   "fonte": "Nexo Jornal",
-   "ts": 1796947554000
-  },
-  {
-   "titulo": "Deputados analisam PEC do ajuste fiscal vinda do Senado; acompanhe",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVnFvS3JBdjdwY2Uzakp5VUU0M2g3SUtDbmdVTXhCZlRqUnZOUVhTT3hoM3Z5aDJ4aG5oZDVPYnMwdmFmY2Q5WkdSYzh6QlotVXFFZlFYRi12TzlqemhMTHRub0Uzd2VHTWhfNFc1UUs0VE8xY2JuOWNsNFR4NlJINzRSNWd3R2xyTTdoUG1ITno3TEl4UHBzb183bkU1aVdQb0E3NFJwcXc1SVM4?oc=5",
-   "fonte": "Portal da Câmara dos Deputados",
-   "ts": 1796946840000
-  },
-  {
-   "titulo": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQnJTYXdxdnBNN2VIVmxqbUJMYWlrWTBaRFpYMUR2MVZ0cHRXc2VSSTRBZzFoWE1JazdWdlRkTzN6b1EyaU5FbGZvRkhzN2M1OWJWcjVOVHFldF90YmJpcTAtSW4zWG5XdUczQUlNSWVHblZkb1paYktKalItNWFLSEZDUkE0UklNTE1mR0ZyVVN1SlhQMjdRSVAyTGdNVTVETFdma2FRaTVnckdMVTA2Yi1BdFc0VU41STloNnprQ3RWQQ?oc=5",
-   "fonte": "Agência Brasil",
-   "ts": 1796944500000
-  },
-  {
-   "titulo": "BC mantém juros em 13,75% e Galípolo termina mais um ano dando prejuízos ao país",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3dLWGpmeDE1LVluRlVCQk9FTnkzcFljOExkaEFOalppamVOb0p2OWRBcGpVODYtMk9veDhBbmJubEdocFRHcUdCWTVGRVBXbVhpaEwzX1R6M2ZxblVvXzNGa3hkV1NaaGxyRDJITkxfVHFkY0FONXFsbTN3OFROZ05MVkN4TzdmeHRGa2VwcmpSX21uU09TTmNiZDB1WDJ1Ukc2Sk5Yekc5YTQ?oc=5",
-   "fonte": "Sinpro-DF",
-   "ts": 1796943058000
-  },
-  {
-   "titulo": "Projeto do ajuste fiscal que taxa big techs e aumenta tributo de bancos volta à Câmara",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNkhrQnBjdlpRNEJsM3YyV2IzWmhTM18ya1pVT2poSlhHVXFBa2lTd1dhbVBPRGJXOHJUUzloLXBuOHNYcDFWU2JMS2Fxb0ZPV1d1STR2Z3BUYk1xN1JuMUJ5RU1QTDNNdnhfa0p1MXJpN3Y1Q2JGdXBUdVZzNXU1amVHY1lCQ2hzbzFMcm9weXNTN1ptak5FbHprOFZCUFhYVFRtcnY2TF9YMVVhak04eElrZXljZGVBSElRenJJaDJQQWt3UGZRag?oc=5",
-   "fonte": "Portal da Câmara dos Deputados",
-   "ts": 1796943000000
-  },
-  {
-   "titulo": "Ibovespa perde 12,8 mil pontos em oito pregões e dólar dispara a R$ 5,78",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GUFp6eU5BNHZHRm9pcnFpVTRpZHBKRHFjUmk4TnhRTFB1OVpnMElHbHA0Y1hSU1hiUGQ3WlV3eHZPNFNRYlBseHdxUHRFZy03S2tWOXFCdkozRllXbEh5ZnY4bFhSZWt4MWt6Y3hoX3J2OG9TMnfSAXtBVV95cUxPVUQxSktiUWdWNWxIa3JObUVnU0xGcGtsaXBGeEtweEZ4ako0cjlDa3VWamJuRXBGSEluZ1lZc2o0dEFJSncwdU9NQ3NqMlg0UUM3WnhGNEstbmlaVGRSZzNna3ItWk1HLUFXaUUwdUYzeUY4emxGZ2gyX00?oc=5",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "ts": 1796942293000
-  },
-  {
-   "titulo": "Congresso poupa os ricos e joga o ajuste fiscal no lombo dos trabalhadores",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONXBYWjdnNm4ycnM4WmRJbFFRUjZ4NFlNbGJsMjRZRFFVa2ZKRmp5MWlsOXVFN3BQbE1abDhQVUhlaTFpSG5JUW02eUEyN1JET2paQ1REUjMyWHFZWDJsdURnd18wYzdLanRDbHlkeks1bXl3UkN2c05WelNBTmFfcmhmWXZTOXlJWlBzUHdJd01rd1k4S19CcTJTUVNScG1LZlNVS0tn?oc=5",
-   "fonte": "Condsef",
-   "ts": 1796941157000
-  },
-  {
-   "titulo": "Senado aprova PL de ajuste fiscal e poupa debêntures de tributação",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWjJkV0U5Nmc1N2tpOTFkdzVYZWVTMlZmcVpLclpzUExieDREcGREUnlxM3dpWkpTLVhCRFN2QXljcVlnOWYtUUYxMWluTjE4MGJhM01aLUdaMzRMNm1GdE8wQWJaY3czYzZCS0l5SVk0RFFqYjhwSlV0djR6ajZ2LUhMcnV6MmZOY1NSM3k5UWQyVDBqS3gyb2lmZkFFZw?oc=5",
-   "fonte": "Agência iNFRA",
-   "ts": 1796941048000
   }
  ]
 }
