@@ -1,7 +1,96 @@
 {
  "versao": 2,
- "geradoEm": "2026-12-12T03:32:26.248Z",
+ "geradoEm": "2026-12-12T07:59:35.569Z",
  "fontes": {
+  "cdi": {
+   "v": 13.65,
+   "ref": "2026-12-09",
+   "hist": [
+    [
+     "2026-11-11",
+     13.65
+    ],
+    [
+     "2026-11-12",
+     13.65
+    ],
+    [
+     "2026-11-13",
+     13.65
+    ],
+    [
+     "2026-11-16",
+     13.65
+    ],
+    [
+     "2026-11-17",
+     13.65
+    ],
+    [
+     "2026-11-18",
+     13.65
+    ],
+    [
+     "2026-11-19",
+     13.65
+    ],
+    [
+     "2026-11-23",
+     13.65
+    ],
+    [
+     "2026-11-24",
+     13.65
+    ],
+    [
+     "2026-11-25",
+     13.65
+    ],
+    [
+     "2026-11-26",
+     13.65
+    ],
+    [
+     "2026-11-27",
+     13.65
+    ],
+    [
+     "2026-11-30",
+     13.65
+    ],
+    [
+     "2026-12-01",
+     13.65
+    ],
+    [
+     "2026-12-02",
+     13.65
+    ],
+    [
+     "2026-12-03",
+     13.65
+    ],
+    [
+     "2026-12-04",
+     13.65
+    ],
+    [
+     "2026-12-07",
+     13.65
+    ],
+    [
+     "2026-12-08",
+     13.65
+    ],
+    [
+     "2026-12-09",
+     13.65
+    ]
+   ],
+   "at": "2026-12-12T07:59:35.569Z",
+   "fonte": "Banco Central · SGS 4389",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicotaxasjuros"
+  },
   "selic": {
    "v": 13.75,
    "ref": "2026-12-12",
@@ -132,7 +221,7 @@
      13.75
     ]
    ],
-   "at": "2026-12-12T03:32:26.248Z",
+   "at": "2026-12-12T07:59:35.569Z",
    "fonte": "Banco Central · SGS 432",
    "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
   },
@@ -193,7 +282,7 @@
      0.36
     ]
    ],
-   "at": "2026-12-12T03:32:26.248Z",
+   "at": "2026-12-12T07:59:35.569Z",
    "fonte": "IBGE via Banco Central · SGS 433",
    "url": "https://www.ibge.gov.br/explica/inflacao.php"
   },
@@ -254,98 +343,9 @@
      4.82
     ]
    ],
-   "at": "2026-12-12T03:32:26.248Z",
+   "at": "2026-12-12T07:59:35.569Z",
    "fonte": "IBGE via Banco Central · SGS 13522",
    "url": "https://www.ibge.gov.br/explica/inflacao.php"
-  },
-  "cdi": {
-   "v": 13.65,
-   "ref": "2026-12-09",
-   "hist": [
-    [
-     "2026-11-11",
-     13.65
-    ],
-    [
-     "2026-11-12",
-     13.65
-    ],
-    [
-     "2026-11-13",
-     13.65
-    ],
-    [
-     "2026-11-16",
-     13.65
-    ],
-    [
-     "2026-11-17",
-     13.65
-    ],
-    [
-     "2026-11-18",
-     13.65
-    ],
-    [
-     "2026-11-19",
-     13.65
-    ],
-    [
-     "2026-11-23",
-     13.65
-    ],
-    [
-     "2026-11-24",
-     13.65
-    ],
-    [
-     "2026-11-25",
-     13.65
-    ],
-    [
-     "2026-11-26",
-     13.65
-    ],
-    [
-     "2026-11-27",
-     13.65
-    ],
-    [
-     "2026-11-30",
-     13.65
-    ],
-    [
-     "2026-12-01",
-     13.65
-    ],
-    [
-     "2026-12-02",
-     13.65
-    ],
-    [
-     "2026-12-03",
-     13.65
-    ],
-    [
-     "2026-12-04",
-     13.65
-    ],
-    [
-     "2026-12-07",
-     13.65
-    ],
-    [
-     "2026-12-08",
-     13.65
-    ],
-    [
-     "2026-12-09",
-     13.65
-    ]
-   ],
-   "at": "2026-12-12T03:32:26.248Z",
-   "fonte": "Banco Central · SGS 4389",
-   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicotaxasjuros"
   },
   "dolarBcb": {
    "v": 5.7407,
@@ -432,25 +432,9 @@
      5.7407
     ]
    ],
-   "at": "2026-12-12T03:32:26.248Z",
+   "at": "2026-12-12T07:59:35.569Z",
    "fonte": "Banco Central · SGS 1",
    "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
-  },
-  "focusSelic": {
-   "v": 13.75,
-   "ref": "2026-12-04",
-   "ant": {
-    "v": 13.75,
-    "ref": "2026-11-27"
-   },
-   "prox": {
-    "ano": 2027,
-    "v": 13
-   },
-   "ano": 2026,
-   "at": "2026-12-12T03:32:26.248Z",
-   "fonte": "Banco Central · Boletim Focus",
-   "url": "https://www.bcb.gov.br/publicacoes/focus"
   },
   "focusIpca": {
    "v": 5.1822,
@@ -464,74 +448,90 @@
     "v": 5.316
    },
    "ano": 2026,
-   "at": "2026-12-12T03:32:26.248Z",
+   "at": "2026-12-12T07:59:35.569Z",
+   "fonte": "Banco Central · Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  "focusSelic": {
+   "v": 13.75,
+   "ref": "2026-12-04",
+   "ant": {
+    "v": 13.75,
+    "ref": "2026-11-27"
+   },
+   "prox": {
+    "ano": 2027,
+    "v": 13
+   },
+   "ano": 2026,
+   "at": "2026-12-12T07:59:35.569Z",
    "fonte": "Banco Central · Boletim Focus",
    "url": "https://www.bcb.gov.br/publicacoes/focus"
   }
  },
  "estado": {
+  "cdi": {
+   "ok": true,
+   "em": "2026-12-12T07:59:35.569Z",
+   "ms": 912
+  },
   "selic": {
    "ok": true,
-   "em": "2026-12-12T03:32:26.248Z",
-   "ms": 406
+   "em": "2026-12-12T07:59:35.569Z",
+   "ms": 981
   },
   "ipcaMes": {
    "ok": true,
-   "em": "2026-12-12T03:32:26.248Z",
-   "ms": 621
+   "em": "2026-12-12T07:59:35.569Z",
+   "ms": 933
   },
   "ipca12": {
    "ok": true,
-   "em": "2026-12-12T03:32:26.248Z",
-   "ms": 624
-  },
-  "cdi": {
-   "ok": true,
-   "em": "2026-12-12T03:32:26.248Z",
-   "ms": 703
+   "em": "2026-12-12T07:59:35.569Z",
+   "ms": 958
   },
   "dolarBcb": {
    "ok": true,
-   "em": "2026-12-12T03:32:26.248Z",
-   "ms": 726
-  },
-  "focusSelic": {
-   "ok": true,
-   "em": "2026-12-12T03:32:26.248Z",
-   "ms": 774
+   "em": "2026-12-12T07:59:35.569Z",
+   "ms": 1072
   },
   "focusIpca": {
    "ok": true,
-   "em": "2026-12-12T03:32:26.248Z",
-   "ms": 805
+   "em": "2026-12-12T07:59:35.569Z",
+   "ms": 1166
+  },
+  "focusSelic": {
+   "ok": true,
+   "em": "2026-12-12T07:59:35.569Z",
+   "ms": 1255
   },
   "dolar": {
    "ok": false,
-   "em": "2026-12-12T03:32:26.248Z",
+   "em": "2026-12-12T07:59:35.569Z",
    "erro": "HTTP 429 (2 tentativas)",
-   "ms": 5290
+   "ms": 5593
   },
   "mercado.ibov": {
    "ok": true,
-   "em": "2026-12-12T03:32:26.248Z"
+   "em": "2026-12-12T07:59:35.569Z"
   },
   "mercado.ifix": {
    "ok": true,
-   "em": "2026-12-12T03:32:26.248Z"
+   "em": "2026-12-12T07:59:35.569Z"
   },
   "noticias.g1 Economia": {
    "ok": true,
-   "em": "2026-12-12T03:32:26.248Z",
+   "em": "2026-12-12T07:59:35.569Z",
    "itens": 100
   },
   "noticias.InfoMoney": {
    "ok": true,
-   "em": "2026-12-12T03:32:26.248Z",
+   "em": "2026-12-12T07:59:35.569Z",
    "itens": 10
   },
   "noticias.Google Notícias": {
    "ok": true,
-   "em": "2026-12-12T03:32:26.248Z",
+   "em": "2026-12-12T07:59:35.569Z",
    "itens": 100
   }
  },
@@ -541,7 +541,7 @@
    "ref": "2026-12-11",
    "cot": 1797024060000,
    "var": -0.23653407100491367,
-   "at": "2026-12-12T03:32:26.248Z",
+   "at": "2026-12-12T07:59:35.569Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://finance.yahoo.com/quote/%5EBVSP"
   },
@@ -550,17 +550,35 @@
    "ref": "2026-12-11",
    "cot": 1797024060000,
    "var": null,
-   "at": "2026-12-12T03:32:26.248Z",
+   "at": "2026-12-12T07:59:35.569Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://www.b3.com.br/pt_br/market-data-e-indices/indices/indices-de-segmentos-e-setoriais/indice-de-fundos-de-investimentos-imobiliarios-ifix.htm"
   }
  },
  "noticias": [
   {
+   "titulo": "Direto da Câmara | Câmara conclui votação do ajuste fiscal que taxa big techs",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTGcydmtXblZXOVA3NkdZNXBmdXRkQ2dFMVJ3TmpVZ1NaVTJUOGJyQXBmb0NEOFNCQjNxVFhCdFRrNEJkcDZibGdlY09hR1FibXRUUHFUMm01cjlVaGVzUW1nZ29TOGxXRExHN0R3dmlZdWkyNG5XV3h2SFU0MmdyRHQxTC1BYUtldHBxcm80X3hKTVZmUU1OU24xc1ZCQW9RdTQ3dEQzdGtpV2FKUTFXNXJTazlaOXQ2TU5wQUh6OENmby1iQzhybg?oc=5",
+   "fonte": "Portal da Câmara dos Deputados",
+   "ts": 1797052209000
+  },
+  {
+   "titulo": "Aprovação de pacote fiscal dá fôlego, mas exigirá de Trabuco novas medidas em 2027, dizem especialistas",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNM0tHNTQ3SzhvcGh2Y2ZFbnhzZnhXZDBxS1U4dTJWdHFZSkU5VHlDQU04RXAwbVRnblBuekxEbXpZeDFWemI5U1ppRUl5cVVldWNXNFU3RUNBMjM0UFZXVm12RDh1dXE0NHdTcmN1dGF1QUdOdGdFa2oxNDliRk9meE40ZC12Tmk3eW1ycklTV0NfdGdrRUJXWEF1bmFGRHl4Y1lyZHdtVUVaYThFXzBNX0dCN1RIVDAzVnE3elZSZnc1UUtoN2dDMXVSRVlLaTZPRmNaU1dkcEgxSF9TTmJ2QUFUbjFXV0Rx?oc=5",
+   "fonte": "Folha de S.Paulo",
+   "ts": 1797040800000
+  },
+  {
    "titulo": "Comércio diz que alta de repasse do Sistema S em pacote fiscal pode fechar 80 unidades de Sesc e Senac",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNM0F0M3dJS2xQNlhOYnNTY2tFNDMzZkJKV3hHZl9EajB0cDNIZC1PVHQ0YndaT28yQ2UtbWg5NDU4S1Q5eVlLX3gtTjJRTGx0cUtCQ0tjUzV5UUQtUC1RQ3dmT2syX1d3UFJtWUtqN2dTelF4VEZoN2k2QzVYcF9kSjdablh3aEpCTzJCSkloRXlDcV9PX29NSXhPTTd0Z0U0bnlISUtReUY4ZVlXOXJsalFYcEhaSGpMcnVORldxVVJ1cTI3clFYZ2h5dVFmb2Jrb3o2SUs1Zk1MTlNidVU0RXl5WWNTYm9SVXc?oc=5",
    "fonte": "Folha de S.Paulo",
    "ts": 1797040800000
+  },
+  {
+   "titulo": "Congresso promulga PEC do ajuste fiscal enviada pelo governo Lula",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd1NETUpPc2V6dnNuMU1zVmlPeVpTcWVPWG5vbUcyM3Nsc3BTV0FNX29GeTVUTTJfdjJwNnBDZm5Dc1RXWmozbFpjOXB5TU01TTk1Z1F3TFZSNEQ1enhXc09ERE1ueUI5STNoVzNWa3RaanIwQ2VjQlJwNGJTVGJVSnBWYmJSLS1HSk1GNUFlNmE0YldNdUZIaVNVTFd3Z0pMR3BZenhxY1pCejZjdG93akJfbU4?oc=5",
+   "fonte": "UOL Economia",
+   "ts": 1797040456000
   },
   {
    "titulo": "Nova Diretoria e Conselho Fiscal da Associação Catarinense do Ministério Público são empossados",
@@ -650,7 +668,7 @@
   },
   {
    "titulo": "Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUGZvaGRHX1lQTWRUUG5pQzY1RWQ4eEdxWVFfVFotWDRaMjhvSVV1bXExeWh3V211eG1Fd0NydGNvS25JTUtSLW9MdkZ3bW9iZkxMTVdfUGRmbTktQkN3VEdjYjU1RlRxZzVYaUFSQUVycTg2a2FlMzI5dTNkcWhRTVczNGRxV3E2Wkc2TVlKZ1N1Q2NTVnd3MURHb05uV3dfUG5LMmJXSmx5STNpZUY5M0hYTE9GXzcyekpTcmVJd3NpLWlzaTVlOWNDMA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUEVXSmpYWmhOUzQyYkRDSWx2YUZHSmJjWksyazVyNEZzaEJRdVlYczZha0NRdEhmcDdma2JFbUtTMmJXckhPZ2UtS1JyaW55MFRlbkx4U2xjWEdvb1kwenNXVW1QbW9lR2JXXzhQMkpUMWVDc2ZNMVVMV1hpUy1UX3BYbDdOQnRxcWpKSVFjRm9lVDRiUUE4djIzQ1ZMdnRFQnJYLXNSRGNPX28xLVVSY3JKSzNaU1FNQ1dKMDd0Wm5iSXg2OEdnQzgtZw?oc=5",
    "fonte": "Portal da Câmara dos Deputados",
    "ts": 1797026520000
   },
@@ -704,16 +722,23 @@
    "ts": 1797024504000
   },
   {
+   "titulo": "Entenda o que muda com a emenda de ajuste fiscal de Lula",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRVM5VnpUdndaSHdPdUxCNHhPY21OM3RNWWMxUDJ0Z0ZXRHB1RV9OYkFXcnhYaXpObmpYMzJoR0FQeGFoYkozOGRKQmpoYWs4Sk1IVWxPWVhqSzVBV2FoMmt0X2Q4WE5TX05BR0xVOFdRMlZXd0hIZDhPQ0lScUg0WEZlVy1qSk1ETHdFR0czMEhTOVB4Z1B1SGVQSHVhOVlUcVRB?oc=5",
+   "fonte": "Poder360",
+   "ts": 1797023674000
+  },
+  {
+   "titulo": "Informativo 11/2026 - Inflação em novembro: 0,36% no mês e alta de 4,82% no acumulado de 12 meses",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fbTFZVUdhM3U5alBHbmNWZzMzTGc3VHF1X25GTk1oQXh6di1iZ0tqWHh6SVVaQXdrTFp3dWViQXBuZnl4VlZ1QkM2U0pmWHFZdDBN?oc=5",
+   "fonte": "Confederação Nacional de Municípios (CNM)",
+   "ts": 1797023212000,
+   "resumo": "Confederação Nacional de Municípios (CNM)"
+  },
+  {
    "titulo": "Desidratada em relação ao texto original, PEC do ajuste fiscal é promulgada pelo Congresso",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZGRIVVZYM0xnQ1Mwdi1HVU04a1lNSlMwOER2WW5pTWJZQmZpZlNaYkVob1VBcnVaaW1pNERRTUtyMXJvVnllYkdLZFZvamV6VTAyM1g3ZVgtZUkyNFF5YWU0V1BQbzFmalpGM2VjYk1jNlFfdTJaM0YxOFZwZHM1SXBVSVVoaVJ0Z2lLVFFhd3pDZkJpOE41ZTkwZ2g1NU1DSmRnc2EzT2d3a2dMeDYyY2tBdUhIdk0waDV6MEN5bVFyTnBtWlgxdWhtUFB2WU9vWVNBY2lZTTB2NktS0gHrAUFVX3lxTE1ob2JYX0tyelBSUEVtSXhobU5QMUxMWjVyVW1WRmhyc1hVYnZleFBSOHFpUzVnNU8xc3h1QS00OFpNSS1LM2Z0U2l3ZlBNZXFsTVZybWp6ZE5zd2x1WlpDWXcyckZVTm91ZHRhVnlJSGZETXpMUkJta3hDUU5USXFKcDJCNnZ5eU1RYXZDNTN1WVdNdm1TWkdzUlZBVGgwOE93TFJvQUZUYzRtLWNTRi1mTURJcjhxRmx0M3doRllCQ2hLd3RDUE1SZzB2amhKV29ISzJQaDk0bWFFU1ZMY0pEaUZuS0Z0Vmh5RzA?oc=5",
    "fonte": "G1",
    "ts": 1797022726000
-  },
-  {
-   "titulo": "Congresso promulga PEC do ajuste fiscal enviada pelo governo Lula",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd1NETUpPc2V6dnNuMU1zVmlPeVpTcWVPWG5vbUcyM3Nsc3BTV0FNX29GeTVUTTJfdjJwNnBDZm5Dc1RXWmozbFpjOXB5TU01TTk1Z1F3TFZSNEQ1enhXc09ERE1ueUI5STNoVzNWa3RaanIwQ2VjQlJwNGJTVGJVSnBWYmJSLS1HSk1GNUFlNmE0YldNdUZIaVNVTFd3Z0pMR3BZenhxY1pCejZjdG93akJfbU4?oc=5",
-   "fonte": "UOL Economia",
-   "ts": 1797022456000
   },
   {
    "titulo": "Congresso promulga e PEC do ajuste fiscal passa a valer",
@@ -774,30 +799,6 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHZ4cTN1dU5aWHhaZkV1blhHV2FUOEp2d3N0STJ4cjR4UGlGRjRlN1Rxd3VtQkJfT203aFc4Y0hRY3M0VE93cmhqX3ltRE5CcGJfcGxGYm1TbFZxeTlCNUp5dmFfTnJOU1VsVl9HbUJYU2N0eTBGaklfMjRvdHFhS2pnSEhaYURfcGdVM3ZPeXNIYml1MHRDN2ZVVURDZzVVakczN2ZTR2VjYTRKNzFqcThCbw?oc=5",
    "fonte": "Poder360",
    "ts": 1797017400000
-  },
-  {
-   "titulo": "Números do PIB do terceiro trimestre de 2026 serão divulgados na próxima segunda(14) pelo Ipece",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa05jNlF1U1hBQWE0Vkw0Vk1tMmw5V2hGd19hdWtjcFNxRXVoUmZVb21OVm1kb3MxLVE4cF9rWS14RUw1ZUJjM3RxS0IxZ3IyU2x3R2NqNVVRUmg1eXlNOUw0NzJZclVYY2p6RnVzTjFwNF9rUjMtOUlRSVZ6NlNZSExWakFHbnNoSHgwa0NOV2pzX0JBWE5uLVptVXpKOE9NcUhLdlZSTmRxZjR2MVhOMDRNOG9PRW9XZkR1ZENzSHhVaHRzTnc?oc=5",
-   "fonte": "Governo do Estado do Ceará",
-   "ts": 1797016770000
-  },
-  {
-   "titulo": "Limite de repasse para estados e municípios fica fora do ajuste fiscal",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWk9IVVQxRmI3ZWdIaGp1SDV0Y1BrNzJ6d19IcXV1bXVYcjdaaHFzb1RHNUpVYTZ6YldNR3AwNk1wN1RvU2xGaUhzRXlaUmFNUTRWeFFzLTFQMGxCdVIwZ0VUbVZqMXJCakNRMzYwSUdqM19sQnp2YXI3ZUhyZkpib3pvVW5aUFhvX0U2R1o5TThfZUZVSUZuUkJ0ZWhTczdfbnEtLXpxU1dJNUtYdC1YUTNDb1pib1k5b3BCNFhoNzZhRjZqbENN?oc=5",
-   "fonte": "Agência Brasil",
-   "ts": 1797014100000
-  },
-  {
-   "titulo": "Veja como cada deputado votou no 2º turno da PEC do ajuste fiscal",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVEo4c2tKaFpUdFpZemRDaGZMVnFRQjlTVU9vWW1kT2lxSVFRVlZpLWhnLVFlU3NvZHl1dk5YYmZLV0lqUkVrb2RVMUhzV1NoTTRxbHNYaGxSRWdXX0hSckpkbmVZQ0llSFhUd01wMTFvLXltLW9fM0N4S0t1ZUZvTTF6SVBvRFZaek9FN2dJOEQ5OFZvMjQzRVdCN0FsSHFQU2FCZ2FGTUtBU1o5RmVmT3BtcHk?oc=5",
-   "fonte": "Congresso em Foco",
-   "ts": 1797012199000
-  },
-  {
-   "titulo": "Câmara aprova PEC do ajuste fiscal; texto vai à promulgação",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMTlEM2lCQ0ZWYnNEZFJNS0k4dHE2MUZ2UXpCTndULVFnSm42VEhOdDVsYnFoZFQ5cWRjU0dEb3ZYclk4UXZZSnd2dUhpc0hlWU0ya0NLLWUyZWlJeWJ4M09oSGZZQnIwdnliOXZ3R2pCU3puOWpvM01UUEMtZ1I4bkZUd2xnZDBrQTl5OW1UN1dlblZHVnFleXE1NFhqdXNoTWZGY250OWdvQjFFWkhGcXJRa3M4Zw?oc=5",
-   "fonte": "Senado Federal",
-   "ts": 1797008986000
   }
  ]
 }
