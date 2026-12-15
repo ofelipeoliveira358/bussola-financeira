@@ -1,141 +1,7 @@
 {
  "versao": 2,
- "geradoEm": "2026-12-15T12:25:59.193Z",
+ "geradoEm": "2026-12-15T15:30:47.059Z",
  "fontes": {
-  "selic": {
-   "v": 13.75,
-   "ref": "2026-12-15",
-   "vigenteDesde": "2026-09-17",
-   "ant": {
-    "v": 14,
-    "ref": "2026-09-16"
-   },
-   "hist": [
-    [
-     "2026-11-16",
-     13.75
-    ],
-    [
-     "2026-11-17",
-     13.75
-    ],
-    [
-     "2026-11-18",
-     13.75
-    ],
-    [
-     "2026-11-19",
-     13.75
-    ],
-    [
-     "2026-11-20",
-     13.75
-    ],
-    [
-     "2026-11-21",
-     13.75
-    ],
-    [
-     "2026-11-22",
-     13.75
-    ],
-    [
-     "2026-11-23",
-     13.75
-    ],
-    [
-     "2026-11-24",
-     13.75
-    ],
-    [
-     "2026-11-25",
-     13.75
-    ],
-    [
-     "2026-11-26",
-     13.75
-    ],
-    [
-     "2026-11-27",
-     13.75
-    ],
-    [
-     "2026-11-28",
-     13.75
-    ],
-    [
-     "2026-11-29",
-     13.75
-    ],
-    [
-     "2026-11-30",
-     13.75
-    ],
-    [
-     "2026-12-01",
-     13.75
-    ],
-    [
-     "2026-12-02",
-     13.75
-    ],
-    [
-     "2026-12-03",
-     13.75
-    ],
-    [
-     "2026-12-04",
-     13.75
-    ],
-    [
-     "2026-12-05",
-     13.75
-    ],
-    [
-     "2026-12-06",
-     13.75
-    ],
-    [
-     "2026-12-07",
-     13.75
-    ],
-    [
-     "2026-12-08",
-     13.75
-    ],
-    [
-     "2026-12-09",
-     13.75
-    ],
-    [
-     "2026-12-10",
-     13.75
-    ],
-    [
-     "2026-12-11",
-     13.75
-    ],
-    [
-     "2026-12-12",
-     13.75
-    ],
-    [
-     "2026-12-13",
-     13.75
-    ],
-    [
-     "2026-12-14",
-     13.75
-    ],
-    [
-     "2026-12-15",
-     13.75
-    ]
-   ],
-   "at": "2026-12-15T12:25:59.193Z",
-   "fonte": "Banco Central · SGS 432",
-   "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
-  },
   "ipcaMes": {
    "v": 0.36,
    "ref": "2026-11",
@@ -193,98 +59,9 @@
      0.36
     ]
    ],
-   "at": "2026-12-15T12:25:59.193Z",
+   "at": "2026-12-15T15:30:47.059Z",
    "fonte": "IBGE via Banco Central · SGS 433",
    "url": "https://www.ibge.gov.br/explica/inflacao.php"
-  },
-  "cdi": {
-   "v": 13.65,
-   "ref": "2026-12-11",
-   "hist": [
-    [
-     "2026-11-13",
-     13.65
-    ],
-    [
-     "2026-11-16",
-     13.65
-    ],
-    [
-     "2026-11-17",
-     13.65
-    ],
-    [
-     "2026-11-18",
-     13.65
-    ],
-    [
-     "2026-11-19",
-     13.65
-    ],
-    [
-     "2026-11-23",
-     13.65
-    ],
-    [
-     "2026-11-24",
-     13.65
-    ],
-    [
-     "2026-11-25",
-     13.65
-    ],
-    [
-     "2026-11-26",
-     13.65
-    ],
-    [
-     "2026-11-27",
-     13.65
-    ],
-    [
-     "2026-11-30",
-     13.65
-    ],
-    [
-     "2026-12-01",
-     13.65
-    ],
-    [
-     "2026-12-02",
-     13.65
-    ],
-    [
-     "2026-12-03",
-     13.65
-    ],
-    [
-     "2026-12-04",
-     13.65
-    ],
-    [
-     "2026-12-07",
-     13.65
-    ],
-    [
-     "2026-12-08",
-     13.65
-    ],
-    [
-     "2026-12-09",
-     13.65
-    ],
-    [
-     "2026-12-10",
-     13.65
-    ],
-    [
-     "2026-12-11",
-     13.65
-    ]
-   ],
-   "at": "2026-12-15T12:25:59.193Z",
-   "fonte": "Banco Central · SGS 4389",
-   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicotaxasjuros"
   },
   "ipca12": {
    "v": 4.82,
@@ -432,25 +209,9 @@
      5.7407
     ]
    ],
-   "at": "2026-12-15T12:25:59.193Z",
+   "at": "2026-12-15T15:30:47.059Z",
    "fonte": "Banco Central · SGS 1",
    "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
-  },
-  "focusSelic": {
-   "v": 13.75,
-   "ref": "2026-12-09",
-   "ant": {
-    "v": 13.75,
-    "ref": "2026-12-04"
-   },
-   "prox": {
-    "ano": 2027,
-    "v": 13
-   },
-   "ano": 2026,
-   "at": "2026-12-15T12:25:59.193Z",
-   "fonte": "Banco Central · Boletim Focus",
-   "url": "https://www.bcb.gov.br/publicacoes/focus"
   },
   "focusIpca": {
    "v": 5.2,
@@ -464,345 +225,580 @@
     "v": 5.3188
    },
    "ano": 2026,
-   "at": "2026-12-15T12:25:59.193Z",
+   "at": "2026-12-15T15:30:47.059Z",
    "fonte": "Banco Central · Boletim Focus",
    "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  "focusSelic": {
+   "v": 13.75,
+   "ref": "2026-12-09",
+   "ant": {
+    "v": 13.75,
+    "ref": "2026-12-04"
+   },
+   "prox": {
+    "ano": 2027,
+    "v": 13
+   },
+   "ano": 2026,
+   "at": "2026-12-15T15:30:47.059Z",
+   "fonte": "Banco Central · Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  "cdi": {
+   "v": 13.65,
+   "ref": "2026-12-11",
+   "hist": [
+    [
+     "2026-11-13",
+     13.65
+    ],
+    [
+     "2026-11-16",
+     13.65
+    ],
+    [
+     "2026-11-17",
+     13.65
+    ],
+    [
+     "2026-11-18",
+     13.65
+    ],
+    [
+     "2026-11-19",
+     13.65
+    ],
+    [
+     "2026-11-23",
+     13.65
+    ],
+    [
+     "2026-11-24",
+     13.65
+    ],
+    [
+     "2026-11-25",
+     13.65
+    ],
+    [
+     "2026-11-26",
+     13.65
+    ],
+    [
+     "2026-11-27",
+     13.65
+    ],
+    [
+     "2026-11-30",
+     13.65
+    ],
+    [
+     "2026-12-01",
+     13.65
+    ],
+    [
+     "2026-12-02",
+     13.65
+    ],
+    [
+     "2026-12-03",
+     13.65
+    ],
+    [
+     "2026-12-04",
+     13.65
+    ],
+    [
+     "2026-12-07",
+     13.65
+    ],
+    [
+     "2026-12-08",
+     13.65
+    ],
+    [
+     "2026-12-09",
+     13.65
+    ],
+    [
+     "2026-12-10",
+     13.65
+    ],
+    [
+     "2026-12-11",
+     13.65
+    ]
+   ],
+   "at": "2026-12-15T15:30:47.059Z",
+   "fonte": "Banco Central · SGS 4389",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicotaxasjuros"
+  },
+  "selic": {
+   "v": 13.75,
+   "ref": "2026-12-15",
+   "vigenteDesde": "2026-09-17",
+   "ant": {
+    "v": 14,
+    "ref": "2026-09-16"
+   },
+   "hist": [
+    [
+     "2026-11-16",
+     13.75
+    ],
+    [
+     "2026-11-17",
+     13.75
+    ],
+    [
+     "2026-11-18",
+     13.75
+    ],
+    [
+     "2026-11-19",
+     13.75
+    ],
+    [
+     "2026-11-20",
+     13.75
+    ],
+    [
+     "2026-11-21",
+     13.75
+    ],
+    [
+     "2026-11-22",
+     13.75
+    ],
+    [
+     "2026-11-23",
+     13.75
+    ],
+    [
+     "2026-11-24",
+     13.75
+    ],
+    [
+     "2026-11-25",
+     13.75
+    ],
+    [
+     "2026-11-26",
+     13.75
+    ],
+    [
+     "2026-11-27",
+     13.75
+    ],
+    [
+     "2026-11-28",
+     13.75
+    ],
+    [
+     "2026-11-29",
+     13.75
+    ],
+    [
+     "2026-11-30",
+     13.75
+    ],
+    [
+     "2026-12-01",
+     13.75
+    ],
+    [
+     "2026-12-02",
+     13.75
+    ],
+    [
+     "2026-12-03",
+     13.75
+    ],
+    [
+     "2026-12-04",
+     13.75
+    ],
+    [
+     "2026-12-05",
+     13.75
+    ],
+    [
+     "2026-12-06",
+     13.75
+    ],
+    [
+     "2026-12-07",
+     13.75
+    ],
+    [
+     "2026-12-08",
+     13.75
+    ],
+    [
+     "2026-12-09",
+     13.75
+    ],
+    [
+     "2026-12-10",
+     13.75
+    ],
+    [
+     "2026-12-11",
+     13.75
+    ],
+    [
+     "2026-12-12",
+     13.75
+    ],
+    [
+     "2026-12-13",
+     13.75
+    ],
+    [
+     "2026-12-14",
+     13.75
+    ],
+    [
+     "2026-12-15",
+     13.75
+    ]
+   ],
+   "at": "2026-12-15T15:30:47.059Z",
+   "fonte": "Banco Central · SGS 432",
+   "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
   }
  },
  "estado": {
-  "selic": {
-   "ok": true,
-   "em": "2026-12-15T12:25:59.193Z",
-   "ms": 899
-  },
   "ipcaMes": {
    "ok": true,
-   "em": "2026-12-15T12:25:59.193Z",
-   "ms": 891
-  },
-  "cdi": {
-   "ok": true,
-   "em": "2026-12-15T12:25:59.193Z",
-   "ms": 904
+   "em": "2026-12-15T15:30:47.059Z",
+   "ms": 751
   },
   "ipca12": {
-   "ok": true,
-   "em": "2026-12-15T12:25:59.193Z",
-   "ms": 905
+   "ok": false,
+   "em": "2026-12-15T15:30:47.059Z",
+   "erro": "HTTP 304",
+   "ms": 937
   },
   "dolarBcb": {
    "ok": true,
-   "em": "2026-12-15T12:25:59.193Z",
-   "ms": 1011
-  },
-  "focusSelic": {
-   "ok": true,
-   "em": "2026-12-15T12:25:59.193Z",
-   "ms": 1140
+   "em": "2026-12-15T15:30:47.059Z",
+   "ms": 1064
   },
   "focusIpca": {
    "ok": true,
-   "em": "2026-12-15T12:25:59.193Z",
-   "ms": 1175
+   "em": "2026-12-15T15:30:47.059Z",
+   "ms": 1182
+  },
+  "focusSelic": {
+   "ok": true,
+   "em": "2026-12-15T15:30:47.059Z",
+   "ms": 1181
+  },
+  "cdi": {
+   "ok": true,
+   "em": "2026-12-15T15:30:47.059Z",
+   "ms": 1350
+  },
+  "selic": {
+   "ok": true,
+   "em": "2026-12-15T15:30:47.059Z",
+   "ms": 2034
   },
   "dolar": {
    "ok": false,
-   "em": "2026-12-15T12:25:59.193Z",
+   "em": "2026-12-15T15:30:47.059Z",
    "erro": "HTTP 429 (2 tentativas)",
-   "ms": 5668
+   "ms": 5570
   },
   "mercado.ibov": {
    "ok": true,
-   "em": "2026-12-15T12:25:59.193Z"
+   "em": "2026-12-15T15:30:47.059Z"
   },
   "mercado.ifix": {
    "ok": true,
-   "em": "2026-12-15T12:25:59.193Z"
+   "em": "2026-12-15T15:30:47.059Z"
   },
   "noticias.g1 Economia": {
    "ok": true,
-   "em": "2026-12-15T12:25:59.193Z",
+   "em": "2026-12-15T15:30:47.059Z",
    "itens": 100
   },
   "noticias.InfoMoney": {
    "ok": true,
-   "em": "2026-12-15T12:25:59.193Z",
+   "em": "2026-12-15T15:30:47.059Z",
    "itens": 10
   },
   "noticias.Google Notícias": {
    "ok": true,
-   "em": "2026-12-15T12:25:59.193Z",
+   "em": "2026-12-15T15:30:47.059Z",
    "itens": 100
   }
  },
  "mercado": {
   "ibov": {
-   "v": 163550.44,
-   "ref": "2026-12-14",
-   "cot": 1797283080000,
-   "var": -0.9829392035066038,
-   "at": "2026-12-15T12:25:59.193Z",
+   "v": 163969.45,
+   "ref": "2026-12-15",
+   "cot": 1797347731000,
+   "var": 0.256465912564972,
+   "at": "2026-12-15T15:30:47.059Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://finance.yahoo.com/quote/%5EBVSP"
   },
   "ifix": {
-   "v": 3507.25,
-   "ref": "2026-12-14",
-   "cot": 1797283080000,
+   "v": 3499.14,
+   "ref": "2026-12-15",
+   "cot": 1797347731000,
    "var": null,
-   "at": "2026-12-15T12:25:59.193Z",
+   "at": "2026-12-15T15:30:47.059Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://www.b3.com.br/pt_br/market-data-e-indices/indices/indices-de-segmentos-e-setoriais/indice-de-fundos-de-investimentos-imobiliarios-ifix.htm"
   }
  },
  "noticias": [
   {
-   "titulo": "Dólar oscila perto da estabilidade enquanto mercado digere ata do Copom",
-   "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-15122026/",
-   "fonte": "InfoMoney",
-   "ts": 1797337517000,
-   "resumo": "Ata do Copom reduziu as chances de alívio monetário no começo de 2027"
-  },
-  {
-   "titulo": "PEC do ajuste fiscal impõe novo arrocho aos serviços públicos a partir de 2027",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeE5WSnYxYlRvSVRBYjhkeXBGYm5qS1F5QmJhOWRsTTJkM3podWthdmc2WFZjWXNDYV80Vl84NFJVZGk5YU1fbGxxN2xjdXcwT3pvcDFHMWdVWXNVdldSY1ZKcHVVM05PZm9RMDRZYjd4RlpoZXl5elBqUklzNm5ERUpsTG1FRWROTWNUc3FERjZtYVdYVVlJZ0RGZUZBemdvLUQ2R01KQWhwY1dNeWVEcVA4NU4yTHBQTTFDbDBVb0NsUQ?oc=5",
-   "fonte": "Adufop",
-   "ts": 1797337484000
-  },
-  {
-   "titulo": "Dólar oscila perto da estabilidade após ata do Copom",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVXpYQWxxUVI3WkpOTjItLXBHdVJOM1VXbEhHQkIwcmFidkJRVm9SMEd5X1VkSVJkSzlrSElWamtfREVuNnp3V0VJUWlQTVNrWDZXb05ENjJ4dkY5V0hTUnVpMDZvczdVRU1nbWlVRlJfQmJzc3F3SFJqX1FsRnVmc1puRVhuZU5IQzFQZHJ6X01ZZEwwUG1nbm9GWDZvVHpQbjZjMjZSZDFrSEk4bzByVEhR?oc=5",
-   "fonte": "UOL Economia",
-   "ts": 1797337055000
-  },
-  {
-   "titulo": "Ibovespa futuro recua após ata do Copom e dúvidas sobre IA no exterior",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-apos-ata-do-copom-e-duvidas-sobre-ia-no-exterior/",
-   "fonte": "InfoMoney",
-   "ts": 1797336894000,
-   "resumo": "BC defende firmeza e serenidade na condução dos juros para reancorar expectativas"
-  },
-  {
-   "titulo": "Copom repete recado e mantém indicação de juros altos por mais tempo",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSUxPOHBsd3VpUlBXWjVVZGo3NGNadW9iSmpwbkpQM2RSbUgxS3VkQnJLQzBPVjJZa3VQbnBOV2lPSk9Nb2QxbVByZU1oN24yRDN2UEExRlF5RmlCVGJKdGdlbURlQ2xJcnEycXloNU1hYmI4d25GN2sySmFwMXlLR203X3p0VkZqMWZEVXhlSEd2cnJ6RW1UcldsODRBSXVXbkVJSk5HYVZYSG5xbTFCNmdHQ0ZvZGtzU1JtMnRxbU9UdDV4T2NFZnFZYjjSAdsBQVVfeXFMUFlZX0lxNjA4TWIwQjUzOWRVSnViNzFMM0Q0bm9CcThiQVdVQldDVWNmSzhJX0RaN0EyNFlaa0ozUjAxQ0xsTjVSWWkzY1hhQktnVmtPNFpPeDVqaUFXZ3BJVVpWTEktdi12RWRUUG82WnhsODhVV1JieTdGNXh6eGt1MU0ybExRQXlFWjFCejc0Z0h0ZlhweTFoVl9tcWRzQS1FRlA2UTVFXzNRVDloMmJHVkFUcTdHR3VYMzFGUzNib0xubTlUZ0s3NVBWTEZLTWc4WmNoUC1VcS13?oc=5",
-   "fonte": "O GLOBO",
-   "ts": 1797336530000
-  },
-  {
-   "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta terça",
+   "titulo": "Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação",
    "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-15122026/",
    "fonte": "InfoMoney",
-   "ts": 1797336217000,
-   "resumo": "Índices futuros dos EUA avançam à espera de dados de inflação"
+   "ts": 1797348358000,
+   "resumo": "Bolsas dos EUA avançam após dados de inflação"
   },
   {
-   "titulo": "Mercado de olho nos juros: Ata do Copom e inflação nos EUA pautam o dia",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOblZqaWFhNV9kZ2JBUTM4YXdSeTRoSXhsdWcxZlI1bDA3YXdINXkybTh3TzlKeUFoQ0VlTjlyaTB3TUlvTjhUMXhvOUdkODVtUGZHWmZiWHlBZ2g4Zzg3MU9YWUdWNXRaLXVVU3ZVV1BzWUYzRUs0MDdkM0IxN00wX24wQVpzdDJ4RjZhT2FYMUtpZ2M5OHktNHpSVUdaOC1pRGlTeGpLdC0xR0pXUndwVEFpUnVoMmNyYURjT1ZDdU0?oc=5",
-   "fonte": "VEJA",
-   "ts": 1797336161000
+   "titulo": "Redução da jornada de trabalho e juros freiam PIB de 2027. “Crescimento de apenas 0,5%. O menor em 7 anos”, diz CNI",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbnh3c2FQR29WLTJwQW9BT0EzTkVpUU44OXVtMnZCRE1yWDc3cHBZWU9lNkpzRUxDNGtlcHlFRDBadXBoN3JKQzJRbWt0aXRvZkFrZndyTzFINFc1RmFSNHlmN29FTE5hSER3V1BpdnQwbUNaOFpxcE5aZ0wwc3R2My16Z05iN0xtWWdKREVadWlsdGdqb251eEFRaEdlUklxdWJiTmRaYjlZVV9XQ2w0ckZ2OW5vOGZrWnZoY2ZFOWlnM053dTBTWnJmUGVIZ3ltVkllOG9CSVZZcmtFb3BRM0k0YkRlN0xhQzhUOWpMN0U5bWppV1VyOW52TWpTV1Y3?oc=5",
+   "fonte": "Correio Braziliense",
+   "ts": 1797347968000
   },
   {
-   "titulo": "Ata: Copom seguirá acompanhando dados para calibrar e refirnar impactos dos choques de oferta",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZmdtbGtlRkxQZUNJOXdZQW1KQnlLcFFlZlZfUWRhS2RKbG1ELUN1V0tBZUJOS3BoOUcxWnBLOTFpS0Y2Wl93U2xmNzNZRjFaeUxJcTJobXBBeWRwMHU1VEJDenhLNzVoQUx6dFdLX0VHSC1sRWYwUGxlZmpMc2JEbElqOEpCT2lsdXhPUExZYUZxWHBkd1VYZEx5UXRfZVpCWHh6WXIxY18zLS1MNVhlU0lNMkMzVGhGeWtMWS1hNEt3Yjd5M1FTS3VRTm5DOWJVMVI1UGp4UTNiRlBZYWhybmJHRC1kbDk1eFd0VWhxdW81b2M?oc=5",
-   "fonte": "UOL Economia",
-   "ts": 1797336120000
+   "titulo": "Caminhos do Brasil: Ajuste fiscal é condição básica para retomar crescimento, apontam especialistas",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONGEzcGtlWHNIdGN5YnNnTFZQdDJLa0NtSWhHZVdqNEU5c0UydWlGODhnMDR5UFMxZDN1a2xhMlFoWE02V3lNdlpIMmZCLWsteFBieGRTU0s0T3J0eG5TQ2wzVFA1dWtUeTZuenZ0TVNZdVdnTWVOTWppejhpTW83d2NFSlJRY2FtMjZNSHlVemh3NThxTDY5VG9oOHBiaGRrbnVOWTY1YzYtVW1kRzdmM010bTVkSm1oNk1peUx6ams0TlV2bHh6YTF4UzdiX3JDRHFlZ2JFbXJSMVVJZm9EOXJKZmEzME5N0gH3AUFVX3lxTFBpa091UDllUmlnOWVVcnNIWmxKcXFnaDQtQm9FYWV0TFN3OXhiLWRXSUl3RkJSZTNzNEl4dTlERk0xQ0x5NnNRQWFZT2RpNlJwUzJYM2k1SHJVRkJ6THh1dkE2dXZSZkJTRXI4NXlvSEdDUFhzZDV5T1RveDBvRUE1Ny00M3NVNGlMV1I4V0FTNkc3RDh1aTl2Z0VHcVBqNmNhU29QNXpic3NwNW5GWHN4U3FvcVJaaHZQZUtLM3N4SmhWbWVCMm9TRlNpTzhFdTVyNndNWUNSNEpEVkJablBnZDhobnJZc09rbmZFY3BwbTBJZE1nNFk?oc=5",
+   "fonte": "Valor Econômico",
+   "ts": 1797347207000
   },
   {
-   "titulo": "Dólar abre em leve queda, com foco em ata do Copom e novos dados de emprego nos EUA",
-   "url": "https://g1.globo.com/economia/noticia/2026/12/15/dolar-ibovespa.ghtml",
-   "fonte": "g1 Economia",
-   "ts": 1797336011000,
-   "resumo": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força…"
-  },
-  {
-   "titulo": "Pré-mercado: Copom Divulga Ata Citando Risco de Ações de Tecnologia",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdzF2SUluTGtxaEg4YlYzYWhUaV9sbzJrc2JPMXRXOTlHTWZKa0o4cHpmS3dEWjJzcWwyaS1CWUlYRjlrTTFqeU41T3hkZzN3aHhiTWFNS1lIdE5qUHhqbmZlQzBiQ1FuWm9vM1pULVhGVXFJSzVwUkhob2RVZmEzZnhYNG1uY3F6T2tMUUxHVUJ6TlE4SUVYSUx2NE9ETm5udXEwcWpPZnpPNVQtYXFr?oc=5",
-   "fonte": "Forbes Brasil",
-   "ts": 1797335956000
-  },
-  {
-   "titulo": "Ata do Copom e inflação ao produtor nos EUA na agenda de 15/12",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeTltOEdlazI0XzMxT1VYeW9wdXMzUkFmMVpLeENRQVJ3cnZPUWdCb3A4M1VnZHdlSlYyVkxSREdwVlpqbTRhQ3p5ZWo0UV9SdnhoM0tGalZxbmN5WlFIaGlPWHcyZVlFX1Zud1Y4OWdEUWE0ZE5KeHNTTzBCbHVTbWRFWDRQSm9JcVU2Zg?oc=5",
-   "fonte": "ISTOÉ DINHEIRO",
-   "ts": 1797335948000
-  },
-  {
-   "titulo": "Copom cita em ata desaceleração da economia, mas destaca pressão da inflação para justificar juros",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWllMM0hJRVc1Qm1VazdOMHg5aVpFVDhDN1NCaXF0eXIwdXVPd1F0U3lqSG1KUmRkRGRsNlZvOGFFZWdjSEtzVUpYdmRoeEl1T1lkaExTQWF5alBxS1NhdWVCcUozeGltOWR4bHE0WFlMa012M1lGUEJxdURDMDJraUZmbUNXOTN5SlQ3RnhGelJUc3lXYjZLbW5zVEhscTBkOEE?oc=5",
-   "fonte": "Estadão",
-   "ts": 1797335684000
-  },
-  {
-   "titulo": "Colômbia rompe relações diplomáticas com Cuba e Nicarágua",
-   "url": "https://www.infomoney.com.br/mundo/colombia-rompe-relacoes-diplomaticas-com-cuba-e-nicaragua/",
+   "titulo": "Vacância de galpões logísticos cai a 5,1% no Brasil; falta de espaço preocupa mercado",
+   "url": "https://www.infomoney.com.br/onde-investir/vacancia-de-galpoes-logisticos-cai-a-51-no-brasil-falta-de-espaco-preocupa-mercado/",
    "fonte": "InfoMoney",
-   "ts": 1797335633000,
-   "resumo": "Desde que assumiu o poder em agosto, De la Espriella mudou a política externa colombiana, fortalecendo as relações com o governo dos EUA"
+   "ts": 1797346800000,
+   "resumo": "O mercado brasileiro de condomínios logísticos enfrenta um cenário de oferta restrita, com taxa de vacância de apenas 5,1% no terceiro trimestre de 2026"
   },
   {
-   "titulo": "Site e app da Latam ficam fora do ar e geram reclamações nas redes; voos são cancelados",
-   "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/15/site-e-app-da-latam-ficam-fora-do-ar.ghtml",
+   "titulo": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVpYX011LUZmSTBuOUdqRDc1LXNicmpkX1JBTVFvWk1TZ2lWR2pEUXR5VzNQUDQ1Qm1pa2FMNnpMSXowSlNaQ1dCMm1XU1F4OWdRNWdRczFhOGROX2FoZ0JpZDlYWENPeTkzVHYwZTAyMlYtOHpURy15WW1lRC00TXY2V2oyV0MxVzhlTEdqcDd3S1Y0dVItUjhrWndBajlNQXExVjhCa3h1dG8?oc=5",
+   "fonte": "Agência Brasil",
+   "ts": 1797346380000
+  },
+  {
+   "titulo": "Copom vê inflação pressionada e defende Selic alta por mais tempo",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU1dVTS1hdml4VE00YkFTV2RPV0pXeWowbkhLSWtsbUZ3ZXVoR3Z2M1VudEtVVUZyQXl2Y0l2cjlEUnVVNk5oNUlIRUREeWtKR3M2LU50NXgxZHlOOVdNaFM5cm9MakJCUEwxUlNtd2h5UU5Rb0h0eThQdGVWSEZkdDdhc2N2WTUwZ3oxT2ZJc1pZcmNRSmpJTWM4SF9ZNkVnUVN3UUNGRy1ubUE?oc=5",
+   "fonte": "CartaCapital",
+   "ts": 1797346380000
+  },
+  {
+   "titulo": "Exportações agrícolas do Brasil batem recorde para novembro, com US$ 15,4 bilhões",
+   "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/exportacoes-agricolas-brasil-novembro.ghtml",
    "fonte": "g1 Economia",
-   "ts": 1797335621000,
-   "resumo": "Reprodução/Latam O site e o aplicativo da companhia aérea Latam estão fora do ar na manhã desta terça-feira (15). Em resposta a reclamações nas redes sociais, a empresa confirmou que enfrenta uma \"instabilidade em nossos sistemas\", mas não…"
+   "ts": 1797346080000,
+   "resumo": "Imagem de drone do Porto de Santos (SP) Reuters As exportações do agronegócio brasileiro atingiram US$ 15,4 bilhões (R$ 88,84 bilhões) em novembro, no maior valor já registrado para o mês e uma alta de 16,3% em relação ao mesmo período de…"
   },
   {
-   "titulo": "Para BC, inflação pressionada exige política monetária em carácter restritivo",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOGVtV1pfWl9DOWIxUVpKc1pHeGRGcHBTLUgtN0FNWVgzNGZ1LU42alJNbTNNWmREVk5qWllHYWc4UHRlMUJFT3YzMzU3S0kzM2ZVanFBUk8ydUd1TTVaR3JpM1BBamI4U1dzT1Flb3M2eGY5TnlfS2gxWFduV29malJyZmJLMkRwbW11UGo1TUJ1MlBmZWQwb0p1eDZpN29MVXdkek5QblpuMlBjNE5WZm56c2tCMUNYZVJKUld3WVpWRm90WTVfa2V2N01OWGfSAd4BQVVfeXFMUG1QMkhUSGZtVUlZaUV3T2J3QlN2Ynp4bWNvS2MyM1hxdEVrNGZ2QU44NXhOXzkzWmpqbm53enduMEFXeWJ6LU1RVy1fd3l1Q2pwZGNIQmRQNkY0eEJQZDVnM0R5Z3paeFc2dlZMdmNXZ0prSnlic3hURmNnVWhYZW80bk9FQUc2b2EzNHpTTnlUUzJHbGhSSFRNTU91dHhDdWN0MWgwRGVjejlkd2xyVTZqd0xFUkwyaHVZajFrUUFOZXh0SzBlYmlGRVk2dEUwQ2x5T2xTaWtHNHkzQTRB?oc=5",
+   "titulo": "Auditoria-Fiscal do Trabalho irá investigar naufrágio de barco pesqueiro",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXdwM25sVFVUZVRBTkNwUGxuSDU4ZV8wWlVINGZUQUdvanJOa3ZmQzg2TVhEUXNWRXUyTE1ZeE1JanAwTmJ5QldnUFhkYmItTnJNLWtjbkZ2WGxGa1J6WkVWZ25fV1N0dkJ5dXh3NWZ1VE95bGRvSlhtSTdjblFSUEg5eExleTVlczNKaFBydXo1dGlXNjVMMHhRa0hfMkxzSEZNNXcwM1A0eHV4MEd1bEJnYVhSemZi?oc=5",
+   "fonte": "Sul 21",
+   "ts": 1797345900000
+  },
+  {
+   "titulo": "Ata do Copom indica juros altos e inflação acima da meta em 2027",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTEt1UGQyVXBjRWpvQWRnVjFpMWpzbjlpaHZlQUJPSTY0cTRtajB1SDB6SUptR1V2ajl6c0xUSVdsNm1oUFlWanhsWl82bUJrOXZEU2d1cHlvV0Nyd1ZhTnhuaWtqdi1heG5CeVVIOEprMDA4SWJrSlR5YTJuemR1eEdPeERMQQ?oc=5",
+   "fonte": "Safra",
+   "ts": 1797345786000
+  },
+  {
+   "titulo": "CNI prevê alta de 0,5% do PIB em 2027 com indústria estagnada",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTWl0bHhJOHR1VEFxZm5zdGJpdFQ4Y3VtdDhxVDBCS3JfTm9iSmh4OU1ja1VVWFk1UzVmN0Nxd3Y5UHViYURvZFlQeUpJSzRCZ25QYlRDMF9BSjliUUJxeTVEbmpTei1hakpQVmxqb3ZISDlZal9PMnowSkZmbHdyZGV6dk5FT3VyeUppcUo5OF9oNVZGT3dXYVRhaWNwMHo3dmxBRzJnMU5nZUFCRXNId3JZcndGLTFCd2FkQw?oc=5",
+   "fonte": "UOL Economia",
+   "ts": 1797345733000
+  },
+  {
+   "titulo": "Em meio a debate sobre salário, Fachin defende responsabilidade fiscal",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcE9FNy1pTzZLZjJOVDZTUnVaeFczSExRNGN0aG8wT1d4SVhZZFFlVmVfWkN0TUs3ZEtxaGM0OHJsamNRWGQ0SHFzVTRGbWtzeHZLYW1QTkZnTFl2V3pEUE4wcUF5eWZMTVBWUHl5VVRZdDZyYmh4ZUs0T09jb0RfXzlhOGNfa05PWjk2TjA3NGJNWi0tcGEteVluTURBLTdUQ2xxX3JJSXFJVzg2Rmt5OHBUVUFtSEFKanloczhjb3F5Zw?oc=5",
+   "fonte": "Agência Brasil",
+   "ts": 1797345240000
+  },
+  {
+   "titulo": "Fachin fala em responsabilidade fiscal e pede diálogo institucional em meio à discussão sobre supersalários",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeHl0TTRJdzFlUkEyTkpPbGpWbnBOWnRHMWFaelZPc011eUxKU1pqWmoxSkVORGUwUlAzTWlXbnVRWktDZzZVNHBCaUtvWkNvU1VobDhRdzViNk1TdGoxTEJEeElaYlBEM2FuQ0RTb3ktV2h0OU1OVzRBZmUwM1BxT1ItOHA2b0FyNWd6Ml9GODFDc2xfM3NrU29CVzcwSDVGMkNVaENCRVJOTTBvYzRnLVdiQUxFaTF5Vl9kZkh3a2M2Q0ZvNkYwbFVfLXlBLXAzbUdEaXItSW0xT3RscEdNaGZNeVExQ0N5WVB0OVpTWVotYmRHbjVpVNIBhwJBVV95cUxPOXNiV2VBUW9zR1lOallfaHNHcnBNQlZKa1owQjlMTFkweVBnaEZYRGw0ODBKVmE3SVZwUklpOXhGNE9mM1JpcG56N0llNXRac0RwZTZQYWJERUNpdU8tWlcxbjM2eVBUUEJ0T3FQSjJ6SVlQTTZCYm9YY003cGFKZG84ZDFieEltSmo5UW8tRW00eGtnUGhCRGY5R0d0ZnAtdDhhdlVraTNHLWZPT1JyRlV5WXFBRDJ1X0hldmZYRjhKdlRSY3dneFdxLThjUFBrcjFoeXBMZUNCakJlRGNwRTZ0Mm5lSHRXdkxJdEIwbEVuM2RXeGN4TWxsdEI5Y3NRb0JUaVB4VQ?oc=5",
    "fonte": "Valor Econômico",
-   "ts": 1797334869000
+   "ts": 1797344871000
   },
   {
-   "titulo": "Ata do Copom diz que inflação acelerou e segue acima do teto da meta",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWEFIVEVUNURZVkR2bmVPMjlvdURRdk81YXlfRGJ6bERQR1l0QlZhTl9DZFd4YWd1dHhJbFZzVWVzVEk5V2hSb3VMR21YV0lpNXExcWkzdzNsbzJzVF84VFdGa1dWTVo5WktaRExSVlJPeHkxbmlyRnJiV3h6ZGV6TUJfYzdQUzRna19TZ0NEY2tGT3F6cWVJa0lESzNHYWVpVzN1SzdaaUZ4SXdqOWhNb3Z3?oc=5",
-   "fonte": "Poder360",
-   "ts": 1797334539000
-  },
-  {
-   "titulo": "Empregos nos EUA e ata do Copom em foco nesta terça-feira",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdmtMTk8tcW01ejFNd0RBOEJWcHUzdWdnbWtNUjBibGVobGtXWmVDNzlramViZFFEYVhjcUpxV2h5WVhscXRmSk1SbUIySV9ac1haSUtLNEp4aE9jZ0RfNTRtSW4xX29aSzQyWUR6SUt5Y1Z1Mm9vYi1aVjBIVTJBRVJRSlRsSUdDZjBPVkNhNGp5VXdYQjQ1TUswZnBjUldIWmc?oc=5",
-   "fonte": "XP Investimentos",
-   "ts": 1797334279000
-  },
-  {
-   "titulo": "Ata do Copom: BC vê inflação desancorada e defende juros altos por mais tempo",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb3c4cWdDUWZCQW5tWTBvNy0zT1dqVFpkRUR1SzBXa083M2t2WXcxd3Rtd05IaVJocEtsUUVqM0N6Yml2cE53ZHdwTzFQYm5RanNrVmF2MGxjYndkeEozTmhtbW1uLVF5Mnp3YTdHdzdWbUhHQzhKVmtJNmw5NHIxRHoxWTY3SHowakZFalpEdTRWN1l4bTRRRzNuQ2tCeVZpU1JudEM5VQ?oc=5",
-   "fonte": "Exame",
-   "ts": 1797334133000
-  },
-  {
-   "titulo": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRGlleWFYT1JtRkJrRjBXdk5aSmdVRWl5eWlOMy14VGw2QWFoWjh4V1FyREhveGZMQ2hQU01OOWh6T3VENFNVR054V1p4M1NET3VRNmlMZlBnUmhUZlRER1ZyLW9jT2RTY1BFOVJBbzZkZDRldE9NcDQxY18yOU5SOVNCenFiSlRpb2hseGNyMjRCRzRNZlJyS3pBYUdHT0g2LW5RZjRzczJJVzJwSUdVRDZKTXRFSGtZUTkta0prT3c1T3JXR0RtVkVXdWExSlJGY0EyeXhja1RfbXRGMmwtUUhTWQ?oc=5",
-   "fonte": "Folha de S.Paulo",
-   "ts": 1797333960000
-  },
-  {
-   "titulo": "Copom alerta para risco fiscal em meio à desaceleração da economia",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaXotTjdZLW1kaUcyNlJJZHRLdE0zRFYySlhaeFh0bWhLbVlRc01BMTdTQk8zR3lDWFh0bHd1RVVqNUVEdEw1SHNLVW9RcEZzUGxGVHNfN3NZalR2eENDY1NPUkxrVEJtU1ZxWFMtU1FldnV1aXFqSWRmT2RwanhaZXpGbW1FQ0xkeFozbUcxUGtSZWhMVG5MVUtoalkzNlg3OXcyUnZ4eWtiMXZ2SldsSXFmZnVySzJxdDdsY29uclJwS0tqS19ydQ?oc=5",
-   "fonte": "VEJA",
-   "ts": 1797333822000
-  },
-  {
-   "titulo": "Manhã no mercado: Ata do Copom, julgamento da escala 5x2 e PPI dos EUA devem guiar ativos",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPakJTaElBZFJBNEUxUHB2OEszUFdTMDM2Z2t1bGI3UUh4bDJ6bWhyOWFXaXY1bmI3Ml9RVGpwdDBWZy1qLVFVVTZhQjA5cTZJYVhrbE1BeUdYWEl5cTR2a1BzV0FyWTlrV212OWZLUk0ya0w5VmlqU2hSWmVWSHZxTzJCLU1KU3NxYmtDTTZNZDl1MXBaT3Z2N1J4QURlbFMwek03X0I1QWhVWHJsOWxYRERkN2ZCYXlJMUw1Y3NsZW5LTW1GWHBKbFFhczMtU1NPaGdIaS16STI2WVVSOWfSAewBQVVfeXFMTUdHel9WQmtCUTIweGlZVGlsbTFsZ3QzTXlPWnFJa2hfNkJHXzU5dmg0UXRKVU1kSkx3YXFERnhrZkRyWnFOOWZqbk9QNWNvTkxuSmZTdDM3YWFEYk8xbTJ0bmlmR1E1Z3dEbG9zc1d0M0FFN2YwYUxxeGpkY1ZLTzFZR2JFR1VXQlp6R09rS28wcmdfczR3eFBXdzJyOGtVX1BMLXpYZFhEZnFfUmduNi1yZVB2ZDY5S3IwbWtFUkUzcWNVaHNqTG1namc2bEw3cTB3SGp3ak5YOEh5a0pEWHNveXpFMElvWThVTlE?oc=5",
+   "titulo": "CNI projeta crescimento de 0,5% do PIB em 2027 e inflação de 4,7%",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZUw4U1lrSTExUXBCOVRxSGpYVVdQWkl2ak9MYkJ0UFhqT2NwRHlQZDNmYnV0Ti1IVWUtejFtMERNMnZ0VUhmbnA2SkVrZks2N0g5R3Y4b2FDRnFKY1Q4X2FWSDJ4Ty1WankzQnczYVZpU1VKbEg5UVBRTWVJMS12d2RQNTdwVk9iOFZlSXFBeEY4T3hTaEpocVJaMXBwaWp5T2pWd0lrb2EzTjdCcElFYUxRcWFRajRKNi1MWnY1QWVCZDhqTFZvTWlNTdIB2gFBVV95cUxOYmJWRTdIOWEwYzdYbXpYRlZ6bzNPaHFWdjhvMk9CWnpnRlJJbE96cmpWZWRGb05qLXdSWmpNeGtMR0Rtb1dwcEsxSExmbnBUZkx5dktPVktJNHV5WHU0Mm9tYkVRdzhkTzJOZFpuMlZqMkdoODNJcmlKb0VsN1RuTFg4T0ZCbkFVMzFXZVVROGM5LWl3ZnJmbzZoV0VSMDhDSGJxZzh1WU1aYllqeWhyT3gxWnRwNGVwWDRSdlU4TkQySmprSWJpTS02cWQzc05URjJOdy1Wa2NNdw?oc=5",
    "fonte": "Valor Econômico",
-   "ts": 1797333682000
+   "ts": 1797344816000
   },
   {
-   "titulo": "Economia esfria, mas inflação não da trégua: o recado do Copom sobre a Selic",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb1E4MkkyaE5fMU1kRFZIajVBbmxaNDZ3VjRFN3phTW5wQi0wcVVyS09GVUZCUDhMY0VrRkZxa0dDeEZPOHRlMGJFYTlZZnl5c0ZZX0F2azZxRDJYbTlTX1BKbFpRU0R0b2UwMEJoVWtCMng4WFpqb3ZNdXZTdjd4Zm1DSm5uTlZvNndyTGtyZ04tSDV4eGg5TU9STkhIQ2N6eEM5T193?oc=5",
-   "fonte": "Money Times",
-   "ts": 1797333660000
+   "titulo": "Queda do petróleo impede Ibovespa de subir com NY e Vale, em dia de ata do Copom",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaU9FN2dEX09wWWMtWlFtWDBMdDZSU2VCZ24yTzhRNHRzTG1RWk95RTZrSWptTmhFOEkyNmxxcW9LS2hXV2tvYTYtVVJwMFFwaG1XblJrRTMzd2RHbTRaM2Y5LVlPSmZFZHRaWExibm9OYm95UGFfSlFTVnh1RkxKckVtUGdidkhjZTVRR0FLUi1LNGF0U2lnRXpncnA2SHlTdWZrMFV3WXk2b0FQRk1HVTN1ZmQzelo2V1M3Um1FNVdmMEMyMzVfUURkYlcwcTJGUlZGOHVSSWFZSEJDVi05ajVR?oc=5",
+   "fonte": "UOL Economia",
+   "ts": 1797344640000
   },
   {
-   "titulo": "Copom defende firmeza para conter inflação e necessidade de juro restritivo",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUm5VVmY2OUFWVjEzRjlUZnphcXNxdFBFZlBRMlRPNi1rVjVjZW0xS0VqbE9mMy01VFRLcEY2YmxwVUZpdHIwZ2FGdzktdDZzYjBicmZ2UG8zcE9XRmxzVVd4dDFWMGRNM3ozYzRxX2RWSEVRbnBjbXZGeE5rY0pURlA2ckh1MkFKMlRlem01bk1LTlNVUmMyUWc2Mnczd29hUVI1V3dIaU1WNTlDMXFleU1iMkxKNE10dWxxcUdnc2V0V0hCREVfSnFyYVRxRXc?oc=5",
+   "titulo": "Ata do Copom fecha porta para corte no curto prazo e adia alívio na Selic, vê mercado",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUGMyZWlyQXRqMmV0UzlDN2dhZlBpWWM5WVpvNnVzYmdubjR3SV9sR1BZcU54VnFubmVfNlRrSjVnNFRzOFZqaURwejlnbl9OTmdhb3dGbk1RX2lUQmNfWmVtMGRJdFpiMGFtM0dpbmR5dzR1UkdhU1dVc0QwQm5DNnBQcExaVGdzUEZBdDZXOVpwZjZSRFdiWXc1UU1mUdIBowFBVV95cUxQOHpfc1F5MEJwZTNFdVBtZHRfMUpQZk1ZVmZPLVY2UGpjNkNaQmRVQ0JSRklfcy11Y0RXcmo4WDRZRmhwMjFBczlLM3dCSy1PVUp0WW1UeGpfYjY5NWdCZEt1TjRFd0RfMkg1c2pvQWVSSWVFVS1pWjFXN1lqaXdkZUZsWTVJOXo5cUppVEh1dnF2STJWS3FNSVVDaHlScU5DMGRR?oc=5",
+   "fonte": "InfoMoney",
+   "ts": 1797344483000
+  },
+  {
+   "titulo": "Banco Central sinaliza juros altos por mais tempo diante da inflação elevada",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb1BrLWd5T2ZDLWpRWnYzVWNxTUV3dlVxdFd3M2J3MGIzX1NlNFlQSDRERFN6OXBhYkw1ODZLVlp4dzhKWXVSX2dob0hYZHgwM0dVTjVkMC0wNFBpV3ZOWjB5aUFIeUU5aTRXbEV3LUZ1aExOOUZjeURzLVlMNTdaSGpMdGxycHVWRVlFRDZqS1RpLUdWTlEwd1l1ZHRsSWl1am1kcVRCMWdQRExxSVpPYQ?oc=5",
+   "fonte": "Gazeta do Povo",
+   "ts": 1797344220000
+  },
+  {
+   "titulo": "Tesouro Direto hoje: juros dos prefixados sobem a 14,32% ao ano após ata do Copom",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY1M3cHVlTjNaVno0aVB0OHdPbllKdWtsM0ROazRESmNTdVhTNFU0bDl1Vm1vaDdFUEpvZ1c0emxsOEMwdGxLTVRVUXFDbjBlQnF4RHpEa21tdnpmbmtnUWticDB1NE9NNHZvZ1EtYk5acjF3R2RmNlBZY3lqNWwtWjRzNFRQTHM5SVZjQzZrQ1JRdkN6NS1PejRYNmg1TjF2UENPUVFwemtjUEYwN2FUbU8tSG9hMllWWEx4SHBfNzQzNGQ1c0lxUkVQVzRmUVN6UTZ30gHYAUFVX3lxTE14aWFmaFl0bnRiaXY4bXg1M0h5VC1tTmh5QUNIbXA3S0xXNXZEbWhLUlpKcld4LUYtUTZkWjFjMHNPTl9lWVViNFNLRWh6S0o3bUh1RzQ0Z01hTjBwNDM3ODBMVlBYNzJsZFRFSldLRkN1SGZETlVWSHhGbEJIREx1WndUa3FDU0NfbHdtbXUwdlY3UUdmLURMSWx1R3kwMm9qS3E2UDN4cGlxM1RqRTVUY2pIbEpDVUkzOWE1cTU3NUhxOTJJNGVwd2tPU1pZcEdKMTJZQVBDeg?oc=5",
+   "fonte": "Estadão",
+   "ts": 1797343742000
+  },
+  {
+   "titulo": "Ibovespa oscila após ata do Copom, e Ásia e Europa caem",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLXFTZnNzaEZHSmpOOWRPLUxvclAxREl1TWVkaHZPbkw3UWczY1dzVWw0TU1aYmlNRTdsX3JFRFdIUHIyVmdGZmt3UzhjTnJsWlljNE9UemM1dThxaUlQcHVVWEFfbWptdm5NM3hkTFpDM3ljQnVQVnN2YkRveHJTcEYtLUpJT1ZkM3hPbVhseDdOVDdfVldBVS1ISGF1ZXc5aXNJV1huTks5ZHNBTkNxLVNnaWIxWjFvdmlKWVBlZVdXeWVXZ3FaWmJn?oc=5",
+   "fonte": "Portal do Agronegócio",
+   "ts": 1797343680000
+  },
+  {
+   "titulo": "Taxas do Tesouro Direto têm leve alta após ata do Copom; prefixado 2029 sobe a 13,74%",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNakViN2xWWFFrZ0pBZkRQRC1Pdl9pQjNZUVBUSUl5ek16OU1Ld2dXNlFwUTRqYXZJU3g3Q282WWctYU5aNEFLYVQ1b1MzZXV6RnpIMVdDU01QQXBfc0xzekFubXg1elY0RV9wS3ZjLWY0WWFsbTFUanUwZVRnemtFbHpSZTR1ZTEtSTl2b3pMUDR0YUUyZC1DM0hjVWpSZ0Z0bDVhZjhvOTc0azlQS1F3UFN6ZmlBMFF1RWRMWUd5TFgzQlAw?oc=5",
+   "fonte": "InfoMoney",
+   "ts": 1797343535000
+  },
+  {
+   "titulo": "CNI projeta 2027 com PIB crescendo 0,5% e inflação acima da meta",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ0toWTUyVjM2OERZdEYtQUtSaEluQjNTbFVtWmpSaVdUU0x2M0Z2MThZelhaTFZqTjFINk5TX0FsUEZ4ejB4dG9PN1pPZFRqdG1NUERpUU14VHlvWnhiY00wZXFUcWpYQU5UVlRtd1dRb21wSG9mUDlKRW1PXzlEZnZyY1ZXLW00a2xJMVdCOVdxWGF1bE1lQ256aHVCazMtZjFtX0dpajczNG9NODNzTHprbGNNeXNXOFMtNTVR?oc=5",
    "fonte": "CNN Brasil",
-   "ts": 1797333628000
+   "ts": 1797343462000
   },
   {
-   "titulo": "Ata do Copom cita desaceleração econômica insuficiente para corte de juros",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLWtDVHh5cGMwWE9TaXNaeU9GMlpNQkJjZlBQSFhwZzczLUFPeXhKUUQxMHhYZUcySVNxMzJINWJuV2xjc2NtbHg4X1RtZ3JoTXo4czQxZV9pclF1Q3kxRzZvdHc0Vk5RUkQzRmw4YmRVdGNBSEF4Y0M0NW9rX3FVeEVDNy1UdGpucVhRdFVB?oc=5",
-   "fonte": "UOL Economia",
-   "ts": 1797333410000
+   "titulo": "Justiça fiscal também é justiça social",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXBiWmtyS2I2QjZQRVRTMDZoRzlRQ0VaOFFLMWtBLXdKUVEtbDM4M2tRZ0tQb3pjdWZjTzlWbWN1N2YxdE0zWHZrVS1uUGZZU3F0R3NfYjFvVEgzRW5OMG4yWmh5Q1o0M0RBZnUybnJwaW9lMmZGcS1wekNEaVo1T1Z6bC14V0U1NHVuOWoybDc?oc=5",
+   "fonte": "Congresso em Foco",
+   "ts": 1797343200000
   },
   {
-   "titulo": "BC aponta crescimento nas estimativas de inflação e percepção de desaceleração mais rápida da atividade",
-   "url": "https://g1.globo.com/economia/noticia/2026/12/15/banco-central-aponta-crescimento-nas-estimativas-de-inflacao-e-volta-a-pregar-firmeza-para-conter-as-pressoes.ghtml",
-   "fonte": "g1 Economia",
-   "ts": 1797332912000,
-   "resumo": "O Banco Central informou nesta terça-feira (15) que as expectativas de inflação elevaram-se e permaneceram acima da meta de inflação nos horizontes mais longos (próximos anos) e voltou a pregar perseverança, firmeza e serenidade na…"
+   "titulo": "Inflação ainda pesa e analistas veem corte de juro no 2º semestre de 2027",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZHNsRTJ0cFdPWnNLT1I3YTNta0NUSkhGVFluY242UTRPbWJkNldBLUk1eURzeDJ1dlpwS2hGU0IwWW9sX3ktN29MQU50NlNMd2diSExxWm1NbTJWNUpOLTFvazFxMmQ0eHZIUE92MllEWk5GY1g3U1VoTFEyeUlwRkpLWkZRNWFGS2N0ZmdLTVRxMFB4Wl9nbFhEcWd6R2VqSTZVTUNaS25IMHFvZFhjRXE5Nm1uTGliQ2s4ZmdSUW40RHUwOW1IWXZ6UG8?oc=5",
+   "fonte": "CNN Brasil",
+   "ts": 1797342650000
   },
   {
-   "titulo": "BC divulga ata do Copom que explica manutenção da Selic em 13,75% pela 2ª vez seguida",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWGp0ekczQ3VDdzN6Q2hpYlhPNm9jeHFkODZhWjB5akZLOWlWYzdWT1g2cXdIbW9ldnNlMG4zUldEQjhGRjRPdVRpYnRPSUxPWGZ4YjFrUHVYY2VyaGNqbTY1WlhQZko0SFBBSHVzVDNRdXpXMWdrcFJmRW5iTFE2bHFYM3B0RUlkaXAySm9yQl9oNDZqcjRkbGpmTXFmSWJHU09Xb1c1MDdpcGdjQXl1Rzk4eUpTQ1lkVTBESmNlekJOODhfbTAtOHE3c3BGUmFGWXNMU0Rnb0RlRGZRd2xieW1Kb9IB8gFBVV95cUxQQWxTY2tjSnNlZ29CS0hkbU1jVEdxNWlkUkkzdGFVSlhUbFZoaEZoaDQxaFpjY1RENkxZLURvZlQza0MteDkyeUlSMmxSMUpiOFdLWkFrTmpTdTBWREJXcFhWUW5jODdTYjhPUVREZ0JONXZ6UzRnemNHRXRmQW1iSVNkNTJVa0tfbXI3cGtaclpPekJSV2RBYWlxcUtIWVMzcGR5Z19WeDJaSVZlRndQZjFSVWFjcnp6cmZNQ1ZtMkZFajJsU0NDekVMQ1RNVE90Y2RUVVAzVWpJTmZ2R2ljbm8wRmVhM1lnN0Y0Q18xR3VtUQ?oc=5",
-   "fonte": "O GLOBO",
-   "ts": 1797332459000
-  },
-  {
-   "titulo": "Agenda do dia: Ata do Copom e PPI nos EUA são destaque",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTZxYk1wMVl0aFR0aHBIeU4yem9NNk4tcDJzZGd2MkFwMElpOFlNb1VUM3ZaSHF3ck43Tm5rdHZQVUtTZFBRcjZZdExkbkM2aE84anhSWkRJMWZ5SXpHcXl6SXJOTTZaTUZ3N1JrcE5KQmVac0FzQl8yWHBuX0hCaEVrTUVybEtLRktVM3gya0JmTmlJWWpreTZFVjE3eHZmeV9YaUQ0dUNQUE1GNGZUatIBvwFBVV95cUxOUDd1eUQ2LWotdGttX0RzbTZUdFdESnloalJFVVRheVJMbnhqVG1oZkxmaDRMMTVtRDdMQTB6SnBZT0lmTW13S3BRNUtyWlE1QnZQMmR4Umg5RGstVXZvc0NDMnB5R1I2UnhrXzZOYWZNU2k4eTNnZDhodHFnVWxoSzZTT1VFaE9GdWRGRmhjd0loUGxXMDF3ZU1hMEJSU0ZqbWFqZFA4N2VoQWV4MVRqUnZKMHYwQVlfTnN3X1lhVQ?oc=5",
+   "titulo": "Ibovespa oscila perto da estabilidade em sessão de baixa liquidez e cautela fiscal",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3ZJcG5aUGJBSXJ5NWt2ZzZTV1MyQUVPdTNyZkstN1ZIOXliRjRSSUFWZ1RKRWQyVGY0cWZlSk5PWGF4X01HbnRMcG9TaE9xQjktUXhMLWpxbXpfOXNyTlhSSjZhYkdlNmVHczVZUnRGT2xndnAzSF9wdkt3WE9NY0dhVVloR05SbWlDckhBUmNxSTR1N29ZM2xRR1dWSjZlYXB4cENNTC1SSzRyOW80NllDakJjaFQxdHZhSThuYWdjN0pfVFB2Wkh5UjJPZjhXZFZxYXBsQdIB5gFBVV95cUxNdC1HbjlQbFk1ZkFKWDU4d3R3V05FbC0zRlQtQ2k0NlBVbndSUE9iNDA1ZElFMEJMd211R01UdS1SRlF5UjJPaU1EVWtrbEc3aXJ1OHhxVW91V3k1TFlmOUdBZ01wZUJ1RXBOaE55Y1hwaTlsTDhzT1ZCZmJ5dzF1T2hNcHN5bXVGelJFTHpWY0swUWVqRzdKV1JhUk03c21Ienh5MlFCeFhuZG80d3hyaFNoVzJ3VFM0YU9yMktsRmJhd3Z6bDJ0SjNvNVVuMktyOUV5VzZmV0RsZFhhdlRraVF6SHJEQQ?oc=5",
    "fonte": "Valor Econômico",
-   "ts": 1797332101000
+   "ts": 1797342337000
   },
   {
-   "titulo": "Bom dia ADVFN – Oracle divulga balanço e supera projeção, inflação ao produtor (PPI) nos EUA, Ata do Copom e mais",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNTkyNmFPcERZWEdneVM2Ny1KdnM0Sk5LX3RrRWFBcFlOdmkwRWN3d29aeHo2NFFqWTh6VWdLbGpuMmp0RmdKQmNuUmw2WXVpM1Z5anNYMFcybHZ4SF96NGpaOUNUcTdCTW1OWUwtX2NlLXdjd2RBNDJxQUhibEozTGxydlhxa21jQmQxTExBamFpLVJobkhGYTEwS282dXAwLUFrSVUzbm5GdHdVLWxyQ1BPa2NsNWJETVRSVGFUX3FnTjRieWJMU3p2WTdzNF85Mk9XZGtmQVBoejA?oc=5",
-   "fonte": "ADVFN",
-   "ts": 1797331900000
-  },
-  {
-   "titulo": "Bolsa busca recuperação com investidores de olho na ata do Copom; Ibovespa em dólar sobe nesta terça-feira (15)",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbDN4a25lM0pkVzh1VzJuOExEUWRZMHZCc2puRUJsWTRfMS0tWFN3T3RlM24yN0tOVEplOC1DclM3czRYTWwyMWpKdEs5QXhldVBrek5yeW05NmtYc0NUSnNKZDVwaGNwemZiMXdCUnVUNzBDMGpiT1ZSai01Zk1hd2FaSE1sM01mX2xqUUd5WXVSUUEtdGU1TlRtVWJJNGtrb29YMnEtYVFQZ0RfTXowRWI2czJ3cXFnU1NTZ2kzbm1rRV9yeUtpR0tlZ2VOZVpNUVhyTFloMHN1Ry1D?oc=5",
-   "fonte": "Money Times",
-   "ts": 1797331380000
-  },
-  {
-   "titulo": "Inflação na Espanha recua para 4% em novembro",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWld5Q0szRUdaOXdMVXg2LWtQNElGTWtzX0Vxb05zRzVUS0x2anNCY040bnJnTDlVU1p3Yi1IeVFkTFZDRmFhT1dxQS01bm1mSEJ5M0dzdTl6elNKZTR4RnRFY0FrVWVyV1lVdXJzTFZWZUdKdDdvVG05QkJOS2VuYk1tNlhMTHN4ZE5Ub0p6Zk1FUkt0VTZydw?oc=5",
+   "titulo": "PIB deve crescer 0,5% em 2027, diz projeção da CNI",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaFJUT3VHc010RzNfTFBIMWV1TWl3YjFTbmdYMTlnVUdGNWFqdDdFMUpfN3l0Z0U0Wmt4U1MtUUx3WFFqRVJqaHZab1dBaldiaUxQLXpGMWo1ZTZDZDhwYlVsTXBiZFJzUmJic0RDRFB5WlR5ZmpGdFlOT2pjTVhlR2VGNzRzcmhWUjcxMEFrOHJzaTNWRlE?oc=5",
    "fonte": "Poder360",
-   "ts": 1797330003000
+   "ts": 1797342101000
   },
   {
-   "titulo": "Execução fiscal e arresto de bens",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFZHd3lwRWp3QzAwSVhNZDMya21TMHZGUTYySHBXQlJHUWxzVVZ5NlVKRHVvaERheG9hUnRTY1V1ZnZIcVNzTEt6cXhOYndvQ0ctMUVURTJ0OWd2T0tZa0ZIaXY3Z1BVT19LMENuMDBWNXd4ajlNNzJlckxoRHpPV1R0RDhyaVhQMDhTdXdpcGpZNDA?oc=5",
-   "fonte": "Migalhas",
-   "ts": 1797329190000
+   "titulo": "Ata do Copom cita El Niño e fim da escala 6x1 entre os choques que pressionam a inflação",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWm5aWVh5MWIyWDNIVllTdUhQa1p0QTNnaGhjc2xvcXJOLS1mWWtGVE01UkN4RE5YbWpDVDI3c2lhUnNCQ3hmZkJLR3A0aFJLQW9nT19wM1plUmJFSEF2OEdPa2tadzVDdHVWa3JRb0dtUU1WTFFZUWhrQVZZSjU1SEVUWk9EQzlpdkxtTTViMlNqU0dvdHdGUDQ2UERtTFBDc0ZHQ3JlNA?oc=5",
+   "fonte": "A Crítica de Campo Grande",
+   "ts": 1797340809000
   },
   {
-   "titulo": "Custo da luta do Fed contra a inflação começa a assustar os mercados",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWFhKT3Vkb0Q0T3VOY1lLWlA2eXlUb09rNFdheDdlcnFzb0lzbmQtZkVibUU1Z1RiN1NHVXltTm9heDBxY01QMG14cnlhMk45SXJkYWNKVXNDYlE3OGJsMlZHM1NmaUVYTVBPTVplSTJsYXB1N1dvX0xjN2dsdFdxd1RXdE56V1J0RXgzV2JQVmpobl9uQ2xvOVpXOGRNT1BIZDRSOGtzV0plUENOX3Z2YzlRMzFQSEdBR19wa0pVbmtDaXptTGZUQtIB1wFBVV95cUxPTWtPNW12UUFxUE9vbFFva2didXZ1ZTFoZkx1YkpoYjJ1bUl3UE1NU1gwT2xLNl9EQzJ3Zjc5dTRLVFk4Tk4tTERzQmZTLUVNS2pPT3hla0Znd0Q0WlJfSzI3SVQ3Yy1WdlFPYlFtOEtfbnNPRVlhdVZtTlA4V1NEMHdSMlVuWFlzdVlwM0kzc2c3X01XaEpiMm5wZWVBYjZDa2xiTVVQdEdBUzM5UmlqcHk1eEItS2ZxcUxPSjd1UDFvcTRFeHJlQW9qcDBvWmp1TVEtMklGUQ?oc=5",
+   "titulo": "Instituição eleva projeção para o dólar em 2027",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR3RoWUVBTVNQd1NTRmNIRmFIVWcwUC05a1M3bjcwRm9kVTZ3eERldWRFWFNneFJhMGYySnNoVVJGSHVhZWdtTkdRUElTR2ppbFBGckV1cEE2UGtGeWM3dU10SUVmbEk1NlMwODJZUUZweENXYmxsc25OMHJOSU9meS15OXVGcHNOck9KRTE1T3NnYndxenhPZGxBUUg?oc=5",
+   "fonte": "Agrolink",
+   "ts": 1797340560000
+  },
+  {
+   "titulo": "Ata do Copom reforça necessidade de políticas fiscal e monetária harmoniosas",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdFZwM25VdkpHZHFiVkdHbFVxNHgyOWQzSm1xQ2VXV0hEczNMWExzeDV2eWpvY1NDX09kejZLNjVsQWFlTnMtVVNVZEZiN29xUDY4OGlxNjJvS1FvUkR3eDk1UGotWUp1N0ZVMDlVaURmQWhiVmUxbkRTMXNWbDcxbjcyUmFENlprVG1QeW5jbHdVTktLQ3VtMVR4MWVEM2pkMUIzUE9OX2pNWmV6TEtlTFFoeWpPS295MlZ3d190c3lmYUtpYXZkdFpVTjEzaUk3SENZcFRMUUV5d01fWlE?oc=5",
+   "fonte": "UOL Economia",
+   "ts": 1797340440000
+  },
+  {
+   "titulo": "Ibovespa abre em queda em meio à ata do Copom e à reunião de líderes do G20",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wVzZwMFNicXhSZDhWZ09ZcHBfaGE5Nlc4YXd1N0RsSlREOEYtbEZORFZrR3g4OXE5bjQ4YWg2U3FIemJtTU15MEtIczk3c05DbFNDMFdpbDY?oc=5",
+   "fonte": "TradeMap",
+   "ts": 1797340200000
+  },
+  {
+   "titulo": "Dólar opera perto da estabilidade, mas se firma no viés de alta com exterior",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMUdwWWFEMF9zemtfaGxiaFVzdVZVTXRiU3hEaEU4ZWJ6dEZockVKTDJYTXk0RkZSOGp0Y1NpejJBcTB2UXNYOGpLS2NrRy1aaUFsSmxSY3V4cEY3SlNLMkN4dXV3S0VfUE11UE5hMV9yTnpEa1JzY25lVHRmUWdWZDRScm1RanV4aGttU3gzb3JVRm9UZlZTRWQ1QVhCcU9BaWR0Y0kwRURjUmowSmZnU1RjZFd4Qi10X0doVF9PY2pfN2ZVMDBZNjBWSWdoUkFINGNQa1F5azFwZnNW?oc=5",
+   "fonte": "UOL Economia",
+   "ts": 1797339840000
+  },
+  {
+   "titulo": "Tesouro Direto hoje: taxas sobem levemente, e RendA+ 2065 lidera alta",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcTF6dklOV3dDX1NlNHZvWDh5NDRSbkNUWi1iUlRZM2xfd0M0ODNGTnhkM3FGNTRWMVhHdUFXOHRzOFZoX0o1N0tnc0xnSjhoOEVMWmlRY1FjOUpvdWd5UEVJaTVMamdNMjdSUkVSVlNiNXlOVHJORnlZODdsU0NMaGFsaTdOaHBaVkp0VWRiTHBrZ1dtQ0RaS0U2cW5BMDJ0elF4MNIBqgFBVV95cUxNdzhaZWdyNVU5ODFuUGZxT2M4RE1zTFhJNHNxSGVHQ0JpTkUwLUliRWxYblRCSEhtbGhXeWNYazJIUUtNRDlsN3NGc0l6b0RRTG1QWG9BQ1pVY2pubFB6cTVUSnFGQzRfaGlHUTV3LWpmRjduOHlWMkRQS3NfRXc5ak9DNDRZYUJFNHA1MWtlRjdYcGhPemJnTHh6SDZMRjhSWUFaeEFxT0hkUQ?oc=5",
+   "fonte": "InvestNews",
+   "ts": 1797339817000
+  },
+  {
+   "titulo": "Renda fixa em 2027: Tesouro Direto, CDB ou LCI?",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QWXF1OHhDVWRZNUYwUHZjc0lLd0V5RTlwR2hrQi0wSkNsZWxfMVNRdGtPSEpLSUpOWU5IUmFuZFJYaldNRFB4SU5NaVdiMERmM1J0Rk1tLXJ3SmRncjNJVjhJZUFQZmNYS0FNRzVQRDNSbG1LZGlxUTFjMjd0UdIBgwFBVV95cUxPOHVFa0VJZ19GZ3A5UkVORm15aTVhekJjc2hsaXJEQkZGOHBoR3UtVFFZX2xkTmx2b2Nldmd5c1JBbmN0U0JfczFZRmE5aTlZdk82Mmt1Mmh2UGtHaWlNbGJyYlB2M09WcUZYUXNfdVlGaFlNeGpZU214YmZjdjc0UkN0MA?oc=5",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "ts": 1797339614000
+  },
+  {
+   "titulo": "Austeridade fiscal não resolve dívida pública: o crescimento econômico é fundamental!",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQlR2SnBsTGhwOVN1Tk95VUdzMjJ4T1JiOWVEb0kzOXlzZmtUb1VyblZRdTRRczV6Q0Jhc25rcTQzQUw2OGVNbEF6aWU4NnhZUFo4TVc5YlNNb2t2NGZHOU5kLXVaWlZhbEVnblZxd0s3U21xazU1WXFydlFQLVE1X3VreTd1ZC1SX0V3bUNQbC02a2F4Tm9Cd3dkX1gyUTNpdnNrbDUzYmZNaVNoYklhNE9yMGY5RkNDWWVaWXk1Q25EZw?oc=5",
+   "fonte": "Auditoria Cidadã da Dívida",
+   "ts": 1797339420000
+  },
+  {
+   "titulo": "Juros altos e inflação fora da meta: os recados da ata Copom, do BC, para o seu bolso e onde deixar o dinheiro em 2027",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQd3hPOUtUNVU0WnhyY1dWdVBqX0ZLREphdXpsS1R1dEVwdXY3bnFpaHMxS3dVMDliMm14OEY1MVZkeGZFalFZdlJWX3FVblViVVNlcGpJdkRaMGduOEM4bE5FT185Y3gyUlpBUXFOSkdmMkRVOTV3S1RKQlA5OER3bWpzSWFza3BFSlhEeU50SDFUYVp4endHT1p6cUhBMEhzTlBnby1POW03TjJsYk4yd1o3a1BaenZMRG5iTWlpRHRoSmlVQzVKQS0tUlpsV0M4TkdTWUd1V3NpeTZDRkJseDBwOWtlZWk3VjNjdXd3bExGNzRtMmVpOEs0OXVrZ3hkTHc?oc=5",
+   "fonte": "Seu Dinheiro",
+   "ts": 1797339230000
+  },
+  {
+   "titulo": "Abertura | Ata do Copom, julgamento da escala 5x2, G-20 e inflação nos EUA ficam no foco",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NZmQ3MElzU2Z1Y3V3RFE4S2ZWa1BfdndYUzZ3eWZoZVUtQVJpMjJjRU05VE90cjFKS2R5anBtazhycFJzYXVyYmdWQWZWUm9OZWJEVExQUmFMVlNGOGFVamw3NzJNSHFfZ2pkZHlYZFBaU1B0X0E?oc=5",
+   "fonte": "InvesTalk",
+   "ts": 1797339120000
+  },
+  {
+   "titulo": "Em ata, Copom cita fim da 6x1 e indica juros altos por mais tempo",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPajFMcHQ0cTU1ZHpYSUVEaHF6Z1RiRFA2LVY3T1E1Wmt5djlUYzFEZG02b0hGd1RVUV94S2loc0NKSnVjWUtPR3JEQWNDZFlFaEJ1QXJ0S2pnaVNmZ3ZudHhoQnJRMmlNMVhEdlR5X0xGbnFHcGRwUFdfaFF5Y2Jrb05WS3hNWHZfZHl1bEYwZnJDNDFXVnB0WkFrV3JYS0V1bjVzeWJKM2tsZVZkTHdxV1pRVng?oc=5",
+   "fonte": "Congresso em Foco",
+   "ts": 1797338700000
+  },
+  {
+   "titulo": "Ata do Copom: O que realmente importa para os investidores",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOanJ5T0d5Q0pIYkFOa3hlS29HdHltelN3Mm5qZ2pNT3I3SzBFRzFkdzNoU1BtNms1UjRZMVlJVmRBeTZsaHNKNkp1VTF1RHBUc3hQRkZVUE9HbkxSZTFFall3cEE2d0EwZ1ZscGxac2RMLW5qdEt5ZDg2SlJma04yZjR2WVE4dzN5dFpCOFhiSk9KZ2EtaFZET01rN0hfQ2FMVDRVcnE2Njl6NEl3dTRrWTdjbDFGXzhOWEhIT2JxR3FBR29SYTJZb3pRdXBVcDc1Uk130gHiAUFVX3lxTFBoQk9ocjVCa0M3Y016dm04cFNnX1BILTlTNVBZVWRfOEZrdFp5T3NrN0hLNG1pYkdRaW9UMXNWVFRXcWt0LXBxaTBTMmx4Q0dDU1FwbUwwZS00MElUNUd2bF9tTHl4T0FNekRlR0duZGt4QjVhM1Rmd2RTN2VSTGowamN1T08yeVljQWtraWNTdW5lSG9aQzBGWE8xNW1venVCTXdMS0VIV1BDMFZoZEVLZG9WNVNlREtXd3B5aTRBRkF3amVsSFVkUDlNSTRNeFE4MFFPb1RSUldwenJrTXFLRWc?oc=5",
+   "fonte": "Valor Investe",
+   "ts": 1797338511000
+  },
+  {
+   "titulo": "Dólar à vista inicia sessão estável com investidor à espera de PPI",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOemc2TTNHVnVGZ1B2YW1NOF9xQ1JZdVhPczVxZFNGZVVJTUt5Z0RETEt4cDFoWF9KYWdUcHlycGExbDcyN3NvSEFZRHdRTFBabDJ6clJCSlM0MHR3WlVKWU9DSEJGaVZuaTFoaW1LbXNfaW9LZ2RDRkdmLVg0M09fX2U2cGlFYWFQZVNvM3NIT193WlVnRkZYMFJLZUpTaGlRSGFQS3M2LWoyc2dqQjRBZERBZ0dsYXQxdW8xSzNRM2Jad9IB0AFBVV95cUxPY2sxRkx4MTlLek1oQ2xNd0xXSTNDQzJ5QXB4UTJNWTMyRXhHc0VUQ1B6c21vZEJtd1NVT1ZhQjFuXzFoRklnOW14WklsWGtsMk9PUGRyekZ6bG9IUlBBWU9iTW1acWZRelFlMEZ4clluRV9yNkJGZDZsSFAwQWN2aVhhb0oySm1NUkNZYW9Wd0dta2t4WWswR3BFb1BBcXlsWjZGenYxbmZWaG1aaEZ5TW1wVnkyQU1aRlBQYW9xTlFRV08tNXNXVDI1Unk4U2Iw?oc=5",
    "fonte": "Valor Econômico",
-   "ts": 1797328921000
+   "ts": 1797338223000
   },
   {
-   "titulo": "Day Trade hoje (15): Ibovespa perde suporte e mercado monitora ata do Copom",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTmRxR01EbTVMU25Cdk1mREtJN2xWV1NqdGhja3p0XzYtMFJTbFZ3YVpuY3JLNFNkX0MzR1c3Mi01T0lVcmp0ZTh6Q0ZUSmZVc2k5d01kVEoyQ2h1ZGFXUkh2Z0dzdkY4ZWI4SnlsTGc5NHJraTlGVGdBUGtKNVM5LWJ6T0xEUXly0gGOAUFVX3lxTE9VREVfQVVsTEQ0eUM0ejRadnJtRHc0TFRUWDhPWldlczcxNnkzdlJMX1dXQU0tSV9oODFISHZVVWtnUlJhQVFEUVlHclR4Rll5X0tXZWpKVVRNVWlQdk9pVlV5d09CY3VzLUE2R0Y4Ny01UC1hb2RleWgyTWpJM0kwMVIyRmFtLVR6cWlKZnc?oc=5",
-   "fonte": "InfoMoney",
-   "ts": 1797328740000
+   "titulo": "Dólar oscila com atenção à ata do Copom e incertezas sobre IA no exterior",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnhNUEdBOEs3bkoySDA1eTE2TF9sNXRKYk9PbEFOMVRSUkR1NnVRQUF2VXZ3Q005dk1sbkFKR2VnVGpfbk9ZbnU3TXd2VHJoRWlYQUdHMUlyNTJWd1J6cW02WmpIeV8zOFZzUG1uUkRVeHVZaDhtcmNqWWNxbkpaY3JMZmdSeEZxMUtfbXA3NUhiN0tQQ2djSFRwVk1CMlRDQk14RC1n?oc=5",
+   "fonte": "CNN Brasil",
+   "ts": 1797338037000
   },
   {
-   "titulo": "Ata do Copom, inflação nos EUA e outros destaques desta terça-feira",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYWI2dFpvYWFEWk5hMHdBRFl5SjZsaFJSVGVKSlN2SW11dXA2SktzdVRBNjNzU01oSkdSMm4yQS1SQ3ZsM0l1Y29HNFZNR0JwVEV5OFMxRnBRcXBXamVnTUVhdFcwblhveHdXZ3c1am5mS1V2QUJuaTlkTjRHanhhSTlBY9IBiAFBVV95cUxPQ3ViTDJfQTFKMFFWQVhkV09KZDFOT3BzMHBJa01iSldqamtPeEpMOG03VDZhY0tuOXYxcl9KQjcyWWVYODA1NFM0Q0lUNkxTc2Zub1l4SFZwU3lLSGpCN3k5QnI5MXhtbm13amFpQ0t0MnBlOWFRRHNLcFVndTRFaGdUdkVyQVFS?oc=5",
-   "fonte": "InfoMoney",
-   "ts": 1797325467000
+   "titulo": "Acompanhe a cotação do dólar nesta terça-feira (15)",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ29kMEpRT0toalUxWnFtQldwMS0zY0V1TktMUEtVTlFuRVByQXlGd2JNbUt4Q2ptVHFScVJmUnhNYWZGSU9BOEFZS2VmUGZ0X2hkd0hGREJxSHF0X25PUURpY1NyNW05alM0S0ZjeXktelc4TFl1WUZuSF83NGwwR3I3THZXSG5jVFpfX1FtNnpWRXQ3V0ZMQmNpbGpUMlF2akZZ?oc=5",
+   "fonte": "Folha de S.Paulo",
+   "ts": 1797337920000
   },
   {
-   "titulo": "Dólar ganha força no exterior e Vale pesa sobre a bolsa local",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc2c4MFdRanpWSjZFN2pyZ01mLV9pNUhxYlE4UVdLaFJ1RXJvemxmYy10M2JkbkJjS1ltNzhPMFI2eHdsekxHU1NJbjg0UHc0bkZRQWxUdDVpbE1FNHNVcWJ6TDhQaXZrMEI1eEJxazhPMmlWYXcxcHd2VUhCVlNZMWR6MzJhM0FnNVhZN2lEQ2RicFFnUDNTSk9qa0s2NnRnbTB4Z0RsV1FrMFpINGZWS0pycUdwQlNBazhr0gHKAUFVX3lxTE1sTzktLUc3cGxjdmFjLXB1czhFTl9vZEdSQXcyZ1RNZTJXTlhYMjN2ZkxYcDJqNkFiU2QxR3ZRTjM0M3ByNHh3TV9aUzFaZlBXUElQeDk1RmMycy11bzdUSVp1RXdISDJJUGVtLVJNazBZaHdIVUVDVGROZ3JrQzlnN3E0STZkbmZZV3FWQWZLVUJiQl9BbEhUdW8zVTVsbFNpa0xFVk4xWWpQVHFtSWMza2Mza09ERmEtVG1iQm02cnRZYlBRUng3X2c?oc=5",
-   "fonte": "Valor Econômico",
-   "ts": 1797322124000
-  },
-  {
-   "titulo": "Ibovespa hoje acompanha ata do Copom, inflação nos EUA e dados da China nesta terça, 15",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPUUgwNjBFNDh6SUg2cHo5cEV4ZDg1SENFLWVBU3VFLURWa1ZhZ1BTVUpqbEFUZHlDZWJaZWtXRHI5c1JBMHFZOEQzTV9CM3g5UnVnT1NzT0RIQUZ1emk1d3Z1ZEFxWWttVElB?oc=5",
-   "fonte": "Exame",
-   "ts": 1797322085000
-  },
-  {
-   "titulo": "Ibovespa hoje: ata do Copom e inflação nos EUA podem mudar as apostas para os juros",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTXRRY2Fqc3hsdkRaSTRZQlZFQTRvbDJReTR3UnFLZ2FQVFQydi1TSTIwelIyN0oxTXFxNC1QVmNsbWd2RVdTWDBXUm1hRzNiYkNkVEFvY213YlpZTGJDcDJPVy0tMHVFeXBZOFJOR0tzUHctQUJLUEI3cFBfcDZIdUNqRDdycXFzZmV2N3VLZDhXZHRuOEM2UEM3SnNScEkzRGlINjZEbU42YXdBNkJXNzJLNzh2RkNUMVQ1dDNLa09MX2dWdnNpaUZXUVpUS0c0WnVYd0JzNDnSAd4BQVVfeXFMTVVwN09aRG1jdHhqSzZiLU9iMWxjNk00d3g2NzJ0bWxFalBwTTJ6S1RDZDJhbGFOaVo1dVlCZ2FQSUoxT1NmMWRVbnF3cTkteTAxVUFHZU5SZUpkem5LYWRDTlMxX09jalBSQl9XZ09ZUHVxSGpEczZGX2pvSThDXzEyYzFNSk1WV3ROakh1MUhtQllBbmZORkJPdUpTOWlZRkJLS1Q2OWpaeWVmejN2S196WktzbnlScW9CczFOZGlBMnE1bEc4VkFqaHNObmFlcENaa2U4bENtWnUyeVdB?oc=5",
-   "fonte": "Estadão",
-   "ts": 1797319800000
-  },
-  {
-   "titulo": "Prefeitura divulga calendário fiscal para 2027",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGl0OXNqR1lKRWhQRGFnbDNmVlJtTFZERFJPZjVqbnFMZk5VeHBla2VteXVld1JXRUVocjJtTldNSVNQdGg1bjZsTEFBT1psaVlUbk5jM2VXZW9JX28wUXNDTmNndjdqSmhuTmVScTJrY2VhdzFheTBxOHVjdTdvUDVVQTlFZ3JuX1RRMEt3?oc=5",
-   "fonte": "Prefeitura de Porto Alegre",
-   "ts": 1797309839000
-  },
-  {
-   "titulo": "BC divulga Ata da 283ª reunião do Copom",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4N3p6Y2d5Y3RxNVkya1BWbGJ3ZXBRZWtPQ01YaElsVmpPV0FYUU9XWkxDY0w2SktsSndWcEcwY3ByXy1NX3U2X1BHOXFFX2pZMjA3bExtTmNjSUIt?oc=5",
-   "fonte": "Banco Central do Brasil",
-   "ts": 1797304922000
-  },
-  {
-   "titulo": "Crise do BRB: Durigan e Celina Leão se reúnem com Banco Central, Caixa e FGC nesta terça; possível solução é mantida em segredo",
-   "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/crise-do-brb-durigan-e-celina-leao-se-reunem-com-banco-central-caixa-e-fgc-nesta-terca-possivel-solucao-e-mantida-em-segredo.ghtml",
-   "fonte": "g1 Economia",
-   "ts": 1797303601000,
-   "resumo": "Governadora do DF, Celina Leão, em reunião com o ministro da Fazenda, Dario Durigan, na segunda (14) Washington Costa/MF O ministro da Fazenda, Dario Durigan, e a governadora do Distrito Federal, Celina Leão (PP), voltam a se reunir em…"
+   "titulo": "Dólar avança e Bolsa cai com ata do Copom sinalizando manutenção dos juros",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLTVISl9wOTVfUXFjS2dvb2tiWXBSQk9kVWtiS2lVa3lvV1VHQWhIbm5FWWxyU1pJd2NVSk56SlFIcjk4SkR4dU1tTF80YzhBVE5hQWtKb1JCREU0X3NlMlNYSkxuWElHTG51Vzc3dzUtSldCcXgxS0RwX2FLdVpDVzBBZEhILWVzY0tFOFpuenc1OEk0akR5dDFreU9sMGU0QW5OTkJsNnJjRTlWT0VhRnJYYUhHQQ?oc=5",
+   "fonte": "UOL Economia",
+   "ts": 1797337592000
   }
  ]
 }
