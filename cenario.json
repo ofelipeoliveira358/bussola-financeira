@@ -1,157 +1,7 @@
 {
  "versao": 2,
- "geradoEm": "2026-12-16T22:51:16.627Z",
+ "geradoEm": "2026-12-17T01:50:00.532Z",
  "fontes": {
-  "ipcaMes": {
-   "v": 0.36,
-   "ref": "2026-11",
-   "hist": [
-    [
-     "2025-11",
-     0.18
-    ],
-    [
-     "2025-12",
-     0.33
-    ],
-    [
-     "2026-01",
-     0.33
-    ],
-    [
-     "2026-02",
-     0.7
-    ],
-    [
-     "2026-03",
-     0.88
-    ],
-    [
-     "2026-04",
-     0.67
-    ],
-    [
-     "2026-05",
-     0.58
-    ],
-    [
-     "2026-06",
-     0.16
-    ],
-    [
-     "2026-07",
-     0.07
-    ],
-    [
-     "2026-08",
-     -0.32
-    ],
-    [
-     "2026-09",
-     0.82
-    ],
-    [
-     "2026-10",
-     0.14
-    ],
-    [
-     "2026-11",
-     0.36
-    ]
-   ],
-   "at": "2026-12-16T22:51:16.627Z",
-   "fonte": "IBGE via Banco Central · SGS 433",
-   "url": "https://www.ibge.gov.br/explica/inflacao.php"
-  },
-  "cdi": {
-   "v": 13.65,
-   "ref": "2026-12-15",
-   "hist": [
-    [
-     "2026-11-17",
-     13.65
-    ],
-    [
-     "2026-11-18",
-     13.65
-    ],
-    [
-     "2026-11-19",
-     13.65
-    ],
-    [
-     "2026-11-23",
-     13.65
-    ],
-    [
-     "2026-11-24",
-     13.65
-    ],
-    [
-     "2026-11-25",
-     13.65
-    ],
-    [
-     "2026-11-26",
-     13.65
-    ],
-    [
-     "2026-11-27",
-     13.65
-    ],
-    [
-     "2026-11-30",
-     13.65
-    ],
-    [
-     "2026-12-01",
-     13.65
-    ],
-    [
-     "2026-12-02",
-     13.65
-    ],
-    [
-     "2026-12-03",
-     13.65
-    ],
-    [
-     "2026-12-04",
-     13.65
-    ],
-    [
-     "2026-12-07",
-     13.65
-    ],
-    [
-     "2026-12-08",
-     13.65
-    ],
-    [
-     "2026-12-09",
-     13.65
-    ],
-    [
-     "2026-12-10",
-     13.65
-    ],
-    [
-     "2026-12-11",
-     13.65
-    ],
-    [
-     "2026-12-14",
-     13.65
-    ],
-    [
-     "2026-12-15",
-     13.65
-    ]
-   ],
-   "at": "2026-12-16T22:51:16.627Z",
-   "fonte": "Banco Central · SGS 4389",
-   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicotaxasjuros"
-  },
   "selic": {
    "v": 13.75,
    "ref": "2026-12-16",
@@ -282,9 +132,220 @@
      13.75
     ]
    ],
-   "at": "2026-12-16T22:51:16.627Z",
+   "at": "2026-12-17T01:50:00.532Z",
    "fonte": "Banco Central · SGS 432",
    "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  "ipca12": {
+   "v": 4.82,
+   "ref": "2026-11",
+   "hist": [
+    [
+     "2025-11",
+     4.46
+    ],
+    [
+     "2025-12",
+     4.26
+    ],
+    [
+     "2026-01",
+     4.44
+    ],
+    [
+     "2026-02",
+     3.81
+    ],
+    [
+     "2026-03",
+     4.14
+    ],
+    [
+     "2026-04",
+     4.39
+    ],
+    [
+     "2026-05",
+     4.72
+    ],
+    [
+     "2026-06",
+     4.64
+    ],
+    [
+     "2026-07",
+     4.44
+    ],
+    [
+     "2026-08",
+     4.22
+    ],
+    [
+     "2026-09",
+     4.58
+    ],
+    [
+     "2026-10",
+     4.63
+    ],
+    [
+     "2026-11",
+     4.82
+    ]
+   ],
+   "at": "2026-12-17T01:50:00.532Z",
+   "fonte": "IBGE via Banco Central · SGS 13522",
+   "url": "https://www.ibge.gov.br/explica/inflacao.php"
+  },
+  "cdi": {
+   "v": 13.65,
+   "ref": "2026-12-15",
+   "hist": [
+    [
+     "2026-11-17",
+     13.65
+    ],
+    [
+     "2026-11-18",
+     13.65
+    ],
+    [
+     "2026-11-19",
+     13.65
+    ],
+    [
+     "2026-11-23",
+     13.65
+    ],
+    [
+     "2026-11-24",
+     13.65
+    ],
+    [
+     "2026-11-25",
+     13.65
+    ],
+    [
+     "2026-11-26",
+     13.65
+    ],
+    [
+     "2026-11-27",
+     13.65
+    ],
+    [
+     "2026-11-30",
+     13.65
+    ],
+    [
+     "2026-12-01",
+     13.65
+    ],
+    [
+     "2026-12-02",
+     13.65
+    ],
+    [
+     "2026-12-03",
+     13.65
+    ],
+    [
+     "2026-12-04",
+     13.65
+    ],
+    [
+     "2026-12-07",
+     13.65
+    ],
+    [
+     "2026-12-08",
+     13.65
+    ],
+    [
+     "2026-12-09",
+     13.65
+    ],
+    [
+     "2026-12-10",
+     13.65
+    ],
+    [
+     "2026-12-11",
+     13.65
+    ],
+    [
+     "2026-12-14",
+     13.65
+    ],
+    [
+     "2026-12-15",
+     13.65
+    ]
+   ],
+   "at": "2026-12-17T01:50:00.532Z",
+   "fonte": "Banco Central · SGS 4389",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicotaxasjuros"
+  },
+  "ipcaMes": {
+   "v": 0.36,
+   "ref": "2026-11",
+   "hist": [
+    [
+     "2025-11",
+     0.18
+    ],
+    [
+     "2025-12",
+     0.33
+    ],
+    [
+     "2026-01",
+     0.33
+    ],
+    [
+     "2026-02",
+     0.7
+    ],
+    [
+     "2026-03",
+     0.88
+    ],
+    [
+     "2026-04",
+     0.67
+    ],
+    [
+     "2026-05",
+     0.58
+    ],
+    [
+     "2026-06",
+     0.16
+    ],
+    [
+     "2026-07",
+     0.07
+    ],
+    [
+     "2026-08",
+     -0.32
+    ],
+    [
+     "2026-09",
+     0.82
+    ],
+    [
+     "2026-10",
+     0.14
+    ],
+    [
+     "2026-11",
+     0.36
+    ]
+   ],
+   "at": "2026-12-17T01:50:00.532Z",
+   "fonte": "IBGE via Banco Central · SGS 433",
+   "url": "https://www.ibge.gov.br/explica/inflacao.php"
   },
   "dolarBcb": {
    "v": 5.7691,
@@ -371,7 +432,7 @@
      5.7691
     ]
    ],
-   "at": "2026-12-16T22:51:16.627Z",
+   "at": "2026-12-17T01:50:00.532Z",
    "fonte": "Banco Central · SGS 1",
    "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
   },
@@ -387,7 +448,7 @@
     "v": 13
    },
    "ano": 2026,
-   "at": "2026-12-16T22:51:16.627Z",
+   "at": "2026-12-17T01:50:00.532Z",
    "fonte": "Banco Central · Boletim Focus",
    "url": "https://www.bcb.gov.br/publicacoes/focus"
   },
@@ -403,135 +464,76 @@
     "v": 5.3188
    },
    "ano": 2026,
-   "at": "2026-12-16T22:51:16.627Z",
+   "at": "2026-12-17T01:50:00.532Z",
    "fonte": "Banco Central · Boletim Focus",
    "url": "https://www.bcb.gov.br/publicacoes/focus"
-  },
-  "ipca12": {
-   "v": 4.82,
-   "ref": "2026-11",
-   "hist": [
-    [
-     "2025-11",
-     4.46
-    ],
-    [
-     "2025-12",
-     4.26
-    ],
-    [
-     "2026-01",
-     4.44
-    ],
-    [
-     "2026-02",
-     3.81
-    ],
-    [
-     "2026-03",
-     4.14
-    ],
-    [
-     "2026-04",
-     4.39
-    ],
-    [
-     "2026-05",
-     4.72
-    ],
-    [
-     "2026-06",
-     4.64
-    ],
-    [
-     "2026-07",
-     4.44
-    ],
-    [
-     "2026-08",
-     4.22
-    ],
-    [
-     "2026-09",
-     4.58
-    ],
-    [
-     "2026-10",
-     4.63
-    ],
-    [
-     "2026-11",
-     4.82
-    ]
-   ],
-   "at": "2026-12-16T22:51:16.627Z",
-   "fonte": "IBGE via Banco Central · SGS 13522",
-   "url": "https://www.ibge.gov.br/explica/inflacao.php"
   }
  },
  "estado": {
-  "ipcaMes": {
-   "ok": true,
-   "em": "2026-12-16T22:51:16.627Z",
-   "ms": 359
-  },
-  "cdi": {
-   "ok": true,
-   "em": "2026-12-16T22:51:16.627Z",
-   "ms": 362
-  },
   "selic": {
    "ok": true,
-   "em": "2026-12-16T22:51:16.627Z",
-   "ms": 879
-  },
-  "dolarBcb": {
-   "ok": true,
-   "em": "2026-12-16T22:51:16.627Z",
-   "ms": 902
-  },
-  "focusSelic": {
-   "ok": true,
-   "em": "2026-12-16T22:51:16.627Z",
-   "ms": 1006
-  },
-  "focusIpca": {
-   "ok": true,
-   "em": "2026-12-16T22:51:16.627Z",
-   "ms": 1026
+   "em": "2026-12-17T01:50:00.532Z",
+   "ms": 504
   },
   "ipca12": {
    "ok": true,
-   "em": "2026-12-16T22:51:16.627Z",
-   "ms": 1710
+   "em": "2026-12-17T01:50:00.532Z",
+   "ms": 425
+  },
+  "cdi": {
+   "ok": true,
+   "em": "2026-12-17T01:50:00.532Z",
+   "ms": 967
+  },
+  "ipcaMes": {
+   "ok": true,
+   "em": "2026-12-17T01:50:00.532Z",
+   "ms": 973
+  },
+  "dolarBcb": {
+   "ok": true,
+   "em": "2026-12-17T01:50:00.532Z",
+   "ms": 981
+  },
+  "focusSelic": {
+   "ok": true,
+   "em": "2026-12-17T01:50:00.532Z",
+   "ms": 1093
+  },
+  "focusIpca": {
+   "ok": true,
+   "em": "2026-12-17T01:50:00.532Z",
+   "ms": 1133
   },
   "dolar": {
    "ok": false,
-   "em": "2026-12-16T22:51:16.627Z",
+   "em": "2026-12-17T01:50:00.532Z",
    "erro": "HTTP 429 (2 tentativas)",
-   "ms": 5514
+   "ms": 5148
   },
   "mercado.ibov": {
-   "ok": true,
-   "em": "2026-12-16T22:51:16.627Z"
+   "ok": false,
+   "em": "2026-12-17T01:50:00.532Z",
+   "erro": "^BVSP: HTTP 429"
   },
   "mercado.ifix": {
-   "ok": true,
-   "em": "2026-12-16T22:51:16.627Z"
+   "ok": false,
+   "em": "2026-12-17T01:50:00.532Z",
+   "erro": "^IFIX: HTTP 429"
   },
   "noticias.g1 Economia": {
    "ok": true,
-   "em": "2026-12-16T22:51:16.627Z",
+   "em": "2026-12-17T01:50:00.532Z",
    "itens": 100
   },
   "noticias.InfoMoney": {
    "ok": true,
-   "em": "2026-12-16T22:51:16.627Z",
+   "em": "2026-12-17T01:50:00.532Z",
    "itens": 10
   },
   "noticias.Google Notícias": {
    "ok": true,
-   "em": "2026-12-16T22:51:16.627Z",
+   "em": "2026-12-17T01:50:00.532Z",
    "itens": 100
   }
  },
@@ -556,6 +558,51 @@
   }
  },
  "noticias": [
+  {
+   "titulo": "EUA e Colômbia fecham acordo comercial que reduz tarifas sobre exportações",
+   "url": "https://www.infomoney.com.br/mundo/eua-e-colombia-fecham-acordo-comercial-que-reduz-tarifas-sobre-exportacoes/",
+   "fonte": "InfoMoney",
+   "ts": 1797467654000,
+   "resumo": "Acordo visa atualizar os laços comerciais entre os dois aliados, indo além do Acordo de Promoção Comercial EUA-Colômbia"
+  },
+  {
+   "titulo": "CNJ cria grupo para mapear ações de risco fiscal à União",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUG1ldGFpZmxMZ2tFVFk0akY5T1UyUmhXOFl1MUdqLTJsQml4LTF5MG94aWMxTlVIdFZkbTVlNXJISWNjX2hHdVlUT2xOMF9uRW9McTdKSlBtUm9VN1pPSjNnSTRrZVdsNGliX3ZBdjdVV3ZoQ1dUZXkwVHNBY1d5YzhiZDNpZC1ZYmh3Zmg0NWFzX0lWVktWU1VGQTluejNX?oc=5",
+   "fonte": "Poder360",
+   "ts": 1797467391000
+  },
+  {
+   "titulo": "Justiça dos EUA autoriza venda da Character.AI por US$ 25 mi; chats privados entram em disputa e Brasil é um dos maiores mercados",
+   "url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/justica-dos-eua-autoriza-venda-da-characterai-por-us-25-milhoes-em-meio-a-disputa-sobre-chats-privados-de-usuarios.ghtml",
+   "fonte": "g1 Economia",
+   "ts": 1797463994000,
+   "resumo": "Character.AI, plataforma de inteligência artificial para criar personagens que se passam por pessoas reais Divulgação/Character.AI A Justiça dos Estados Unidos autorizou, nesta quarta-feira (16), a venda do negócio de aplicativos e…"
+  },
+  {
+   "titulo": "Governo vai adiar para março a obrigação de emitir nota fiscal sobre aluguel",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY3ZYMHloZG4wWVZrSzVRWlZCRzlPaUxMNWhGXzR1bjEwSlhsNnU1eWtjZENubEhydHotc1pnUmI2ZThpYy1jTE9YUlQwQ3BxTnpPNTBwMFFzbWlFblhybTFmOXRidXlqZEdRMU1zclFoUDlqWFd0YXE2Qnd4RmRWb3dKNHhJOXgyc2JuLTdleGdiV21UWVR3Wi1aV3ZBV0JNOWp4T3dfdVNDNVJnTnZoM2lvV1BKMEpoUUhuWHg4YnBwNWxkV19saENTTkVsUUpU0gHfAUFVX3lxTE5sWUIyaWNGcDlRWHBzcVA1d0RHRWFUOG9IWlpELUtNZEFqYUc1VFl1bDA4dTNGX3JJVzhOSzQ1OWxBX2FvUS11OHlPMlQtS2J4YS1vOVVTUnQ3Y2NUWjhfWjdmZTl0N3ZOdXhiMlpmdXJzSWZyQWlGRDhYZ0xnR2w3bWdnWTF1UGNSY2ZNMWt4NEZDVXNzckFjdDZvcFNNTzNNQ2UybGdQU0tMdFJlSmRjbWNaWkp0dUdZRG9ialRXcGxLUnluMzk4MW9fak5zTGtkWm5XaTlTdmpJU3BrUzg?oc=5",
+   "fonte": "O GLOBO",
+   "ts": 1797462770000
+  },
+  {
+   "titulo": "Camex prorroga por mais dois meses imposto de 12% de exportação para petróleo",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/16/camex-prorroga-por-mais-dois-meses-imposto-de-12percent-de-exportacao-para-petroleo.ghtml",
+   "fonte": "g1 Economia",
+   "ts": 1797462746000,
+   "resumo": "A Câmara de Comércio Exterior (Camex) prorrogou, por mais dois meses, a cobrança do imposto de 12% sobre a exportação de óleos brutos de petróleo ou de minerais betuminosos. 🔎O Comitê-Executivo de Gestão (Gecex) é o órgão da Câmara de…"
+  },
+  {
+   "titulo": "Argentina de Milei confirma recessão técnica após PIB cair 1,6%",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYWkyV0dRcnloT1NISkctQmdLWGdsOGFTQ2F1eU5NNng4SGF2aUM1RTFNSzVNRjZlSzVLM3ZDUV9JejZULU0tNDRxM3RTMmgyT3RGWlFWdFR1ZWx2MERxQTZ6S2sycTdsbExEOGVKbElrQzF5d0E3UHdtSnFBN2RZX3dEMHhNYWh4Rmk0YXNycVlEMXo2NWI0M0lrREtvcGE1ZkE?oc=5",
+   "fonte": "CartaCapital",
+   "ts": 1797462360000
+  },
+  {
+   "titulo": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYTVwR3ZlbWhsV0VQMmc2WlMyMEtITzdfVmNqT0J1RUNRUS0xd1RGS2VuSnI1aVc5VHhvUW9aUEdIclBRNTFwNTFDR1Z0bGxtYXRsdzdsWkQ0NTVsZGRTZDlaeC0yd25ublJCd0NyNFpzVGJwSFR6RlZYTE5kelZ6bVBzWTdHTFlXSl9SQmZDbGlDOVZnTGExc0ZBZU9jc0JibC0tZGdncXlaREFHLVN1Q1V6alE?oc=5",
+   "fonte": "Agência Brasil",
+   "ts": 1797461520000
+  },
   {
    "titulo": "Na mira do ajuste fiscal, gastos tributários devem ganhar nova governança",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVGVpV2k0SXF6MGlkY09UY3ppU3NNc2lHdl9TM2I2WDNYU0x1X3pyTlBRZC1ORU12aVl6Uk1HSEx2ZkR1VTlkV1d2SHhTS0xqQU1jWHIwem8tZUwxTEtDS1YyTHN5V1c1S0UtZEVJeE1XUUtoT2JKU1A4NERVN0RMUENsTkNmR3dsck56ZzRmVFdqVUxEeEZTN09nYzZvOFpPUk5PNnFpcVhZMlVmNnl0ek9yREdjWVJNSVo4aVljdENTcmN0blRJ0gHWAUFVX3lxTE5UM1dHVGhLSnNmUTlGNENkTHpPNGZYWjdKd3RxcHVyS3B4NG5nYnFnSFpJRTJPaGZkMXA2TUR3X1pxeGFMMTRkN1RVU29PUk1QOEdBZ1BlQm05MUtJWTFQMVJ6Uno0XzNZSHhZTTlsRmxoV0NwYzI5WmZXRmlXVGtMM3o5eWE5Nkp6TUVwenpmTzBkdmtBSXdzbUtaYThtcTJRV3p3RlVESmVPR3hsXzA2OEt0VDA0aXEwUnJ0V0lucU1ET09RNXZTWG1iRlNNejhvcS1MWEE?oc=5",
@@ -612,10 +659,22 @@
    "resumo": "Hoje, o mercado acompanhou uma série de indicadores americanos"
   },
   {
+   "titulo": "Painel: Mendonça será relator no STF de ação da OAB contra emenda do ajuste fiscal",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbFhlNkNJdTZ1NVFtLWRMczdIaTAzWS1lN3ZyNHBkU3I5Zm9XTWNINnVxbG83ZzN4R1BtaHItUDU4SzFLLWNLd0dXeFpFY3lEbGIwWks5ZmNPUEJXQzZnMU5yancxQVB4OUdMamJWY3VTQ3E0cFRfLVFyMGFmN1hOUkhXLVVCSy04TGpMMkdIMXpGajdhVXp3V0lvT0xOaTRodjA3SEtILTFxVVV2M3cwSzhUbURiRnpid3pUN2NUQzJIUEs2WHg3eklDbGFxdw?oc=5",
+   "fonte": "Folha de S.Paulo",
+   "ts": 1797458400000
+  },
+  {
    "titulo": "Dólar Oscila em Margens Estreitas e Data Perto da Estabilidade ante o Real",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcHFMREotY2tHdEdIelRyeW52dVVWREMtY2hINnJnU2N5eTFLdjRDanBYVTB0YTVvTWRHMzEwaDFlQ05kb1FGQnJ2NkhqbmxwLTkwNnpBUnZRamZORHM2bHRIMllZY2NZX2MtWGFwQTVFVTQ2RTdBT3BFamY5VUE5VFpxMDdubEZhWTdjbmFjbWI1UTNGd3U1Y2ZVdVA5SVNlUkdEOGJ3SFd3aHo3WEdUMzdnRHZrb3hyblE?oc=5",
    "fonte": "Forbes Brasil",
    "ts": 1797458108000
+  },
+  {
+   "titulo": "Saiba como acessar informações da aplicação no Tesouro Direto",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0VUb0w4dlYzNnYxa2tCSk9mcVkzNkF0N0VuSFZNdThYdGZZTHRtVms1c1EwZWo5MHpHalZJd1lxanFFNDFMMDV4V2ozemhGMkVHNmZnV1U4RmVEUGlyU2Y5QmlxRXZRLXFwano1elljZER3bUhJTmkzZUhUV1VITjRkY2FMb2FlSkVqdEsxVWtEZ3hrbTV3WjZKUHZZTGMyVUozclE4TnN2YUlWZEc0a2IzT19iWGZY0gHHAUFVX3lxTE95QVkxN2xBeUQwN0ppMURQTkdSY0tadjZHajlxZThsLTQ4cjdFWXNqb1ZUN1R5OFdyR2Nsa3Ntd0N6Z2hjZ0RVT1p4RkJsUnJYeWp5eG9xWWRSaEFLWU82YnZST2llQXJpRTVuYkVKcWpoemo4OV96S0htWVNtdjB1cW4zbjJONndyRWpQekNuS1V6QmZ5eWRId1VkNE04RUpCbWZEakFhV1ZFbzFFMll5aEhEcnQ2bG9jMWhxS3dNRjlvaTBvNTA?oc=5",
+   "fonte": "CBN",
+   "ts": 1797458073000
   },
   {
    "titulo": "Ibovespa B3 sobe 0,70%, com apoio do exterior e Petrobras; dólar fica em R$ 5,77 novamente",
@@ -632,16 +691,21 @@
   },
   {
    "titulo": "Ibovespa interrompe sequência de 4 quedas e tem 2ª alta do mês: o que explica?",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-interrompe-sequencia-de-4-quedas-e-tem-2a-alta-do-mes-o-que-explica/",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWjI5U0ZZTmh3dEM4Nk5fcGYxMEQyempubGdwbzVxVDd2ajhzcWtKa3hvZ3djaXBoeDFCQkd6T2Z4MXNSZjNYYURJZkZDdExwUjNZQS1OT3BFZW1rRkt3eWVZN2Z1aUkzSmxiNG9jOS1zcVdMcHJ6YzZuZWJGbkowY3pfM1Q4RGRoZGRoY3ZiZ1gyR28wR2lUMG9WXzV2R2IxOHNCNnN1YTFfcmtBQjRuSEQ0VVdZZ9IBuwFBVV95cUxNWk01UUdNTGN4eVkwUlkxQl9Tbk9xTWxabmc2RWFjRUN0WUkwX3VseUlHak56c3FMc0ZEdFRDanRyX1FSNUpMdzY0SUtaRi15ZE1yYURpdFVyb2RIdjF4TC1GSnVXWkQ3RV9Dc0VqUFluTHgxMGMxN2RYaE1fMWw2TXV1cy0yNDlXWUp0UjJHdUpCZ3RDYnZudU9oZDBqZkZNSzZ4TEZpMm5vaGdVNjlzbFRock5KWXoyWV80?oc=5",
    "fonte": "InfoMoney",
-   "ts": 1797457755000,
-   "resumo": "No exterior, o dia foi positivo para os principais índices dos EUA, o que favoreceu a tomada de risco"
+   "ts": 1797457755000
   },
   {
    "titulo": "Ibovespa fecha em alta com trégua apoiada por bancos",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUFQdFZXLXVCUWZFdGc4aHcyWnViX2U4VmVrd2RfZmVLOGhFSzJLRno0azUtMUFlZVprTGo1T3VGYi1fanpWa0N0YjVNRkxxOUxDRUZTbzJRRXF2UWlvdmVVZ0l5a0IyTF9ySmJHaUlYTkhvalVWZjVRSThXWHAtN19uQmFtd0NOY1JwYXg1Z25uLVlTV3c3M2ZmRFY2S2RkRWwzWEZSVE90cjg0NFc4WVlB?oc=5",
    "fonte": "UOL Economia",
    "ts": 1797457725000
+  },
+  {
+   "titulo": "Tesouro Direto hoje: taxas têm leve correção em dia de liquidez reduzida; veja os rendimentos",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcW1jMEEtU0VKZTFLOUdmWVBaOUlNN2I4LThOQTVGQ3psVnhtbzAtZy1yc2RmTjY1emZsRVhocU9CdDk2LUNrSXFJVUdaMnRvOW9kUXo3czRUV3FYUzlFTFcyS1Y4R3p0TTE1aHpoOHpsUXhPeERnUFMxeFB0cGtPVmRCVDZhZW1IWmpjVktLbzAxc284SnowTlV0cG54dl9UelJuLXk4aUdmZ2dmbWR2VlhpdGtnNUhRbjNWY1UxOTdLaE1nX0pUUzN1eDExX2c4QnFaakt6Q2pqUkt2VERsTkI4TFhUR1HSAewBQVVfeXFMTUpINm5iZTE4NkIwSWpwd3ZCM3VGdllzM1dPLVlENkNFVnRpMWliRlVjN0piYXNIZVBSOXhZUUFJbzZneTk5U0I1VmJZNVFNeHlmaXl4ODloUWtVSFF5UzhXZUpIWUtGZ1BVeU5XeUtwWmVaUXdaN1l4aDduMkhjeGdzUEpRMjVTcG42WjFRREdWdm1DYXloSWNVOEE1ZUR4TWtLY2Qtb0l6UWpDc09lXzFKWEt0Sm15eEc3cGZJRTB3Y3hpcG10S19zN2RhbElZVnY0MkdFeDFrNkVrZi1talpqZnBmaEZFdVQtQVA?oc=5",
+   "fonte": "Estadão",
+   "ts": 1797457535000
   },
   {
    "titulo": "Ibovespa fecha em alta com valorização dos bancos e recuperação do petróleo",
@@ -662,10 +726,22 @@
    "ts": 1797456450000
   },
   {
+   "titulo": "📊 Fechamento de mercado: Ibovespa sobe e interrompe sequência de quedas; dólar fecha em leve alta A Bolsa brasileira voltou a subir nesta quarta-feira (16), interrompendo uma sequência de perdas. O Ibovespa avançou cerca de 0,9% a 1,06% encerrand",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxVnJpU19YS1BFczZvRk0wUWplQ2hJQUZpWV9zU3VDeXNXRWxoSnp6RWdPLWhOU0RFOXlVNW1zMDdmOHJKYmlraW1rMF82c01GT2c?oc=5",
+   "fonte": "Instagram",
+   "ts": 1797456447000
+  },
+  {
    "titulo": "Economia argentina entra em recessão técnica após queda de 1,6% no 3º trimestre",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORVVYNHBydWduYnhIZVlQNEFnWDV2VnEzZ3VGbHM0WFZ6a0dlM2NnTjFSQ1NzenNVTjZvWExPTVJwTmpFWGlGc3NmV0s4Y05rbFJqaDk1S3M2Z3BfQ0U3Z1NrVEpxcTlaWWlZWTZwRFZLQTdadG4zN21aT19yUWpROG8wanNaTERwU2ZfOHZyTFlKRzU0cllfLW54YUFxTzVuaU1fS3Jn0gGmAUFVX3lxTE1jcVFXQU56SGxZMnBBenExV25TMzlKLWE1TUhpSDNkRy13Vy1udUFwU0pOZEJoSDIwMnRXcXhTaE11VTdPSlpya2VVdFdjR2ZnMXdzbjdTamFJWExsQktmV1dWWkNEaW5uX1JLaU81V1NfREhHMGJYNGpIdTE3WTJiVGM0dTRXZWJ6NEJnQzVBTUFHWVFuY19icjNYSFgxM2UwdzdoRGc?oc=5",
    "fonte": "DW.com",
    "ts": 1797456289000
+  },
+  {
+   "titulo": "Ibovespa consegue a 2ª alta de dezembro, com bancos; dólar volta a andar de lado",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaWdqbkZDVlRsX29lODJYRlV5WjVNaEY3dHF1RVUtT3k1ak5CeE1kb3d4YVVRbUxVSVUyWHFoZmFoQ0MwX2xsTjNCeFJHTmpMV1haQmx1MVlyMXhCSEwyeS1IX2ZfTmNPdTNBVFRCc1Y4a1pna2YwX0loWTFmVWRJODdFR1RPNWRBR085cUFoWQ?oc=5",
+   "fonte": "InfoMoney",
+   "ts": 1797456237000
   },
   {
    "titulo": "Ibovespa fecha em alta forte em pregão marcado por vencimento de opções",
@@ -678,6 +754,12 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejl5WThkeWM5UWloVnV1LWtyUGVvcDFKOFI2YU5WTmxYTlBRTEtOOUZtQmluX3I4T29NamNtUWxEQlpZQnlxV1JaUjhNbTkwUFFzTVcxNEhWSzUtQXJpcUQ1UGQ1QlFLdDh6QVRFTGFBMzhxNkNBOFR6OEswY3BuVXRhNXpJRjc5LU1BcW96dlYwbHVtVkhoTG14aFJKaVN3c2FXQnNZVkp5N00?oc=5",
    "fonte": "CNN Brasil",
    "ts": 1797455594000
+  },
+  {
+   "titulo": "Ibovespa avança 0,7% e dólar fica estável a R$ 5,77 nesta quarta-feira",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdTRYVUZZMTFjM1lMWnp2NDh1OWk0TGc2a21XYTl3eFFaak9LeG9yQXpiM3FnZmNlbVAwNE4zTEdOVm9HZ2o2M2lNVXJDTlg3Z0kxTG91X2F6OW5mWWJYMk95NXdRakQ4dU1VN2tfTW4tN2pyclgyUHRhejRFU205emJySXE1YlJUR2NPX3R6NDNRN3RqTk1BcXFGa0QyWXRvSnRNbw?oc=5",
+   "fonte": "VEJA",
+   "ts": 1797455432000
   },
   {
    "titulo": "Inflação alta e muito emprego compõem o quadro econômico no final de ano",
@@ -699,6 +781,12 @@
    "ts": 1797454165000
   },
   {
+   "titulo": "Ibovespa tenta frear 4ª queda com Petrobras em alta; dólar recua a R$ 5,76",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yb01ndTBNMm9VSjN1bFVPR05OWlRlMXJvWUVDQWRoQmdKX3ZmcWJYR1ZURGhKMDEzZjFYWV9yQ3JnbzJVc3Zsc3o2Q244aDViY0RFZHhzQm9lTkhuX2ZuZmdTR3BHZ1BHNjZN?oc=5",
+   "fonte": "Exame",
+   "ts": 1797453144000
+  },
+  {
    "titulo": "Argentina entra em recessão técnica com queda de 1,6% do PIB",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLWQ0VE9Ecnk0bmplU0kxMFdVcjFJREZ4T2lQY2M4dXhzTEZXNko2M3FfR2ZhSFhTVVlCVi1jQkVuemI3N1FtWmFobERuU2xWVzZZVzhfTFRJUEtxR3R0cmYwUkZnNTllakJ1bndvUUJiUjVvRXduVWo3bHJCOWphNGNaRUpmdzh0NTZISGxHcFdSTTNuT3pKS0RnMENjeTdHeENlNA?oc=5",
    "fonte": "Poder360",
@@ -715,92 +803,6 @@
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPN3psUHctSmxZT1ZIYm5GV3NuSk8tWHlYSUZqQVhFT0lhMl8ydU95RERxZDdtU29ZYkt1UVJ1OWhjV2NhWUlyenNlVVdHNnFsWEE1NXlkZmpUcWUwMHduS19ZRHlZWWlvY1loaktEMk1BVDI4UVFja2xnZzhrRVdKSDQ4ekhYYURaM0huUlI3WlREcHVQTzMyZUZCZHpwaGRob2dKVjl3dzMwX1BHMV8xTWxTRHVleG1NaFotQ3g4bHdYYnFkUmJZN2EtTmNFdUYwR3Y1YnhFVVMzanQ3Sm1ORDNqODM5SnN2LUF2ZjBkcy1Da3ZoVzhDeEFZTmFueXFHSkMw?oc=5",
    "fonte": "Bora Investir",
    "ts": 1797452820000
-  },
-  {
-   "titulo": "Dólar à vista termina perto da estabilidade mesmo com moeda americana forte no exterior",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTnc0OUx0TTJBYWFPSGdZVVZxZFVEWi1NbzZwM0lUME1FdnJEOXA4Sl85YW5venVvZVVQRjAwcGpkMFpLMTNZWnVPNVRIVWZjZ2lyVnBpZ2JWVTg0Rzc1dFQ2T1RRTjltaUJmYWp6VjlwYkdzNWxac1JWTGRJUFlkVlc5aGIzTGpiRHFubUJjeW1nRmdCQ0stNEpJZXZLRk1qVWRYTjB6eW96NDZWRVIyek1YM3IyNUt4MEVxVnItN0U3bG9LdVVGbGJZMkRINUI5R1RpRzlMZ09HSkdzOEHSAewBQVVfeXFMUHZtV2xIVmtoWWdiUm5Vc1g4a2g5bzRreVE0S0VUNC1lenpEb1BkNmlrVDJQM2FlNDNEU1A5QzB0VUd0Qlg1UEk4VmVEbzZCVHl4SElQcVhEVmRCVW5jUk4zcGRuV3NZRXVxSHlOVmowdW15eDdFT3N5SGl3RVo3bUwyUS1YVzRKRHpvQy1kdk9KamJHbC0za3E2cFoxZjh3TEhFYmVjbWlsWTNoa3RrbVl4VzNHVUFkbEtyNk4weTBOWElFRURCRTdvYzN6LWNYTHVxdzhhSW9QZDU5d0o3cjFicC1EWTNYVmptd3A?oc=5",
-   "fonte": "Valor Econômico",
-   "ts": 1797452524000
-  },
-  {
-   "titulo": "Dólar hoje fecha estável, a R$ 5,77, mesmo com alta no exterior e com fiscal no radar",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOelgtZ1ZuaUc3MWJvN2hpTEF5Uy1VVUpQNUd6M0o4eFQ0UUk2S3lZbkJMdllselVScmNHYV9hS29QZ3FBTkxlUFh4UU5aR2k1TnhoMHY1c3hiQVgzb3pncmpUeXFxMlpJZzdhV2FNZC1LQlozd0VaZy1GMHZDcE5JekRGVGxJWnJBQmlVZmwzTi02QU9GOHJVWXdveXLSAaIBQVVfeXFMTk9EX3ZZVkJYWW1nay1VVmV4ZzB6SGdiNkpLOUJ3SG5jQUFBNGpCT3hlYmVUTHgzOFBuVWlKdDFnWWlyTE9iUExqdGJqcWZxVXFvZGFIbXhISzgwdHZ3SHN2MGdrX0FmT3pfdU02ZVYyZnNrR2FJS2Q3bTZ5RlQ2bjFRY1BKT0hreDBxLS1vUXRJbkJEQm56VkdNLVJlb2N4UE53?oc=5",
-   "fonte": "InfoMoney",
-   "ts": 1797452000000
-  },
-  {
-   "titulo": "Dólar fecha estável, a R$ 5,78; Bolsa avança após quatro quedas",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0VxNm9mMTd4aHBEdEcyTlRYRE80UXdES2czcEVjWE04T3FfOTVWU2R0aUZaUDBpU2lCZ2k2YTdEby0yQTNFMFktdEpUVC1oV0k0b3BRWmdJRFJkN19GbkcwbXV2MlpBY3FpMTk4NVZZZ2JQUWQ3T1ZnT21kR0k5TjRhNUZ6UzVpMmVJWWMySm5BLW83cEhxYnl2OU5vYl9kUHhkbHdCN0xIblg3ak80YTlYZVhTODN1QVE?oc=5",
-   "fonte": "UOL Economia",
-   "ts": 1797451904000
-  },
-  {
-   "titulo": "Dólar recua com cautela diante de cenário fiscal",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUzFGeHIwX0xOXzRuQ3VsU3JTeTZDNTFDdGhMbGcyS3dTVkJRTHZLM1lGSFlsVmlZLURRQURVR1ozbzRYTjZ1TVlEMHpUY3JPdnJ3ampBdUhMQklBTlFPVEoyUnF5dktHVGhoNUNJUUs3SXBhYk56a2R6UGFJcEpUSEhUOGk5RVN0STBGMXhaU0F0Q0lDSUd1aXd3MDJSVkp1VVl6U1RucF80Wk16bkdRYXpqQXdpQlc2N0HSAcgBQVVfeXFMUEtIUG4zcGMwaHV3SS0tWTluVTVvRmp3Nkx0M1VBbW1aYVhVLV9uSE1XRjNnX3FldzJrLXBpS0NOT2RvQzg0T1NZSTgxTUJjUWxXdHZzTVlSNi1GWlg2alNPaUdMNkxIMTVXTFg4Y1RzNXctcUlGOVNCQUEwR014UENyR1RuUDNUY0tLcDhxYU9jNVl6TGZfT2xNbXBVLTJFcWNqRTNGMVNrWkFFYkg0STF6MmFhUVZzLU9MekdWc3hPSEJKMlhVWHk?oc=5",
-   "fonte": "G1",
-   "ts": 1797451031000
-  },
-  {
-   "titulo": "PIB da Argentina cai 1,6% no 3º trimestre e confirma recessão técnica no país",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZWoweDNWcDhwVVA5M1R2Yk91dkdzLWRIdmtuY3JxQnFMT0NGb2NnTlFfQlpkOHIxOTctM0dabDBkSUVFTi1SYkkxc3NsdFU0NHpEZjRCVUExOGlLcGlYMVU0ZENSNE0xdFBmRlhaUzNLUzdadTN0WFdqTmhGamRQQnE1SVZOX003ZFlGaGtuREtfOGplaVM1ZnZlUHpRUnpRREE2LVduX3BBYmpQR1g4RzZPcETSAboBQVVfeXFMTXE2a25pZzJXSHFwc0tXSmRMbl9fMFRwNm9zQ19DVEozYXZveC1WRTk5ZjNPcnRSUWJOLVBfeFV6UDNKWG1MUTBhSE16NjljaVpsZXZ2cXBVOVdoNTZyVU03VzJFTGlpWXlQanVNN1pqQV9iWDRhRS15UlFkYnBJMkNOZ1RJYzlZZmw1MG11V0lKXzE2N2NBTFk3MmlkTW1JbjRZVUVQYnVlS1p6V1NRSV9qVXNfWVVZZGpn?oc=5",
-   "fonte": "InfoMoney",
-   "ts": 1797451027000
-  },
-  {
-   "titulo": "Taxas dos DIs têm variações modestas em dia sem gatilhos de operação no noticiário",
-   "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-tem-variacoes-modestas-em-dia-sem-gatilhos-de-operacao-no-noticiario/",
-   "fonte": "InfoMoney",
-   "ts": 1797450778000,
-   "resumo": "Mercado de DIs nesta quarta-feira foi marcado por volumes mais baixos e certa calmaria nas negociações"
-  },
-  {
-   "titulo": "Sorteio Especial da Nota Fiscal Goiana será nesta quinta-feira",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0NZNkZScHhjRjVxQ1d6QzkyZERmeXpBQmNDWFNkbTNmMXE1MVFldW1PMzQyclJ5V0RqdWVmeV9WY1dRX09uMFdzNW9fcU5peHVFM0VGSXhoQXpwcUVpTXRZWnAwaC1ZUTlVdDdlNi02WjRmVktfZkNjOGZGQWxJMkR5YlhNeDlRMnpFeA?oc=5",
-   "fonte": "Goias.GOV",
-   "ts": 1797450750000
-  },
-  {
-   "titulo": "JPMorgan vê risco subestimado do El Niño e aponta ações brasileiras afetadas",
-   "url": "https://www.infomoney.com.br/mercados/jpmorgan-ve-risco-subestimado-do-el-nino-e-aponta-acoes-brasileiras-afetadas/",
-   "fonte": "InfoMoney",
-   "ts": 1797450590000,
-   "resumo": "Banco alerta que fenômeno climático ainda pode estar subestimado pelo mercado e destaca impactos sobre alimentos, juros e empresas brasileiras; SLC Agrícola, MBRF e Rumo estão entre as ações mais expostas"
-  },
-  {
-   "titulo": "Segunda prévia do Ibovespa mantém Itaú ON e Movida e não tira nenhuma ação",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNkdqeS0zR2NyTFRCdGcyZThMZ3BSWlhDSFRtQ3Mwd1luNWxyVThMeWR5SlVuemlUVW40UWF5VFIxSl9oWENsSW5naFNzNnFoNzlUREhndnhYWmVWUEdUVWw0UmptMUJ6cjRPY1p0TW1EY01Fcjd2a3ktaVVtOHdLSmQ1V3loa2Z2MGZDX3FEZXZHUkw5YS14MlZ5MVJvVFJYa2NzUmltVDNBczV3QWc?oc=5",
-   "fonte": "Exame",
-   "ts": 1797450042000
-  },
-  {
-   "titulo": "O arrocho permanente: o novo pacote fiscal e o cerco silencioso à educação pública",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ3ZOQjlaLUVFckFsQnZhM1Q1WGF3QUJxRGhUQTRROW4wRWk1NFNwakVPck5HSXBpOUhlR0JXU3VUb2dhV0FFY1RtVHRhNkl2RWdJc1FkQ3FyWXNGbzhrUTE5bE9wSE1ibWt1NEpvR21vanF5TTZHdkZvUXpZRElKUkxnZ1Nxa21ldkItSUpKcXNNRmVkY3VsajVtR0NTc3phRlhpSUFKdHlKclY0YVdFWDhNTzhRWjdWaG9iZXJGLXJlWHhyam1wNXgwMlkwQTRvcnQ3d3BMTjlmM0RsbXl2NDNR?oc=5",
-   "fonte": "Brasil de Fato",
-   "ts": 1797449820000
-  },
-  {
-   "titulo": "Argentina confirma recessão técnica após PIB cair 1,6% no terceiro tri",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWDZUdkdRWGtFMk9XQjZYSW55dEludDVLVDhBdHAzaXhWdGFKTVMxUjFrcWVRSHNxOWQ1Vi13Ym9VT1FzQzJVU3ktNWthOUVUMWptVlhzM2l4Q21hRFkxM3hjdF9qa203ZVlvX2J5MFg5LTFIMUVEZ0R0eDJ6WHNyYU1OeDA4M2JHc2tXUU0wSENTcXBDX2VFSnZyNjlFQno3RFBaN01Jc0xPNjlnajFTU2tTV0dzVVZMWUdDTDIxc3Z6Q01xVnA2RUpqdkhMU1dvbG12ZENB0gHkAUFVX3lxTFB4dWMzSGs0UEdLWl9YMkhqdTRjSUpTZHVCcElrUlQ0RkJHUmY5bUV0S0laTm0xY3RXeldjU01rM25aY3ZpTE5kWDhRTkVkQkpMSGQtU0dMSDQtWGRXOFJWVk4zdDJ2TW9rWGRuUXhGOXlPYlF0dUZPS1l1QlVsb1dPUWV2QmxZU1NSRHQteUlha3UzS3dJVkZhSHhfSTBHQXpLU0p0YlFKMmp5TzU0OVpHMWNnUVRHMkxHUFpEdnVIcHE1NFJnbEJsRTFkX0tEa1RtaTA2Ry02NTlXLWtDS25qZ0dVYQ?oc=5",
-   "fonte": "Valor Econômico",
-   "ts": 1797449607000
-  },
-  {
-   "titulo": "Argentina em recessão: Como país de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52QW9oYmhWMm9DbXRRYlhIQmRDemFIUDVSdEoxS0tROFJsU0tHS1F5YmNId3NaaURIWXlLMG5QLVVzRml6U1o3b05yMUMxYVV3WWFScjJ2cHF2U3U0UXh6LWhCWdIBaEFVX3lxTE9id1RxTG1kb00xYmZYQ19CNnZ3TWF0Y2E5T1lXa0l3bk5qZHEyQm5rUEtIMGNYU011RGdMZW56YzJXSlJHTTFJaklfa1RZakdTLTF5VkNlOWFJaWl6MGdKaExKaFIxUVBB?oc=5",
-   "fonte": "BBC",
-   "ts": 1797449007000
-  },
-  {
-   "titulo": "Ibovespa perde rali de Natal, devolve efeito Trabuco e se aproxima de zerar ganhos do ano",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWTZJUnpPX2hDZEYxUGdmVW9kNkpNbVdKMTZuSEFucjZqUDBhcjdBT0p1YndTNEFxN2xTdlQ3cXV6NU13VWxoUmgwWDNuY1B5RjNtS2JnRUljOHNwVWFxZzJjWkhlQV9XWHdOa2pZaVVoUUREUW5UV2hJampJRWRuU3M5aWcxSmcwT0w5bHZBNmpNSmlWME0zcEZsYWZYdlZJYnpiNW9TcmhTME9sUW5SZmNRXzZRdFpYVEJNeTFiNUg?oc=5",
-   "fonte": "Exame",
-   "ts": 1797448660000
-  },
-  {
-   "titulo": "Escola estadual é reconhecida por mobilização de mais de 700 cadastros na Nota Fiscal Goiana",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcDNuRTMzV1p3cWR0ZjhsbmdrNDl3NHpnR2xxNnBYUDAtYUZXalVlVzhEc1V2czMxb0xMbWVmWFpsTHJMZXNSTG9raDd1UmFCU0hwU0Q1YUhXTzY0UnJvQlpYNjVwRW1pejQtVGNOVGlmYmJsdExvMGRZX29JYkFiVG1oZ1dibW1WcDB6WkpaUHRYc3hkMHppREdoeVRxNGxJeGU5dlcxQURxTWVvb2doZi1QUFZoeDRaVzlHdXVheno?oc=5",
-   "fonte": "Goias.GOV",
-   "ts": 1797448582000
   }
  ]
 }
