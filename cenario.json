@@ -1,6 +1,6 @@
 {
  "versao": 2,
- "geradoEm": "2026-12-24T20:59:13.636Z",
+ "geradoEm": "2026-12-25T01:28:43.897Z",
  "fontes": {
   "ipca12": {
    "v": 4.82,
@@ -59,7 +59,7 @@
      4.82
     ]
    ],
-   "at": "2026-12-24T20:59:13.636Z",
+   "at": "2026-12-25T01:28:43.897Z",
    "fonte": "IBGE via Banco Central · SGS 13522",
    "url": "https://www.ibge.gov.br/explica/inflacao.php"
   },
@@ -148,191 +148,9 @@
      13.65
     ]
    ],
-   "at": "2026-12-24T20:59:13.636Z",
+   "at": "2026-12-25T01:28:43.897Z",
    "fonte": "Banco Central · SGS 4389",
    "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicotaxasjuros"
-  },
-  "ipcaMes": {
-   "v": 0.36,
-   "ref": "2026-11",
-   "hist": [
-    [
-     "2025-11",
-     0.18
-    ],
-    [
-     "2025-12",
-     0.33
-    ],
-    [
-     "2026-01",
-     0.33
-    ],
-    [
-     "2026-02",
-     0.7
-    ],
-    [
-     "2026-03",
-     0.88
-    ],
-    [
-     "2026-04",
-     0.67
-    ],
-    [
-     "2026-05",
-     0.58
-    ],
-    [
-     "2026-06",
-     0.16
-    ],
-    [
-     "2026-07",
-     0.07
-    ],
-    [
-     "2026-08",
-     -0.32
-    ],
-    [
-     "2026-09",
-     0.82
-    ],
-    [
-     "2026-10",
-     0.14
-    ],
-    [
-     "2026-11",
-     0.36
-    ]
-   ],
-   "at": "2026-12-24T20:59:13.636Z",
-   "fonte": "IBGE via Banco Central · SGS 433",
-   "url": "https://www.ibge.gov.br/explica/inflacao.php"
-  },
-  "dolarBcb": {
-   "v": 5.6779,
-   "ref": "2026-12-24",
-   "hist": [
-    [
-     "2026-11-27",
-     5.543
-    ],
-    [
-     "2026-11-30",
-     5.5501
-    ],
-    [
-     "2026-12-01",
-     5.5686
-    ],
-    [
-     "2026-12-02",
-     5.5912
-    ],
-    [
-     "2026-12-03",
-     5.6065
-    ],
-    [
-     "2026-12-04",
-     5.6934
-    ],
-    [
-     "2026-12-07",
-     5.6706
-    ],
-    [
-     "2026-12-08",
-     5.7726
-    ],
-    [
-     "2026-12-09",
-     5.6853
-    ],
-    [
-     "2026-12-10",
-     5.7344
-    ],
-    [
-     "2026-12-11",
-     5.7407
-    ],
-    [
-     "2026-12-14",
-     5.7686
-    ],
-    [
-     "2026-12-15",
-     5.7868
-    ],
-    [
-     "2026-12-16",
-     5.7691
-    ],
-    [
-     "2026-12-17",
-     5.7256
-    ],
-    [
-     "2026-12-18",
-     5.6807
-    ],
-    [
-     "2026-12-21",
-     5.6759
-    ],
-    [
-     "2026-12-22",
-     5.6635
-    ],
-    [
-     "2026-12-23",
-     5.6568
-    ],
-    [
-     "2026-12-24",
-     5.6779
-    ]
-   ],
-   "at": "2026-12-24T20:59:13.636Z",
-   "fonte": "Banco Central · SGS 1",
-   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
-  },
-  "focusIpca": {
-   "v": 5.2028,
-   "ref": "2026-12-18",
-   "ant": {
-    "v": 5.2,
-    "ref": "2026-12-11"
-   },
-   "prox": {
-    "ano": 2027,
-    "v": 5.3765
-   },
-   "ano": 2026,
-   "at": "2026-12-24T20:59:13.636Z",
-   "fonte": "Banco Central · Boletim Focus",
-   "url": "https://www.bcb.gov.br/publicacoes/focus"
-  },
-  "focusSelic": {
-   "v": 13.75,
-   "ref": "2026-12-09",
-   "ant": {
-    "v": 13.75,
-    "ref": "2026-12-04"
-   },
-   "prox": {
-    "ano": 2027,
-    "v": 12.75
-   },
-   "ano": 2026,
-   "at": "2026-12-24T20:59:13.636Z",
-   "fonte": "Banco Central · Boletim Focus",
-   "url": "https://www.bcb.gov.br/publicacoes/focus"
   },
   "selic": {
    "v": 13.75,
@@ -464,74 +282,256 @@
      13.75
     ]
    ],
-   "at": "2026-12-24T20:59:13.636Z",
+   "at": "2026-12-25T01:28:43.897Z",
    "fonte": "Banco Central · SGS 432",
    "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  "ipcaMes": {
+   "v": 0.36,
+   "ref": "2026-11",
+   "hist": [
+    [
+     "2025-11",
+     0.18
+    ],
+    [
+     "2025-12",
+     0.33
+    ],
+    [
+     "2026-01",
+     0.33
+    ],
+    [
+     "2026-02",
+     0.7
+    ],
+    [
+     "2026-03",
+     0.88
+    ],
+    [
+     "2026-04",
+     0.67
+    ],
+    [
+     "2026-05",
+     0.58
+    ],
+    [
+     "2026-06",
+     0.16
+    ],
+    [
+     "2026-07",
+     0.07
+    ],
+    [
+     "2026-08",
+     -0.32
+    ],
+    [
+     "2026-09",
+     0.82
+    ],
+    [
+     "2026-10",
+     0.14
+    ],
+    [
+     "2026-11",
+     0.36
+    ]
+   ],
+   "at": "2026-12-25T01:28:43.897Z",
+   "fonte": "IBGE via Banco Central · SGS 433",
+   "url": "https://www.ibge.gov.br/explica/inflacao.php"
+  },
+  "dolarBcb": {
+   "v": 5.6779,
+   "ref": "2026-12-24",
+   "hist": [
+    [
+     "2026-11-27",
+     5.543
+    ],
+    [
+     "2026-11-30",
+     5.5501
+    ],
+    [
+     "2026-12-01",
+     5.5686
+    ],
+    [
+     "2026-12-02",
+     5.5912
+    ],
+    [
+     "2026-12-03",
+     5.6065
+    ],
+    [
+     "2026-12-04",
+     5.6934
+    ],
+    [
+     "2026-12-07",
+     5.6706
+    ],
+    [
+     "2026-12-08",
+     5.7726
+    ],
+    [
+     "2026-12-09",
+     5.6853
+    ],
+    [
+     "2026-12-10",
+     5.7344
+    ],
+    [
+     "2026-12-11",
+     5.7407
+    ],
+    [
+     "2026-12-14",
+     5.7686
+    ],
+    [
+     "2026-12-15",
+     5.7868
+    ],
+    [
+     "2026-12-16",
+     5.7691
+    ],
+    [
+     "2026-12-17",
+     5.7256
+    ],
+    [
+     "2026-12-18",
+     5.6807
+    ],
+    [
+     "2026-12-21",
+     5.6759
+    ],
+    [
+     "2026-12-22",
+     5.6635
+    ],
+    [
+     "2026-12-23",
+     5.6568
+    ],
+    [
+     "2026-12-24",
+     5.6779
+    ]
+   ],
+   "at": "2026-12-25T01:28:43.897Z",
+   "fonte": "Banco Central · SGS 1",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
+  },
+  "focusSelic": {
+   "v": 13.75,
+   "ref": "2026-12-09",
+   "ant": {
+    "v": 13.75,
+    "ref": "2026-12-04"
+   },
+   "prox": {
+    "ano": 2027,
+    "v": 12.75
+   },
+   "ano": 2026,
+   "at": "2026-12-25T01:28:43.897Z",
+   "fonte": "Banco Central · Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  "focusIpca": {
+   "v": 5.2028,
+   "ref": "2026-12-18",
+   "ant": {
+    "v": 5.2,
+    "ref": "2026-12-11"
+   },
+   "prox": {
+    "ano": 2027,
+    "v": 5.3765
+   },
+   "ano": 2026,
+   "at": "2026-12-25T01:28:43.897Z",
+   "fonte": "Banco Central · Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
   }
  },
  "estado": {
   "ipca12": {
    "ok": true,
-   "em": "2026-12-24T20:59:13.636Z",
-   "ms": 959
+   "em": "2026-12-25T01:28:43.897Z",
+   "ms": 885
   },
   "cdi": {
    "ok": true,
-   "em": "2026-12-24T20:59:13.636Z",
-   "ms": 962
-  },
-  "ipcaMes": {
-   "ok": true,
-   "em": "2026-12-24T20:59:13.636Z",
-   "ms": 976
-  },
-  "dolarBcb": {
-   "ok": true,
-   "em": "2026-12-24T20:59:13.636Z",
-   "ms": 1062
-  },
-  "focusIpca": {
-   "ok": true,
-   "em": "2026-12-24T20:59:13.636Z",
-   "ms": 1160
-  },
-  "focusSelic": {
-   "ok": true,
-   "em": "2026-12-24T20:59:13.636Z",
-   "ms": 1351
+   "em": "2026-12-25T01:28:43.897Z",
+   "ms": 888
   },
   "selic": {
    "ok": true,
-   "em": "2026-12-24T20:59:13.636Z",
-   "ms": 2328
+   "em": "2026-12-25T01:28:43.897Z",
+   "ms": 959
+  },
+  "ipcaMes": {
+   "ok": true,
+   "em": "2026-12-25T01:28:43.897Z",
+   "ms": 914
+  },
+  "dolarBcb": {
+   "ok": true,
+   "em": "2026-12-25T01:28:43.897Z",
+   "ms": 1079
+  },
+  "focusSelic": {
+   "ok": true,
+   "em": "2026-12-25T01:28:43.897Z",
+   "ms": 1149
+  },
+  "focusIpca": {
+   "ok": true,
+   "em": "2026-12-25T01:28:43.897Z",
+   "ms": 1164
   },
   "dolar": {
    "ok": false,
-   "em": "2026-12-24T20:59:13.636Z",
+   "em": "2026-12-25T01:28:43.897Z",
    "erro": "HTTP 429 (2 tentativas)",
-   "ms": 5681
+   "ms": 5606
   },
   "mercado.ibov": {
    "ok": true,
-   "em": "2026-12-24T20:59:13.636Z"
+   "em": "2026-12-25T01:28:43.897Z"
   },
   "mercado.ifix": {
    "ok": true,
-   "em": "2026-12-24T20:59:13.636Z"
+   "em": "2026-12-25T01:28:43.897Z"
   },
   "noticias.g1 Economia": {
    "ok": true,
-   "em": "2026-12-24T20:59:13.636Z",
+   "em": "2026-12-25T01:28:43.897Z",
    "itens": 100
   },
   "noticias.InfoMoney": {
    "ok": true,
-   "em": "2026-12-24T20:59:13.636Z",
+   "em": "2026-12-25T01:28:43.897Z",
    "itens": 10
   },
   "noticias.Google Notícias": {
    "ok": true,
-   "em": "2026-12-24T20:59:13.636Z",
+   "em": "2026-12-25T01:28:43.897Z",
    "itens": 100
   }
  },
@@ -541,7 +541,7 @@
    "ref": "2026-12-23",
    "cot": 1798060620000,
    "var": 0.6281840368796905,
-   "at": "2026-12-24T20:59:13.636Z",
+   "at": "2026-12-25T01:28:43.897Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://finance.yahoo.com/quote/%5EBVSP"
   },
@@ -550,12 +550,31 @@
    "ref": "2026-12-23",
    "cot": 1798060620000,
    "var": null,
-   "at": "2026-12-24T20:59:13.636Z",
+   "at": "2026-12-25T01:28:43.897Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://www.b3.com.br/pt_br/market-data-e-indices/indices/indices-de-segmentos-e-setoriais/indice-de-fundos-de-investimentos-imobiliarios-ifix.htm"
   }
  },
  "noticias": [
+  {
+   "titulo": "Milei anuncia retomada da economia argentina após queda da inflação",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObTJTc1Z1SlBuYnlYaEpvVWZuVGdNM3lWWG1DemZWcC1CODZ2dXpLNHJuNkJ0QTZYOGhUSUxNTi1zakxjSWJEZ0JTakJvekJVaHRJZWNDd1owcVdrRF9PX2xQZW5QaUM1NDdVZ1E5M2xiYlZhb1Z3NXQ4NjRKRC1sb0dldlFxVGZRUmhWekd0QWhLN2ZVN3ZDdVBudm1fY3N3Y2lJVnYyd1I0bHV6S1UteFZmbjFDQmpKSXdRUEdvRkFldGfSAcgBQVVfeXFMUFl2LVh4XzNkV0tTaGVFMnNJbFNURi1rcGtTLTdsN25MTHlPWDhnNlhwZkRzN1dBeWJJS2RDME5TdDFiZkVNU293Wk9DeGVXZUlYX1JOZURvVEZwTjk1MGdSc21wNk9yYl8zNjRfTDJwNU1JUjNaaF84WWszTWIza1htdHVBUjIzdTYxZ2V3X1BxX3hybWg3TC05U3p6OW81VTlmelRWTDZ1YmFUZzVHd3FKbEZHbEM1VmtHR0FwUUI4ejNTc3ZIaG0?oc=5",
+   "fonte": "Diário do Poder",
+   "ts": 1798160460000
+  },
+  {
+   "titulo": "Sem ajuste fiscal, dólar pode chegar a R$ 6,50 e agravar inflação em 2027, diz Sérgio Vale",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWphZ25TdUFOYWxWTUJMTUtaa0RUSGRuMnppSFZhSlVqSDdHeHRUcURIbERtVGVDS3ZQTmVtWW83ckh4X3l0bC1BUW1lcHBPTzVDdUZuaF84WUhlU2Ztam1LaVBqQzZWWkRTOEpDNi1oVEd4U0R5ZEMzTEVPdVUyM0dKM2lZSXh6bk5mNUVRNXNCUlBqR01PeEJHZF9scDVJZGhRUm9OUk10LUEzcEFDUDRsNVBZMEtiQktqQ0NiRU45UQ?oc=5",
+   "fonte": "Times Brasil | CNBC",
+   "ts": 1798156140000
+  },
+  {
+   "titulo": "Trump assina memorando para impedir a transferência de empregos qualificados",
+   "url": "https://www.infomoney.com.br/mundo/trump-assina-memorando-para-impedir-a-transferencia-de-empregos-qualificados/",
+   "fonte": "InfoMoney",
+   "ts": 1798147800000,
+   "resumo": "Trump assina memorando para buscar formas de impedir a transferência para o exterior de empregos qualificados"
+  },
   {
    "titulo": "Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027",
    "url": "https://www.infomoney.com.br/mercados/treasuries-yields-ficam-mistos-com-expectativas-de-aperto-monetario-pelo-fed-em-2027/",
@@ -699,6 +718,18 @@
    "ts": 1798120933000
   },
   {
+   "titulo": "Desconto no IPVA 2027: veja os benefícios da Nota Fiscal Goiana",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcVhGODgxbVRKSXVHNHlUVzgwOHg5MzBjdmVwMWlMeHFNeC1sVmxITjRTVW5tU1lYR2dBSkp0MDZzOE5COHB6cU80TG52YmthZEZoOGpaT1RLWVlBOWpBUzlwVW90Mm9renNLNzdZMkR6cnU5bExDZmNWUkhGdlBBY1dUTkZ2T2pZSWNmcQ?oc=5",
+   "fonte": "Goias.GOV",
+   "ts": 1798120412000
+  },
+  {
+   "titulo": "Com cerveja e picanha em linha com IPCA, Lula 3 tem menor inflação do real",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbnMzVTNlZ1pIaVZabExxa2daVUd1bXloZ3E5RVlrZjBuTkY0Ul9IRTFiRWV3dDhNVnVHM2xjeWhRQXVGVVF3ZldCejFaamU4NEw5NFhpcGtReVhJQUM4SmxncDhzTmxNQk5VS3FnWlRTeXhMLTAtbmJqeTBIMFp0d1lB?oc=5",
+   "fonte": "UOL Economia",
+   "ts": 1798119000000
+  },
+  {
    "titulo": "Reforma tributária e ajuste fiscal: para quem vai o presente de Natal?",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ3ZwM1RrbG9DRTMwWlIwa2hOUFdwNC1sZzZ4Mm9JT3VQbjFkbEgxQ0NFaGUzbUlXdlRVc285WTNPb25QdmNrZE12SnhmMjhSVS1sd1l6VmpHTXpoRjIyQ3d0LWV6UDlpSEhPek41SDM2OGhPbDQ4MkRJaDEwbE1NQnU3dDhTWEhXemE2SmRmSTVFR19iUUVVby0tekhnN0tUNHRGdUNLaDN1OUVWcDZaZm5MNThQbG5B?oc=5",
    "fonte": "Congresso em Foco",
@@ -709,12 +740,6 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNXJRTkNnZ2pjZE9LRF9uaU10V0hqSDgtV0pZbTVZTVVMWU1EMUpkamtNSUxMMERHNHlrUGx0TGIyV2JTc2RhaHNmT3R0Qy1Gd20tTGVldTJ3WXI2VkY4UDlKTlRjTllHNE5pYnFMUWlqZFNLNS1EQ2VDZk9Za1lvOGxrRWVUeDA?oc=5",
    "fonte": "TrendsCE",
    "ts": 1798113709000
-  },
-  {
-   "titulo": "Desconto no IPVA 2027: veja os benefícios da Nota Fiscal Goiana",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOEJlRU9HUkNOa1dxdjhCVEFiYUdfNkZjTzNQT05hWE52cW91ME94aVFlclpkM1VESS03c1ZST3pGcTZOMW1oZUVEaVNVQ0Yyd2wyMlE1dXZoMVZoOUtyREJiWHJqT0JGWXhPVl9MS2F6MW1uSHZKZkdNcVlMUFh2cF93eDBteU5PUFZJaERxMHI5Ynhvb09LYnBtUnk?oc=5",
-   "fonte": "Agência Goiás de Notícias",
-   "ts": 1798113420000
   },
   {
    "titulo": "Dólar tem leve viés de queda, mas ronda máximas de 21 meses com apostas de Fed restritivo",
@@ -775,30 +800,6 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd0NQNG5hbEo1MWhpWDRJTzZxdjFIeGFxR2RsVVNKQzgxMk9zWjZsVDVrOFRjQnJoRGJUZmhhRjMxNHoyRGduY1dfSnhvMFdBU2xTOEhicEE3Z1AtbXpiZm1COURjWTczandhSUZkZEpoN3VEOTBlb1h3WHRQY05QM0pjNHg1Sm05dnkwSnNlOGZ5bjNmY0xCV3lXTWdhS0FqV08tVzlmek9IalVYOTJkWTc1YkVZS2ZsdkE?oc=5",
    "fonte": "BNamericas",
    "ts": 1798108574000
-  },
-  {
-   "titulo": "Otimista com o real, Standard Chartered enfatiza necessidade de ajuste fiscal",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaF9iM1ZlUnpUZjdjS0VtajJSY2VQMTEzZmFvZTFUTmtGVnY2M2VENUdyTEkzbGRCaTQxNXNqUHlfTXRmVmRORWRCWHpQTmx4U2dCU0NlU0xBcktIOE1wdkdUcE9KOWxxU2h1bnNjTUVaRmVxQk1RWnVJSjJRMFZ5UnRzUjdPUTN2ZWR3aXd3ck9RNTVZLUEweHVXTTJvUVhvUEVhV2JJWlR3SHhTWWdrQzlUTEsxdTFUTzcxc052ODFubl9Qc0dqT2tNZzF4TVHSAd4BQVVfeXFMT3VuMkstUFJtNHl6bVptbWMzVzVtWmlOTXN4TVpzelJqT0RaMVBRQWtuNFJIdHlGZXVMVF9KaVJBeGQ4Z3VwajdNX2RoaFF0VjZGWWN3WWtfN2pXcWltdzhpV0FyOGlmcGRtRW5BOVdyNFcxako4Z0NIYjhDd1ljMTlxekxidHFZTzdXM0RDRF81R2NZcmZfYnNFTDJtaWdERVBZR3F0ZnlmVW9BbDhyaUl3Z3Byb001UUotMWROQmZURkV0N0Rad21idnJFRXBBZkE5OGFRdlZzMTQzN1d3?oc=5",
-   "fonte": "Valor Econômico",
-   "ts": 1798106460000
-  },
-  {
-   "titulo": "Desajuste fiscal e um Natal indigesto para o Direito Financeiro",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZUZDLWhIZmRGSG9nbnVJVFpKUUt0REw2cjlTaktOaWJuRFZpSWlFOVY1c21aUjhkQWM3bmlsUUtmbS1QZlNZS0tSaF9FZUU1RWh6VGRBUmE4cGc1YU9OcTd2YnJyVG5ISEJqaWhsMnJwVzRUZUM0U0pGSGRleUUyYUFveERJdC0yQndmM0daN2ZNWFJBS25WYklsZThSVHVZcXBtVVhBS08wWF9yZWIwQU8zeDdUWFdNVWZFNFpHcUJrdnc?oc=5",
-   "fonte": "JOTA Info",
-   "ts": 1798104860000
-  },
-  {
-   "titulo": "Dólar Cai para R$ 5,64 com Novidades da Equipe Econômica",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkRPU1pIWm1vdUJ3ODZYd0VFZzJUbEFaZUVyODhXTkdRY0ktZzFJNUUtZVJhS29TMVFhckJVMzEyRDVwUHowandGd0ZtYUstcERuVDJiRGdrUER6R1NSV1UzNURjeDRhazdQRWlZRmxXN2ZMTHgwUlBBbHJuRUdTVm1tMHRZNkRi?oc=5",
-   "fonte": "Jornal Brasília Capital",
-   "ts": 1798102920000
-  },
-  {
-   "titulo": "Com cerveja e picanha em linha com IPCA, Lula 3 tem menor inflação do real",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbnMzVTNlZ1pIaVZabExxa2daVUd1bXloZ3E5RVlrZjBuTkY0Ul9IRTFiRWV3dDhNVnVHM2xjeWhRQXVGVVF3ZldCejFaamU4NEw5NFhpcGtReVhJQUM4SmxncDhzTmxNQk5VS3FnWlRTeXhMLTAtbmJqeTBIMFp0d1lB?oc=5",
-   "fonte": "UOL Economia",
-   "ts": 1798101000000
   }
  ]
 }
