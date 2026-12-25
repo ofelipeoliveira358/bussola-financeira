@@ -1,6 +1,6 @@
 {
  "versao": 2,
- "geradoEm": "2026-12-25T01:28:43.897Z",
+ "geradoEm": "2026-12-25T17:17:19.248Z",
  "fontes": {
   "ipca12": {
    "v": 4.82,
@@ -59,7 +59,7 @@
      4.82
     ]
    ],
-   "at": "2026-12-25T01:28:43.897Z",
+   "at": "2026-12-25T17:17:19.248Z",
    "fonte": "IBGE via Banco Central · SGS 13522",
    "url": "https://www.ibge.gov.br/explica/inflacao.php"
   },
@@ -148,23 +148,19 @@
      13.65
     ]
    ],
-   "at": "2026-12-25T01:28:43.897Z",
+   "at": "2026-12-25T17:17:19.248Z",
    "fonte": "Banco Central · SGS 4389",
    "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicotaxasjuros"
   },
   "selic": {
    "v": 13.75,
-   "ref": "2026-12-24",
+   "ref": "2026-12-25",
    "vigenteDesde": "2026-09-17",
    "ant": {
     "v": 14,
     "ref": "2026-09-16"
    },
    "hist": [
-    [
-     "2026-11-25",
-     13.75
-    ],
     [
      "2026-11-26",
      13.75
@@ -280,11 +276,31 @@
     [
      "2026-12-24",
      13.75
+    ],
+    [
+     "2026-12-25",
+     13.75
     ]
    ],
-   "at": "2026-12-25T01:28:43.897Z",
+   "at": "2026-12-25T17:17:19.248Z",
    "fonte": "Banco Central · SGS 432",
    "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  },
+  "focusSelic": {
+   "v": 13.75,
+   "ref": "2026-12-09",
+   "ant": {
+    "v": 13.75,
+    "ref": "2026-12-04"
+   },
+   "prox": {
+    "ano": 2027,
+    "v": 12.75
+   },
+   "ano": 2026,
+   "at": "2026-12-25T17:17:19.248Z",
+   "fonte": "Banco Central · Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
   },
   "ipcaMes": {
    "v": 0.36,
@@ -343,9 +359,25 @@
      0.36
     ]
    ],
-   "at": "2026-12-25T01:28:43.897Z",
+   "at": "2026-12-25T17:17:19.248Z",
    "fonte": "IBGE via Banco Central · SGS 433",
    "url": "https://www.ibge.gov.br/explica/inflacao.php"
+  },
+  "focusIpca": {
+   "v": 5.2028,
+   "ref": "2026-12-18",
+   "ant": {
+    "v": 5.2,
+    "ref": "2026-12-11"
+   },
+   "prox": {
+    "ano": 2027,
+    "v": 5.3765
+   },
+   "ano": 2026,
+   "at": "2026-12-25T17:17:19.248Z",
+   "fonte": "Banco Central · Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
   },
   "dolarBcb": {
    "v": 5.6779,
@@ -432,106 +464,74 @@
      5.6779
     ]
    ],
-   "at": "2026-12-25T01:28:43.897Z",
+   "at": "2026-12-25T17:17:19.248Z",
    "fonte": "Banco Central · SGS 1",
    "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
-  },
-  "focusSelic": {
-   "v": 13.75,
-   "ref": "2026-12-09",
-   "ant": {
-    "v": 13.75,
-    "ref": "2026-12-04"
-   },
-   "prox": {
-    "ano": 2027,
-    "v": 12.75
-   },
-   "ano": 2026,
-   "at": "2026-12-25T01:28:43.897Z",
-   "fonte": "Banco Central · Boletim Focus",
-   "url": "https://www.bcb.gov.br/publicacoes/focus"
-  },
-  "focusIpca": {
-   "v": 5.2028,
-   "ref": "2026-12-18",
-   "ant": {
-    "v": 5.2,
-    "ref": "2026-12-11"
-   },
-   "prox": {
-    "ano": 2027,
-    "v": 5.3765
-   },
-   "ano": 2026,
-   "at": "2026-12-25T01:28:43.897Z",
-   "fonte": "Banco Central · Boletim Focus",
-   "url": "https://www.bcb.gov.br/publicacoes/focus"
   }
  },
  "estado": {
   "ipca12": {
    "ok": true,
-   "em": "2026-12-25T01:28:43.897Z",
-   "ms": 885
+   "em": "2026-12-25T17:17:19.248Z",
+   "ms": 183
   },
   "cdi": {
    "ok": true,
-   "em": "2026-12-25T01:28:43.897Z",
-   "ms": 888
+   "em": "2026-12-25T17:17:19.248Z",
+   "ms": 544
   },
   "selic": {
    "ok": true,
-   "em": "2026-12-25T01:28:43.897Z",
-   "ms": 959
-  },
-  "ipcaMes": {
-   "ok": true,
-   "em": "2026-12-25T01:28:43.897Z",
-   "ms": 914
-  },
-  "dolarBcb": {
-   "ok": true,
-   "em": "2026-12-25T01:28:43.897Z",
-   "ms": 1079
+   "em": "2026-12-25T17:17:19.248Z",
+   "ms": 588
   },
   "focusSelic": {
    "ok": true,
-   "em": "2026-12-25T01:28:43.897Z",
-   "ms": 1149
+   "em": "2026-12-25T17:17:19.248Z",
+   "ms": 705
+  },
+  "ipcaMes": {
+   "ok": true,
+   "em": "2026-12-25T17:17:19.248Z",
+   "ms": 718
   },
   "focusIpca": {
    "ok": true,
-   "em": "2026-12-25T01:28:43.897Z",
-   "ms": 1164
+   "em": "2026-12-25T17:17:19.248Z",
+   "ms": 720
+  },
+  "dolarBcb": {
+   "ok": true,
+   "em": "2026-12-25T17:17:19.248Z",
+   "ms": 1819
   },
   "dolar": {
    "ok": false,
-   "em": "2026-12-25T01:28:43.897Z",
+   "em": "2026-12-25T17:17:19.248Z",
    "erro": "HTTP 429 (2 tentativas)",
-   "ms": 5606
+   "ms": 5345
   },
   "mercado.ibov": {
    "ok": true,
-   "em": "2026-12-25T01:28:43.897Z"
+   "em": "2026-12-25T17:17:19.248Z"
   },
   "mercado.ifix": {
    "ok": true,
-   "em": "2026-12-25T01:28:43.897Z"
+   "em": "2026-12-25T17:17:19.248Z"
   },
   "noticias.g1 Economia": {
    "ok": true,
-   "em": "2026-12-25T01:28:43.897Z",
+   "em": "2026-12-25T17:17:19.248Z",
    "itens": 100
   },
   "noticias.InfoMoney": {
    "ok": true,
-   "em": "2026-12-25T01:28:43.897Z",
+   "em": "2026-12-25T17:17:19.248Z",
    "itens": 10
   },
   "noticias.Google Notícias": {
    "ok": true,
-   "em": "2026-12-25T01:28:43.897Z",
+   "em": "2026-12-25T17:17:19.248Z",
    "itens": 100
   }
  },
@@ -541,7 +541,7 @@
    "ref": "2026-12-23",
    "cot": 1798060620000,
    "var": 0.6281840368796905,
-   "at": "2026-12-25T01:28:43.897Z",
+   "at": "2026-12-25T17:17:19.248Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://finance.yahoo.com/quote/%5EBVSP"
   },
@@ -550,12 +550,105 @@
    "ref": "2026-12-23",
    "cot": 1798060620000,
    "var": null,
-   "at": "2026-12-25T01:28:43.897Z",
+   "at": "2026-12-25T17:17:19.248Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://www.b3.com.br/pt_br/market-data-e-indices/indices/indices-de-segmentos-e-setoriais/indice-de-fundos-de-investimentos-imobiliarios-ifix.htm"
   }
  },
  "noticias": [
+  {
+   "titulo": "Ataque russo mata dois em meio a acusações de violação de cessar-fogo com Ucrânia",
+   "url": "https://www.infomoney.com.br/mercados/ataque-russo-mata-dois-em-meio-a-acusacoes-de-violacao-de-cessar-fogo-com-ucrania/",
+   "fonte": "InfoMoney",
+   "ts": 1798216380000,
+   "resumo": "O cessar-fogo mediado pelos Estados Unidos estava programado para ocorrer durante o Natal, das 23h01 de quarta-feira, 23, até às 23h01 de sexta-feira"
+  },
+  {
+   "titulo": "Das finanças à tecnologia: Trump quer conter a transferência de empregos ao exterior",
+   "url": "https://www.infomoney.com.br/mundo/trump-empregos-qualificados-terceirizacao-exterior-empresas/",
+   "fonte": "InfoMoney",
+   "ts": 1798215060000,
+   "resumo": "Casa Branca avalia possíveis restrições à transferência de atividades corporativas para outros países, prática adotada por multinacionais para reduzir custos e contratar profissionais especializados"
+  },
+  {
+   "titulo": "Maior seletividade de investidor pode deixar real mais dependente da política fiscal, diz banco suíço",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMWJacFBJZnhjOVY4dThFZURrMlVYRFlSZFJSS2JiMHZhQ2NVWjlrSzNVbktXQlpKM052RmNOLUowd3IyZHpJSUFBdFY1N1k4YXhFYXo5X1pFbm93QlVCMEhhM0lYRkRjeGVWV3NHUW1TSnE4WTU5VlJZcjI4Z0h5LXhhTGZJZ1FoMDhYaTl3RElaNVFlY1pZNVkwYzVTcEJXa0FaNGthd2dObjdsV0tCWjhLbHlMQ1JIMzJwMzlaOTRQQWpWVjEwT01qbmxLUmdRemNiejRhRkMtVlR1Vk9qLWQyNldfeHYySTFPRWNEUdIB_gFBVV95cUxOUjJ1eXpBWVc0ZlF1TlZncS1KdnA5TUczcjg3ZUI4STNsbUNqcVRaVm92M2dpY3VVbkE3OVFRM01DQUlxeFFUNTNSRVpPdWpLd0hlZ1N2M3pqNnF6WlFrX2hlVWoyT3l5R2dTcl9WMHBXZjk0MU92ZG1hSkg4WVNSeWtYMUdWMllGbE9BcWNYQ1dLejRMREJlMVVtbnRndkVHVXZsLUtxVHNubHE5U3JIVHhwZWFaYl9DMWNUamlxeTQ4SHNLRWlxTEFYYmJ0Q1FpWUp0U0pldDVoaFdYY0o3cHkzQlpYcEo3NlcyNkNHQjlwOFFBNDZTU3Zacm8xQQ?oc=5",
+   "fonte": "Valor Econômico",
+   "ts": 1798212973000
+  },
+  {
+   "titulo": "Dólar hoje: siga ao vivo o valor da cotação",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbUZ3czg5dUpfQkh3di1kVWtUNzNBY0hDalBDLVpWWFZUUThlRTlXTUpia1VVRDhERVphSFJYUVVkMHdhUGJwZ0FQVUNueHpJNFF4MzIybHI0aTh4a0NOemRLWkJGZDZqN3ZzZk9RcHlzd2NRUE1tTFJQME1wTHo3c0huMEpnSTI4TUg3Q1R4cEpzWkZLLUdCakllbEN6dE5Xa2hKWnV0VjVTRXhkVV9sS0VwSWQ4UWpxWGxyRmhIdHJvQ0RtMnc?oc=5",
+   "fonte": "GZH",
+   "ts": 1798209333000
+  },
+  {
+   "titulo": "Ibovespa em 2027 – o peso do capital estrangeiro na Bolsa",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZzRSLVZjd3UxVmctMHhBbG9Sd2dGY1JsRUM1TXhrSmpQNFVDQ3Z0MmI5bDNxWHZ1cm9fRWN2UDVPeDBBWE5DYXVFbnE3aFFBY2ROeHE5SWtFQ3JDWXVFTXMwNWNjSVdkOS1FVFpFbDE1aXhnaDVvZlRtS2JxUmQxbTN2MGFIdw?oc=5",
+   "fonte": "ISTOÉ DINHEIRO",
+   "ts": 1798208939000
+  },
+  {
+   "titulo": "Ibovespa abre em alta de 0,63%, aos 166.987 pontos, nesta sexta-feira (25/12)",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsTjJ2aHVYc01EZFJYbEEyT0xqOUN4cEVKUkRieWZUU0toYVBSMFZyTXdsenNGNnNQcW9fWUlxdnBKeVBla2g3M0VWckhmRF9BOXlRYi1fczE0cDdDT1FRUTlGS2NXLTlEeWc?oc=5",
+   "fonte": "Jovem Pan",
+   "ts": 1798204632000
+  },
+  {
+   "titulo": "|No Radar| 2027: menos crescimento, inflação resistente e juros ainda elevados",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOang4cm84Y1VlNE8xM2doWW8wMW9xTFEyX2xkc05pWTJsdjM5TlAwby1HcE4tTE9TMGMwdHlEdk1MOE9vTGpOUjFmZ29vaW5XTGFUcERqb1hiMmtFMmRKLTdmNUlRblBSMnE0YmVyWFdTWXlNZFVmX2F6ZG9qMjVDWWd5XzI5TzdHT1lEaVAwQlplMzVxWGdvLXd5VkVmeTZWUGt1YmEtV20?oc=5",
+   "fonte": "Portal Making Of",
+   "ts": 1798202014000
+  },
+  {
+   "titulo": "Presidente do Conselho Fiscal do Figueirense explica pendências com os balanços financeiros",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRWltcFJUeDZLSXV3YUY5Q2ZBckVsMUtST0VReTdwWHhwT0dianlCZDRMYVV3VkRXMjBlZ1U5aXRUMTdpQm1xNUFNTXlVT2UzaGswY2lLa1ptM0YtOUtDQjd0LWlNWWtvcHJBSFQ1RU1RaE0yWjdlOTZ2RWQyUWtfMm5JSnVnUDNlbjJ4UGMxV3hxYUIzTVNMVWc5c01NY2JwN1BGakltU04xTlNfQ0ZXOTVZWmVyZEVTTk5rWnEwVlowY014UWhYNnJhRjl2dmFYUGFIM2M2V0tjM1NmZlZwNEJ5ZURMR01wOHNsalVoQXlPU3pxMWh3blFR0gGIAkFVX3lxTFBGMXhoampFZXRDY04tOVhqZFZmYm9wQXdSQ1lIZWJ5Vl9weWZ2R2hYQ3g0bGVxNWpOYUotVXNreWVEbU9HRDN2bUp4aEZNU2ZTd1ZzTFpGNTROMEhaY0xtTFlzdGdDWFZLWkFJUzlMS0hXNlFwTnVWM193cnZ6YWdqTkZxdl9ORjl6YkJVTDhtM1BGeHZORWMxZkhUWl9UZjAzUTcxS1dpV3duVVRRUGg2U01jRkdzSXlOenh4a0VWV3pOdFI2TjRfRUgtRTlsRmZQbmNfWnYwNGJTOGxwUDIza193ZUQxYXBFMF9SajFxQWxVeERrbXJuNFRRNDRxOS0zODhmRE1JNQ?oc=5",
+   "fonte": "ge",
+   "ts": 1798200000000
+  },
+  {
+   "titulo": "Programa de Recuperação Fiscal da Prefeitura de Lucas está disponível",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYWR6bUxJenFQeVNfUFRSQmxPT3dnWTlEMWFjVndLTjdiOURiaXFVYTdhZE9OTUlpQnBacV91OTR4OS1SQVVoNVYwaHVrV0JMcWJPeURwSkg4aFZ1c0Z1MTdrVEFad193RVNTNnZBRDNGbWZTZzJWVlFjazBHZnhJRkM2SmNjY1hUNnBOZGd4b3JBb2lLSXVsYlNmbmNvOGVSSUtGeHctaVpLM1VmVmR1bVAzdkRBOExoVjBzTGZ1Y3A?oc=5",
+   "fonte": "Prefeitura de Lucas do Rio Verde",
+   "ts": 1798197711000
+  },
+  {
+   "titulo": "Governo japonês aprova orçamento recorde para o ano fiscal de 2027",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQczFvc1NpeUNnOTA3NGJuS1lnOVVVY2FpdWk5aVU1TDBGUU12TE92dFAwUnptY1RWZS1QSTFlUGtvYzJ2SS1fQ0w1aE5XbVRPMDlyV1E5ZC1Ld2JIbFRiTDhJOExUeFkzWUU1cGc5NDczTXBQcjlhdklOMS1OeS16bEJtUmZBVnRkWEpLT3hMMkN0LTFkMTdEUEtMYlc0UndTV1Zod3V5SE9keHVJc3FOS3JOY2dQanR2dlhiRGJqZEQ3MFB6bHBOVGNB?oc=5",
+   "fonte": "UOL Notícias",
+   "ts": 1798197683000
+  },
+  {
+   "titulo": "Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026; veja ranking",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb2VFSjhCQ2hacHpWVHpwMFBzTXI0Y01vd1ZZazEyTWJKbzl0Y05xLUNaVGtPLVFFUlJfa2Q3WnRaMENLRHlhNWdtOWpkcVA0QmJxVkxOQkxFQk9TUi0wSllCci14aG1lMGRTNnN5R3AydV8wMXlDTndSQVk5UVRBUlU5R1RwOVRKOEJjOXZvdXk1NmpOZTRNbUlfNUhEZktQU01wSFA4Qmp4dFdE?oc=5",
+   "fonte": "Money Times",
+   "ts": 1798196400000
+  },
+  {
+   "titulo": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSzMySW5SeFZQS3dyWG9sNTVWZlYzSFJTdnNGelFaNDVoUVVuSHFxRHhRZ1U4empTRUxOcEFWQnhDSHY2UU1kdkpqQjhBeGpsUWtMZGpWLVVzRTFyQ1dic2M4c1NLUFFaMlhNWlhpUEZHeFJmS180QVhMeHpkTmJKN2syWTMzbGtoNkczNnpZVmZtS1ZBcnIzaEdwMTBoeGtveGF6Wnd3aE0teXFTd3M5TTRwX19BRXZHalVjX0hZbXcydEJiMUJTVng3Z002Zw?oc=5",
+   "fonte": "UOL Economia",
+   "ts": 1798187400000
+  },
+  {
+   "titulo": "O Que Esperar da Economia em 2027: Juros Altos, PIB Fraco e Melhores Investimentos",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN1R0SXVVLVY4M20wZFRQU3VfSU9HZkREVFNfR0ltV291YkFpQkhDYXkzMnJnY3VMVFdWZnNZZUVrdDV5N1QzMlk2SGNjMWg4UEdkLXVPVjlyYWd4T2llOWNPWEVSRGluclhxN0RSVGhBTWU4MzAyT3libEo2Vlc2Um1hcGhWa1ZuNjM3YXBCTTctMkFGRHc?oc=5",
+   "fonte": "Forbes Brasil",
+   "ts": 1798185600000
+  },
+  {
+   "titulo": "Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027?",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaW9qbldYQl9nY254RGd0QjAzYmhhZ1AwanlsZkY3VTFkb1BHQUVMSzl3YzBjX1NzSXdvUmNfNjZjVXBvcEcyYWpOcWRyXzdsb1h4dVJNRzlqeU5DbEtjYzhpR0Itam1VcEx6WXdpVWJDYjg3anVUN3poc1VEUEU3UWNKTEtOZDM5MGxVdFNFeENpbFpUS0ZrY1lMcEZ3eWxFV2tGdkRSQ0HSAa4BQVVfeXFMTlJRem5KRVFVV0l4d3NzeVpaa2hWUVp2OHdaaVlBN012emVvc3hEQnYtblBRVmJySldaeW9LWXZsZl9mTzBtNk9rV0xVUFFGdno5TzVRX1haR1J0R3IxWGpyZy1YY3RMaHMydDVGY0FrMnJkQ3RZbHBxMS1udl9zUjF1WkkxYnNIbm1VSHpPZEY3Tk0zeWZKTmw4dnJ3ZzFRX3FDRUpjX2pEbXl2TzlB?oc=5",
+   "fonte": "InfoMoney",
+   "ts": 1798185600000
+  },
+  {
+   "titulo": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
+   "url": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
+   "fonte": "g1 Economia",
+   "ts": 1798167600000,
+   "resumo": "O Bolsa Família é o principal programa federal de transferência de renda do Brasil, destinado a combater a pobreza e a extrema pobreza. Atualmente, famílias com renda mensal de até R$ 218 por pessoa podem solicitar o benefício. Lyon…"
+  },
   {
    "titulo": "Milei anuncia retomada da economia argentina após queda da inflação",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObTJTc1Z1SlBuYnlYaEpvVWZuVGdNM3lWWG1DemZWcC1CODZ2dXpLNHJuNkJ0QTZYOGhUSUxNTi1zakxjSWJEZ0JTakJvekJVaHRJZWNDd1owcVdrRF9PX2xQZW5QaUM1NDdVZ1E5M2xiYlZhb1Z3NXQ4NjRKRC1sb0dldlFxVGZRUmhWekd0QWhLN2ZVN3ZDdVBudm1fY3N3Y2lJVnYyd1I0bHV6S1UteFZmbjFDQmpKSXdRUEdvRkFldGfSAcgBQVVfeXFMUFl2LVh4XzNkV0tTaGVFMnNJbFNURi1rcGtTLTdsN25MTHlPWDhnNlhwZkRzN1dBeWJJS2RDME5TdDFiZkVNU293Wk9DeGVXZUlYX1JOZURvVEZwTjk1MGdSc21wNk9yYl8zNjRfTDJwNU1JUjNaaF84WWszTWIza1htdHVBUjIzdTYxZ2V3X1BxX3hybWg3TC05U3p6OW81VTlmelRWTDZ1YmFUZzVHd3FKbEZHbEM1VmtHR0FwUUI4ejNTc3ZIaG0?oc=5",
@@ -688,12 +781,6 @@
    "ts": 1798123328000
   },
   {
-   "titulo": "Dólar hoje: siga ao vivo o valor da cotação",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYUZsWjM4clV4dHlNMG5feXRhMFF1d0JtTHMwbTJDS1pCMUxQUFVFTDVOMFoxZTdld3FtaVdhaHQ5LTZhYk5aUm9pMjJFMWlVc2JWU0l0OXB2NnFTVWI2eEJOM0pkcVlFRTMwUHctVVJKVnFEeGIwSVlpcUJwTU1vdVhQYkRGQWI4Z0EwS3RLUzl6M3U0WDdzNnJ4SDVPMTlkMFl2M1g4b1hGWUR5N09GTnRVS2M3TnFTYTBTempPZzh6NTF1M1E?oc=5",
-   "fonte": "GZH",
-   "ts": 1798123117000
-  },
-  {
    "titulo": "Sefaz alega corte de gasto e suspende sorteios da Nota Fiscal Amazonense",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcng1NDZvRzRoZi1sVlVCeUNHYnFleFl6QVJqQTg2dUt0ZGtXYXltRFFMRlM1NEE1Ui1EUUtMalpfUEFMNmx0cXhBdko1Q0dkNWNxY2RDWFVwVmJ4WGRnMzZ3bV9EY1d6TGlDU3JTekRiM1NnbHQ2ay10WG9Ld0ZwYTVYYlB5NzU5cXRwY2R2Ni1YdkVVT2ptV3Z6ZGJIb19KTW1hRw?oc=5",
    "fonte": "amazonas atual",
@@ -716,90 +803,6 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wQmRjNEczcWxXOWlwYldveFBkVUhZQXI2SWFpa2pxSXR5ZUl1bnNod3JwTVcyRGtabThmSmFmUlI0N2h1UUlhUXdpRVdxNTlvd21PZnNxaFdMTnJZVGxkWlBCVjROc0JjWDRRSWJ4YXdyWG1ueUhJ0gF8QVVfeXFMUDhkZWdmSjMtbHZSTTJwVUdHOXkwdVFEY1JJRXNmWTJGLVRpb20xckxTOVhsUVJuWmJINGRtUEpQN3R4azF2VkZERWc3SEVzdGZSVHl4NkxhOVdaU0hrWVhWQkhDUThvOERlbDhhOU4tVWVBU2otMjRKRV85Qw?oc=5",
    "fonte": "Suno - Investimentos Inteligentes",
    "ts": 1798120933000
-  },
-  {
-   "titulo": "Desconto no IPVA 2027: veja os benefícios da Nota Fiscal Goiana",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcVhGODgxbVRKSXVHNHlUVzgwOHg5MzBjdmVwMWlMeHFNeC1sVmxITjRTVW5tU1lYR2dBSkp0MDZzOE5COHB6cU80TG52YmthZEZoOGpaT1RLWVlBOWpBUzlwVW90Mm9renNLNzdZMkR6cnU5bExDZmNWUkhGdlBBY1dUTkZ2T2pZSWNmcQ?oc=5",
-   "fonte": "Goias.GOV",
-   "ts": 1798120412000
-  },
-  {
-   "titulo": "Com cerveja e picanha em linha com IPCA, Lula 3 tem menor inflação do real",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbnMzVTNlZ1pIaVZabExxa2daVUd1bXloZ3E5RVlrZjBuTkY0Ul9IRTFiRWV3dDhNVnVHM2xjeWhRQXVGVVF3ZldCejFaamU4NEw5NFhpcGtReVhJQUM4SmxncDhzTmxNQk5VS3FnWlRTeXhMLTAtbmJqeTBIMFp0d1lB?oc=5",
-   "fonte": "UOL Economia",
-   "ts": 1798119000000
-  },
-  {
-   "titulo": "Reforma tributária e ajuste fiscal: para quem vai o presente de Natal?",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ3ZwM1RrbG9DRTMwWlIwa2hOUFdwNC1sZzZ4Mm9JT3VQbjFkbEgxQ0NFaGUzbUlXdlRVc285WTNPb25QdmNrZE12SnhmMjhSVS1sd1l6VmpHTXpoRjIyQ3d0LWV6UDlpSEhPek41SDM2OGhPbDQ4MkRJaDEwbE1NQnU3dDhTWEhXemE2SmRmSTVFR19iUUVVby0tekhnN0tUNHRGdUNLaDN1OUVWcDZaZm5MNThQbG5B?oc=5",
-   "fonte": "Congresso em Foco",
-   "ts": 1798117200000
-  },
-  {
-   "titulo": "Inflação no Nordeste pode sofrer impacto do El Niño em 2027",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNXJRTkNnZ2pjZE9LRF9uaU10V0hqSDgtV0pZbTVZTVVMWU1EMUpkamtNSUxMMERHNHlrUGx0TGIyV2JTc2RhaHNmT3R0Qy1Gd20tTGVldTJ3WXI2VkY4UDlKTlRjTllHNE5pYnFMUWlqZFNLNS1EQ2VDZk9Za1lvOGxrRWVUeDA?oc=5",
-   "fonte": "TrendsCE",
-   "ts": 1798113709000
-  },
-  {
-   "titulo": "Dólar tem leve viés de queda, mas ronda máximas de 21 meses com apostas de Fed restritivo",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcFJ2azVDQnUzdnhneURXckN4OWpTT1RvSExYTnNQWFR5M3dhcGdySE5zdDk2Vk1tems5MlZVTlpvbUNFb1FtcDE2RmtRdUFUSUlaelNobUJmQXY4NGpvenBDcXJHTkNCQ0xJVjRwSlNCRjZ4ZzRNdkhra050YkFfVkdsRVJfZFRNNnVXLU90NG9odlhKYlBFY1dwVlI1RjF4ZFBJM2xYaWdKOUkzYmhVNnpiTC1kOUY3ZUZoTUU1VEk0dW5YMVp3MGM3ODZrdkY5ZTNBY3Y3aGo1Q0HSAeoBQVVfeXFMUGlqd1RlbHR6WWhscm95ZXVEbmRYRXZPTXhleXV1SEt1LVkwdUlMd2RlajFBWjVIUVdwLUhsaU9iMjJYejFZQmFZcVZ6V09ZUFA0N2NQb3B6TDJJYXpOTWYxLWZLdXhQa3dhWE15OWFldGd1a29mLUVNUkhpU1pKTGNCVENvQ1NzTVBPQXY3VndhU2pXQl9kRGZwTHBkNHpOUEV6TnMwQld6YTFKMEoybUxvaHYyam9PXy1rTFJKZE5GdVFYLVktTDR0QmxHNndoc2ZyM285alk2emRSdGFHRjFnblJJSUFQRjJn?oc=5",
-   "fonte": "Valor Econômico",
-   "ts": 1798112829000
-  },
-  {
-   "titulo": "Enel Ceará obtém direito a benefício fiscal da Sudene",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV2Q1UDdkVnFFZS1SaXdIZ3BvTEFGT01IM1B0c3RsaF85UHNPa1dnZThCb1ViRERkVVlBVDBkSWs4dUYyaXdYMk1tZHRtVU9JOEE0dmR5dEdZVkw5U2g0ZXFaUnRnQWRReHJ1RnZMMFU4UXlqS3djN2xfSTEyak0xM1dDN2VoUXZsSFR3WE80WGlDTl92Q19HbDg3d2pFZ0U5Q3lZd3RGWWdTRVk00gG7AUFVX3lxTE05WWx3QzdkRHp0MnlaQllKRWJTa0p6TmRQNHBLQlhvOW1vRmE4UFZTWnc1eWpqT0dQQnlpLXZ4SV9tanlSZVNQdms3MEJXd0o0YW5MZmhjbXFscFp4MXVMamN2X015LVJCLWlsTDdWQ2gtUzVtNlpmenNGVHdYNjZhZ3hvbC1yUm9sQTFEa3MtVXlWNmlsdm5iS3V3N0llYTZVclJUQmtYVm00NUVrd3NidW5NNUVCd3YycDQ?oc=5",
-   "fonte": "Valor Econômico",
-   "ts": 1798112584000
-  },
-  {
-   "titulo": "Nova edição da Revista CNJ debate precatórios, execução fiscal e juizados especiais",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQk1hckZEV3hzdmRRMUM0N0FqSXFFQW1icTliQ2lEYms3R0ZaamlrZ2NNTWtESm1sTEVkd1RuMzJyZ2VjYV9FRzJzYVpSY3hHTnp0Nm5aYzlpN2MyWjNXalRaRE54c2cyeXpycWJIN0JobFJLa2tMTkY3V1BMcGVINFluNlN6MzB4Tll6TTZCZnZJT2hUX2NkLWxzM25waWZxaThtSkx3eVNjUQ?oc=5",
-   "fonte": "Portal CNJ",
-   "ts": 1798112068000
-  },
-  {
-   "titulo": "Lucro presumido não é benefício fiscal para justificar alta tributária",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTTdIdnVlUEp3UXdILUppdnRZdkRQdnZXVnZlR3l5ZU5LUmZydkJiREVjdXNuRGYtejlJUXFHMlVyRko4Zm5zWWpzVmlfb1gzV0pnbXZteWROU1pudjlkNGk2VUJuZy1JSE56RUxmRnV1LWVVOXE4aWFvbGxEMW4yenVrOWNVcm42VUJoQ2ptZmFhLUg1Q3lNdkVXbmJMalBzb291bjVyaE5UQjEtaHRURkFMUQ?oc=5",
-   "fonte": "Consultor Jurídico",
-   "ts": 1798111298000
-  },
-  {
-   "titulo": "STF rejeita ação contra gestão fiscal do governo federal",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEt6NWEtMjRTVWY1Z2FtY2FLY2duWllmMGU3LTJLTE5KbnZRb20wRlI1WTBMVWJHSGE2X1ptbEhDWlZRUGgtWHlYUWJyZDJjUC15R0dNRUdVQVA3djAyX2g4eDY0WVIwVVY3TWlFUmtIS1VFa256LVNLTEdBMTIzdUpDWjJQdVhFRDduWnhvWWlubEJDOUJzaGd1WnAxN29X?oc=5",
-   "fonte": "STF",
-   "ts": 1798110180000
-  },
-  {
-   "titulo": "OAB questiona regras do ajuste fiscal para precatórios e benefícios do INSS",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUlQyWkNKenlzMk56dFBLWU1HVUlrcnNDUXZWX0NYNlhxRlpKQnBwdlFONjUyZVhiX0ZqS3A5blZobDBZTlM2OUl4YmkyMzk4eVk4aEh2Ui1VNHpqVDZfaUU5QXkzN3F4Z0tyZ3Fnelo0TW50YzBRSVNTRm9CN0lKcU5JWE5MeXBDY0pzQTVhRzI5VzVqdWRyT3gtbldhaXBtbFg2cFBMellrOVJwankxWjRwazlHNkZxVXc?oc=5",
-   "fonte": "STF",
-   "ts": 1798110120000
-  },
-  {
-   "titulo": "IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQks4RGdsNDM0S21aU1c2VFJsUnpkeFNHLWpWcmJOZXhFQW02dFo5UEJpYlVjY0N3VUR4R0Y4aDRXNjY0VUhKS0RPdndlVlVLUVJuN1ktQzhKRDlEV1lFakhLblhVcmx4X0ZlVU1RaUpBT1FMWlFCRW1TQVRrTXpEX1hCWHdoLTJQSGZfZU1lUXFFMXZUZlh1bHNsNWg1ZkRwNlhsdGJMeWF3SEVLMThVX3JGVFVJRTJFZkswbGd5NEgwMEFFYThVZGpRNjdZazFF0gHfAUFVX3lxTE1BTWplbTgyYlB1b28yT1ZCUGZTTDBzLVJFdXVYN0NRVWlKQkpKTGhKS21JMlFKcDN5WHo2dXhkWF9scGFjeXBLNkZDVmNmUlBlUkNkUDZkeFYtbHFsMGhDX1ZKRWRremhNVEZabVl2SnlqZTVmQ3FmQXdrVUVyMUxDLVB4NkxXei1nMTZyamlJLXhHcV9WWkgwY1JBajBDeURZSWZ5bjlYd3pkTnFmQ25DMS1kV1RMZGpVOE92ckZDWVdiS1M4X1RGWXZtek5TS09YUU1kbThMRGJIWnJLSXc?oc=5",
-   "fonte": "Valor Econômico",
-   "ts": 1798110060000
-  },
-  {
-   "titulo": "PEC do ajuste fiscal uniformiza regras para reduzir judicialização indevida do BPC",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qald1akVNWmJjdHlQMndqamZMczdGMjVWdzQtdDZpbThqeXRzRzVFdkttTTRyZktUNm8zdGxMSGN6MnQ3MTU0YVFTcjlzNWtwbFVIVzdoNDFCbXJ0bDQ5YnpkZDhZTWJySWZncmNPSjlHLVhYZGc?oc=5",
-   "fonte": "ICL Notícias",
-   "ts": 1798109762000
-  },
-  {
-   "titulo": "Ouro se recupera da mínima de quatro semanas após dados de inflação dos EUA",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdktmUFdibjZtc0Z3Y3lucWRKaGNqakhkNVJncG5iOEtPUFRPdVZ2TWQtNVdfUHgxZ2ZkVkV3M3AyUzBCMHVOYl9vTm1LVjZsNUx2Y2Mzc2pXb1FwVEZiWUx5ZXFCMjN3UzJwNmNyNkE4b3hYYUJjdFRDRGdlakVEYV9XaWFXdw?oc=5",
-   "fonte": "ADVFN",
-   "ts": 1798108600000
-  },
-  {
-   "titulo": "Inflação volta a acelerar no Brasil e no México e complica trajetória dos juros",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd0NQNG5hbEo1MWhpWDRJTzZxdjFIeGFxR2RsVVNKQzgxMk9zWjZsVDVrOFRjQnJoRGJUZmhhRjMxNHoyRGduY1dfSnhvMFdBU2xTOEhicEE3Z1AtbXpiZm1COURjWTczandhSUZkZEpoN3VEOTBlb1h3WHRQY05QM0pjNHg1Sm05dnkwSnNlOGZ5bjNmY0xCV3lXTWdhS0FqV08tVzlmek9IalVYOTJkWTc1YkVZS2ZsdkE?oc=5",
-   "fonte": "BNamericas",
-   "ts": 1798108574000
   }
  ]
 }
