@@ -1,129 +1,7 @@
 {
  "versao": 2,
- "geradoEm": "2026-12-25T21:03:32.750Z",
+ "geradoEm": "2026-12-26T01:25:06.703Z",
  "fontes": {
-  "ipcaMes": {
-   "v": 0.36,
-   "ref": "2026-11",
-   "hist": [
-    [
-     "2025-11",
-     0.18
-    ],
-    [
-     "2025-12",
-     0.33
-    ],
-    [
-     "2026-01",
-     0.33
-    ],
-    [
-     "2026-02",
-     0.7
-    ],
-    [
-     "2026-03",
-     0.88
-    ],
-    [
-     "2026-04",
-     0.67
-    ],
-    [
-     "2026-05",
-     0.58
-    ],
-    [
-     "2026-06",
-     0.16
-    ],
-    [
-     "2026-07",
-     0.07
-    ],
-    [
-     "2026-08",
-     -0.32
-    ],
-    [
-     "2026-09",
-     0.82
-    ],
-    [
-     "2026-10",
-     0.14
-    ],
-    [
-     "2026-11",
-     0.36
-    ]
-   ],
-   "at": "2026-12-25T21:03:32.750Z",
-   "fonte": "IBGE via Banco Central · SGS 433",
-   "url": "https://www.ibge.gov.br/explica/inflacao.php"
-  },
-  "ipca12": {
-   "v": 4.82,
-   "ref": "2026-11",
-   "hist": [
-    [
-     "2025-11",
-     4.46
-    ],
-    [
-     "2025-12",
-     4.26
-    ],
-    [
-     "2026-01",
-     4.44
-    ],
-    [
-     "2026-02",
-     3.81
-    ],
-    [
-     "2026-03",
-     4.14
-    ],
-    [
-     "2026-04",
-     4.39
-    ],
-    [
-     "2026-05",
-     4.72
-    ],
-    [
-     "2026-06",
-     4.64
-    ],
-    [
-     "2026-07",
-     4.44
-    ],
-    [
-     "2026-08",
-     4.22
-    ],
-    [
-     "2026-09",
-     4.58
-    ],
-    [
-     "2026-10",
-     4.63
-    ],
-    [
-     "2026-11",
-     4.82
-    ]
-   ],
-   "at": "2026-12-25T21:03:32.750Z",
-   "fonte": "IBGE via Banco Central · SGS 13522",
-   "url": "https://www.ibge.gov.br/explica/inflacao.php"
-  },
   "cdi": {
    "v": 13.65,
    "ref": "2026-12-23",
@@ -209,9 +87,220 @@
      13.65
     ]
    ],
-   "at": "2026-12-25T21:03:32.750Z",
+   "at": "2026-12-26T01:25:06.703Z",
    "fonte": "Banco Central · SGS 4389",
    "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicotaxasjuros"
+  },
+  "ipca12": {
+   "v": 4.82,
+   "ref": "2026-11",
+   "hist": [
+    [
+     "2025-11",
+     4.46
+    ],
+    [
+     "2025-12",
+     4.26
+    ],
+    [
+     "2026-01",
+     4.44
+    ],
+    [
+     "2026-02",
+     3.81
+    ],
+    [
+     "2026-03",
+     4.14
+    ],
+    [
+     "2026-04",
+     4.39
+    ],
+    [
+     "2026-05",
+     4.72
+    ],
+    [
+     "2026-06",
+     4.64
+    ],
+    [
+     "2026-07",
+     4.44
+    ],
+    [
+     "2026-08",
+     4.22
+    ],
+    [
+     "2026-09",
+     4.58
+    ],
+    [
+     "2026-10",
+     4.63
+    ],
+    [
+     "2026-11",
+     4.82
+    ]
+   ],
+   "at": "2026-12-26T01:25:06.703Z",
+   "fonte": "IBGE via Banco Central · SGS 13522",
+   "url": "https://www.ibge.gov.br/explica/inflacao.php"
+  },
+  "ipcaMes": {
+   "v": 0.36,
+   "ref": "2026-11",
+   "hist": [
+    [
+     "2025-11",
+     0.18
+    ],
+    [
+     "2025-12",
+     0.33
+    ],
+    [
+     "2026-01",
+     0.33
+    ],
+    [
+     "2026-02",
+     0.7
+    ],
+    [
+     "2026-03",
+     0.88
+    ],
+    [
+     "2026-04",
+     0.67
+    ],
+    [
+     "2026-05",
+     0.58
+    ],
+    [
+     "2026-06",
+     0.16
+    ],
+    [
+     "2026-07",
+     0.07
+    ],
+    [
+     "2026-08",
+     -0.32
+    ],
+    [
+     "2026-09",
+     0.82
+    ],
+    [
+     "2026-10",
+     0.14
+    ],
+    [
+     "2026-11",
+     0.36
+    ]
+   ],
+   "at": "2026-12-26T01:25:06.703Z",
+   "fonte": "IBGE via Banco Central · SGS 433",
+   "url": "https://www.ibge.gov.br/explica/inflacao.php"
+  },
+  "dolarBcb": {
+   "v": 5.6779,
+   "ref": "2026-12-24",
+   "hist": [
+    [
+     "2026-11-27",
+     5.543
+    ],
+    [
+     "2026-11-30",
+     5.5501
+    ],
+    [
+     "2026-12-01",
+     5.5686
+    ],
+    [
+     "2026-12-02",
+     5.5912
+    ],
+    [
+     "2026-12-03",
+     5.6065
+    ],
+    [
+     "2026-12-04",
+     5.6934
+    ],
+    [
+     "2026-12-07",
+     5.6706
+    ],
+    [
+     "2026-12-08",
+     5.7726
+    ],
+    [
+     "2026-12-09",
+     5.6853
+    ],
+    [
+     "2026-12-10",
+     5.7344
+    ],
+    [
+     "2026-12-11",
+     5.7407
+    ],
+    [
+     "2026-12-14",
+     5.7686
+    ],
+    [
+     "2026-12-15",
+     5.7868
+    ],
+    [
+     "2026-12-16",
+     5.7691
+    ],
+    [
+     "2026-12-17",
+     5.7256
+    ],
+    [
+     "2026-12-18",
+     5.6807
+    ],
+    [
+     "2026-12-21",
+     5.6759
+    ],
+    [
+     "2026-12-22",
+     5.6635
+    ],
+    [
+     "2026-12-23",
+     5.6568
+    ],
+    [
+     "2026-12-24",
+     5.6779
+    ]
+   ],
+   "at": "2026-12-26T01:25:06.703Z",
+   "fonte": "Banco Central · SGS 1",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
   },
   "selic": {
    "v": 13.75,
@@ -343,114 +432,9 @@
      13.75
     ]
    ],
-   "at": "2026-12-25T21:03:32.750Z",
+   "at": "2026-12-26T01:25:06.703Z",
    "fonte": "Banco Central · SGS 432",
    "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
-  },
-  "dolarBcb": {
-   "v": 5.6779,
-   "ref": "2026-12-24",
-   "hist": [
-    [
-     "2026-11-27",
-     5.543
-    ],
-    [
-     "2026-11-30",
-     5.5501
-    ],
-    [
-     "2026-12-01",
-     5.5686
-    ],
-    [
-     "2026-12-02",
-     5.5912
-    ],
-    [
-     "2026-12-03",
-     5.6065
-    ],
-    [
-     "2026-12-04",
-     5.6934
-    ],
-    [
-     "2026-12-07",
-     5.6706
-    ],
-    [
-     "2026-12-08",
-     5.7726
-    ],
-    [
-     "2026-12-09",
-     5.6853
-    ],
-    [
-     "2026-12-10",
-     5.7344
-    ],
-    [
-     "2026-12-11",
-     5.7407
-    ],
-    [
-     "2026-12-14",
-     5.7686
-    ],
-    [
-     "2026-12-15",
-     5.7868
-    ],
-    [
-     "2026-12-16",
-     5.7691
-    ],
-    [
-     "2026-12-17",
-     5.7256
-    ],
-    [
-     "2026-12-18",
-     5.6807
-    ],
-    [
-     "2026-12-21",
-     5.6759
-    ],
-    [
-     "2026-12-22",
-     5.6635
-    ],
-    [
-     "2026-12-23",
-     5.6568
-    ],
-    [
-     "2026-12-24",
-     5.6779
-    ]
-   ],
-   "at": "2026-12-25T21:03:32.750Z",
-   "fonte": "Banco Central · SGS 1",
-   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
-  },
-  "focusSelic": {
-   "v": 13.75,
-   "ref": "2026-12-09",
-   "ant": {
-    "v": 13.75,
-    "ref": "2026-12-04"
-   },
-   "prox": {
-    "ano": 2027,
-    "v": 12.75
-   },
-   "ano": 2026,
-   "at": "2026-12-25T21:03:32.750Z",
-   "fonte": "Banco Central · Boletim Focus",
-   "url": "https://www.bcb.gov.br/publicacoes/focus"
   },
   "focusIpca": {
    "v": 5.2028,
@@ -464,74 +448,90 @@
     "v": 5.3765
    },
    "ano": 2026,
-   "at": "2026-12-25T21:03:32.750Z",
+   "at": "2026-12-26T01:25:06.703Z",
+   "fonte": "Banco Central · Boletim Focus",
+   "url": "https://www.bcb.gov.br/publicacoes/focus"
+  },
+  "focusSelic": {
+   "v": 13.75,
+   "ref": "2026-12-09",
+   "ant": {
+    "v": 13.75,
+    "ref": "2026-12-04"
+   },
+   "prox": {
+    "ano": 2027,
+    "v": 12.75
+   },
+   "ano": 2026,
+   "at": "2026-12-26T01:25:06.703Z",
    "fonte": "Banco Central · Boletim Focus",
    "url": "https://www.bcb.gov.br/publicacoes/focus"
   }
  },
  "estado": {
-  "ipcaMes": {
+  "cdi": {
    "ok": true,
-   "em": "2026-12-25T21:03:32.750Z",
-   "ms": 754
+   "em": "2026-12-26T01:25:06.703Z",
+   "ms": 184
   },
   "ipca12": {
    "ok": true,
-   "em": "2026-12-25T21:03:32.750Z",
-   "ms": 754
+   "em": "2026-12-26T01:25:06.703Z",
+   "ms": 183
   },
-  "cdi": {
+  "ipcaMes": {
    "ok": true,
-   "em": "2026-12-25T21:03:32.750Z",
-   "ms": 757
-  },
-  "selic": {
-   "ok": true,
-   "em": "2026-12-25T21:03:32.750Z",
-   "ms": 813
+   "em": "2026-12-26T01:25:06.703Z",
+   "ms": 193
   },
   "dolarBcb": {
    "ok": true,
-   "em": "2026-12-25T21:03:32.750Z",
-   "ms": 914
+   "em": "2026-12-26T01:25:06.703Z",
+   "ms": 524
   },
-  "focusSelic": {
+  "selic": {
    "ok": true,
-   "em": "2026-12-25T21:03:32.750Z",
-   "ms": 972
+   "em": "2026-12-26T01:25:06.703Z",
+   "ms": 614
   },
   "focusIpca": {
    "ok": true,
-   "em": "2026-12-25T21:03:32.750Z",
-   "ms": 1071
+   "em": "2026-12-26T01:25:06.703Z",
+   "ms": 591
+  },
+  "focusSelic": {
+   "ok": true,
+   "em": "2026-12-26T01:25:06.703Z",
+   "ms": 736
   },
   "dolar": {
    "ok": false,
-   "em": "2026-12-25T21:03:32.750Z",
+   "em": "2026-12-26T01:25:06.703Z",
    "erro": "HTTP 429 (2 tentativas)",
-   "ms": 5425
+   "ms": 5081
   },
   "mercado.ibov": {
    "ok": true,
-   "em": "2026-12-25T21:03:32.750Z"
+   "em": "2026-12-26T01:25:06.703Z"
   },
   "mercado.ifix": {
    "ok": true,
-   "em": "2026-12-25T21:03:32.750Z"
+   "em": "2026-12-26T01:25:06.703Z"
   },
   "noticias.g1 Economia": {
    "ok": true,
-   "em": "2026-12-25T21:03:32.750Z",
+   "em": "2026-12-26T01:25:06.703Z",
    "itens": 100
   },
   "noticias.InfoMoney": {
    "ok": true,
-   "em": "2026-12-25T21:03:32.750Z",
+   "em": "2026-12-26T01:25:06.703Z",
    "itens": 10
   },
   "noticias.Google Notícias": {
    "ok": true,
-   "em": "2026-12-25T21:03:32.750Z",
+   "em": "2026-12-26T01:25:06.703Z",
    "itens": 100
   }
  },
@@ -541,7 +541,7 @@
    "ref": "2026-12-23",
    "cot": 1798060620000,
    "var": 0.6281840368796905,
-   "at": "2026-12-25T21:03:32.750Z",
+   "at": "2026-12-26T01:25:06.703Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://finance.yahoo.com/quote/%5EBVSP"
   },
@@ -550,12 +550,36 @@
    "ref": "2026-12-23",
    "cot": 1798060620000,
    "var": null,
-   "at": "2026-12-25T21:03:32.750Z",
+   "at": "2026-12-26T01:25:06.703Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://www.b3.com.br/pt_br/market-data-e-indices/indices/indices-de-segmentos-e-setoriais/indice-de-fundos-de-investimentos-imobiliarios-ifix.htm"
   }
  },
  "noticias": [
+  {
+   "titulo": "Mesmo com ajuste fiscal, dívida pública pode superar 100% do PIB em 2033",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWkRtVGtXMGdic2hOX0V1clp2d0pvcmhNOVZzbW9FUE9DZUdtZXduQzBZcE0wY3p3a1Q3RDJ3OXJkNGFfeVJZV1dZS1NfbkwzcW41MmRrTFBBeUkyZFc5RmhweXNZYm9hOWZ0WFhGcmdXMXJmS1FaRV82c1p4c005cFNraC1jQXJDR1g0Q05lSWdaZGhVLW8xTmFGN1lsX2NwZVdYeE9jUC0zYmc?oc=5",
+   "fonte": "Times Brasil | CNBC",
+   "ts": 1798242000000
+  },
+  {
+   "titulo": "Ibovespa fecha em alta de 0,63%, aos 166.987 pontos, nesta sexta-feira (25/12)",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nVG1sSkgxQUk3RGxtcnRvM2JGZVEtN29jcVlZSWVWN1dFNTlIdXppc210ODBMUWZlVG9nREE0S0ZuRVJXckktRFJOOXRuSm15NFBuejNrMUI5THAxLVJIM202MWUxTEJ4dGln?oc=5",
+   "fonte": "Jovem Pan",
+   "ts": 1798234328000
+  },
+  {
+   "titulo": "Milei diz que prevê 'fim inevitável' da inflação na Argentina",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMWdQSE9yVE1Ld2hHMjFYQ243dDl5a2lTaExYaDloSnFkMlp5YmhITGVaRzI4eG1FZTdzcGVlNkZIYU1ia3FMR1U5RFhibWtGWXBiOGNORjI1VDVKbXhqMU9TUnZ0ZjJOaFJKdTNtck5kRDM5a1k2VTNzZV9LVjk0VGFqRGpHRHNJcWR1UGlMa1d0NWRDOEFRWjdfeFFKTWk5UHktTzJIUzl6YVBmX0c4dg?oc=5",
+   "fonte": "Folha de S.Paulo",
+   "ts": 1798233300000
+  },
+  {
+   "titulo": "Banco do Japão alerta que demanda por inteligência artificial pressiona inflação",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVU5Pa0tzdlp1UDNQY0pjN29OWHJKWUtMOV81dVVTWFlzY0FsNUZkVzFjODdYcHNMUU1DcFA4RUNkdkJlMVBSQkE0aTJ5UERwM09TaVBDajlxQXJJMThxMlM5WDk0MFRTeXhRVHI2VjFPUkVEak9ITEtpQ29mekF5cTAtMEY1bWxyclpxRUhWQVo0UXhVbjNSVFlzVFJTQVU4ZzFLVjBUcVYwUF9oMXdiRzB3aE52QQ?oc=5",
+   "fonte": "Vero Notícias",
+   "ts": 1798233300000
+  },
   {
    "titulo": "Milei prevê o 'fim inevitável' da inflação na Argentina, mas não estabelece prazo",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSUNVSDY2XzRSTWV1SU1IYnBHa2tYZVJqVjBtdnJiaDk4VWtmRGR5YkE0Y0hST3lpQ2doYkpvczh0N1FjTkY2OUlBUGR2N1JzQnVtdWFvMHFWS2ZiX0RybkJOb2RLVkFRcG9mU0pYakhwOEJHdjZZMVpKU1VTM2UzWFllbWpvYWpQMHZDM0JwVFA2dnpXLTZhcmtiTTcteFNuX0k0VE1hTXJXVnhwT1NsTC1YVmdGVFNPRDZ3NlhlNFR3cTRIZTIzSGYwejBFY3FJZHBN0gHiAUFVX3lxTE14MDZVbmNHMXJ4Ry1oakxvRlVkVEJ3WXZieVVUV185c3J4V1ExcDd3X2xKaG5BWlB2TzduU0hWVXpOdnQyR09DNVVTUWpOZnhoSUh3eHMzSjl0SVJZSnd3SUc0elQ3eXQ0QlFfRmtSUC1NbTVoaXZzSG5ReFc0WjZCbm9MTjljNW9WQWplZl9RLXhTRzMtUFJIUlBLNk1HSFRjclhGVnJXa1ZzWXRaQVlFamwzcFVOVWxQbXV1Q2VCYzJpUE5wcTFBN2Q4LVpMbC0wcDhpWVlWU3dnZXVtRFRZZEE?oc=5",
@@ -564,9 +588,15 @@
   },
   {
    "titulo": "Milei prevê o \"fim inevitável\" da inflação na Argentina",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYXdsTFNsNlJUZjlfX0JjOW5ORGVlTjF2UVJ5YVVSaHd6SC12MmxsV0RlbUlrM21La2VSMlEteC1femdhd2FodjFDaFJJbXAyWmJ6aWdHZGpIR3F1Wl9JUlJuaXd6OVNZLWxVamN3SGdGOWc2c0RHV1dxN1RkWHBQOXdfRU9INWczd0VyUzdDY0tGdHh6NzJUWl9YdGRnMWlFbFJWeWRpTDlIcmtRalgxYjFINmh0cjIy?oc=5",
-   "fonte": "UOL Notícias",
-   "ts": 1798225097000
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00SDJwQlRDVUFmWVpmVE9uYWRDWnVabUxra1Jpd3FBVFhkTGRLZWxfejZrYjR1SnlaZ0hhdTBVYjVORGwtUWVaZVJHSW1pZ2VZa0FKNy1FdFdzOVBrTVVIT1dB?oc=5",
+   "fonte": "TradingView",
+   "ts": 1798225101000
+  },
+  {
+   "titulo": "Dólar hoje: siga ao vivo o valor da cotação",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbUZ3czg5dUpfQkh3di1kVWtUNzNBY0hDalBDLVpWWFZUUThlRTlXTUpia1VVRDhERVphSFJYUVVkMHdhUGJwZ0FQVUNueHpJNFF4MzIybHI0aTh4a0NOemRLWkJGZDZqN3ZzZk9RcHlzd2NRUE1tTFJQME1wTHo3c0huMEpnSTI4TUg3Q1R4cEpzWkZLLUdCakllbEN6dE5Xa2hKWnV0VjVTRXhkVV9sS0VwSWQ4UWpxWGxyRmhIdHJvQ0RtMnc?oc=5",
+   "fonte": "GZH",
+   "ts": 1798222434000
   },
   {
    "titulo": "Supremo rejeita ação do PL contra gestão fiscal do governo federal",
@@ -593,12 +623,6 @@
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMWJacFBJZnhjOVY4dThFZURrMlVYRFlSZFJSS2JiMHZhQ2NVWjlrSzNVbktXQlpKM052RmNOLUowd3IyZHpJSUFBdFY1N1k4YXhFYXo5X1pFbm93QlVCMEhhM0lYRkRjeGVWV3NHUW1TSnE4WTU5VlJZcjI4Z0h5LXhhTGZJZ1FoMDhYaTl3RElaNVFlY1pZNVkwYzVTcEJXa0FaNGthd2dObjdsV0tCWjhLbHlMQ1JIMzJwMzlaOTRQQWpWVjEwT01qbmxLUmdRemNiejRhRkMtVlR1Vk9qLWQyNldfeHYySTFPRWNEUdIB_gFBVV95cUxOUjJ1eXpBWVc0ZlF1TlZncS1KdnA5TUczcjg3ZUI4STNsbUNqcVRaVm92M2dpY3VVbkE3OVFRM01DQUlxeFFUNTNSRVpPdWpLd0hlZ1N2M3pqNnF6WlFrX2hlVWoyT3l5R2dTcl9WMHBXZjk0MU92ZG1hSkg4WVNSeWtYMUdWMllGbE9BcWNYQ1dLejRMREJlMVVtbnRndkVHVXZsLUtxVHNubHE5U3JIVHhwZWFaYl9DMWNUamlxeTQ4SHNLRWlxTEFYYmJ0Q1FpWUp0U0pldDVoaFdYY0o3cHkzQlpYcEo3NlcyNkNHQjlwOFFBNDZTU3Zacm8xQQ?oc=5",
    "fonte": "Valor Econômico",
    "ts": 1798212973000
-  },
-  {
-   "titulo": "Dólar hoje: siga ao vivo o valor da cotação",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbUZ3czg5dUpfQkh3di1kVWtUNzNBY0hDalBDLVpWWFZUUThlRTlXTUpia1VVRDhERVphSFJYUVVkMHdhUGJwZ0FQVUNueHpJNFF4MzIybHI0aTh4a0NOemRLWkJGZDZqN3ZzZk9RcHlzd2NRUE1tTFJQME1wTHo3c0huMEpnSTI4TUg3Q1R4cEpzWkZLLUdCakllbEN6dE5Xa2hKWnV0VjVTRXhkVV9sS0VwSWQ4UWpxWGxyRmhIdHJvQ0RtMnc?oc=5",
-   "fonte": "GZH",
-   "ts": 1798209333000
   },
   {
    "titulo": "Ibovespa em 2027 – o peso do capital estrangeiro na Bolsa",
@@ -778,31 +802,6 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLU9qNi1NazZEU0Q4MTRfVUZVbnF4YUNHYUJNQmxjMU5oSGJuekxpNTdWTmxlZFJJaFptTnJmZUxSUGJuNmNlZWdiQUQtX3RQektXWTNFUVh6TEtHOXhaaVVWRHR3aVhWM2JmSnE1SnlxTER6UjNZdFRGTGZBYjJJZFlqX05wVmk1ZlFSODR5cHFVMV9pNDh1M2RHRXh5VHdnTC1lNDZlVEp1dlVEUGYtam5Odw?oc=5",
    "fonte": "Folha de S.Paulo",
    "ts": 1798127160000
-  },
-  {
-   "titulo": "Dólar cai a R$ 5,64 e Bolsa sobe após anúncio da futura equipe econômica",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM1JVeE0zZjAyUFh6S0p3RDNWWGYtQzItcWFZczFGZFlNSF9zSlhtNl9LRW9jeDk3S2VnMmRydzJKQXNscXBRYTQ5bVFkNHlFczliNlR1LWF3RWs5aHR3Y2ViUUpPODVxMy03VlFkbnJYR2d2STBvNEZUOG1Vbzg1THdMOWpIbEZueEFhbjdjS1RhaURfX1BLRVRDSVhzcFBwRGZGYw?oc=5",
-   "fonte": "cenarium",
-   "ts": 1798126882000
-  },
-  {
-   "titulo": "Ações da CSN sobem forte em Nova York após anúncio de acordo para vender ativo",
-   "url": "https://www.infomoney.com.br/mercados/csna3-acoes-da-csn-sobem-forte-em-nova-york-apos-anunciar-acordo-para-vender-ativo/",
-   "fonte": "InfoMoney",
-   "ts": 1798126540000,
-   "resumo": "CSN fechou acordo para vender siderúrgica alemã ao grupo espanhol Megasa"
-  },
-  {
-   "titulo": "FMI saúda aprovação de resgate fiscal na Colômbia",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMHJZMVhSQnJzUUNvbU5HQUVXTEJmbEVyT2Q0N1YzUklySV9mWTNvWXBiSy0zcmRDeHNWeWJGNHNqdUZRMlo0c21Yd1V2aHI0VVc2YW1pNUF1MWNURDRBckJHUXVRT20xaTJNTUlUd2pnOVB4bHItMzdpU1hBcFI4YVdoMzd1RU5DS3k2QTB0ay02QQ?oc=5",
-   "fonte": "BNamericas",
-   "ts": 1798126326000
-  },
-  {
-   "titulo": "Gilmar Mendes rejeita ação do PL sobre gestão fiscal do governo federal",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPODUyRjFiYWQyQndpNnlIRVU4MmYxUDR2akJGVFdiVWREcUdzdGxjWEluM0pVRzZHR3Vrc0xhYllUVUFaY1dOZ1BXYkRncWZReFlfcEF3ZjJLc3RlUWxaWmZxdUZMaGhnVExIQ2xIZ3hHWTh1MEh1N29iSlR5aERyYnhRYksyMFRyQTFiRHFCdDhtNFpSZzA2QllTTktlVWNhZkdJWTNyZXl1eUZCNXFSZjlWRQ?oc=5",
-   "fonte": "Jurinews",
-   "ts": 1798125600000
   }
  ]
 }
