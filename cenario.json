@@ -1,7 +1,246 @@
 {
  "versao": 2,
- "geradoEm": "2026-12-31T17:59:14.210Z",
+ "geradoEm": "2026-12-31T21:40:58.817Z",
  "fontes": {
+  "cdi": {
+   "v": 13.65,
+   "ref": "2026-12-30",
+   "hist": [
+    [
+     "2026-12-02",
+     13.65
+    ],
+    [
+     "2026-12-03",
+     13.65
+    ],
+    [
+     "2026-12-04",
+     13.65
+    ],
+    [
+     "2026-12-07",
+     13.65
+    ],
+    [
+     "2026-12-08",
+     13.65
+    ],
+    [
+     "2026-12-09",
+     13.65
+    ],
+    [
+     "2026-12-10",
+     13.65
+    ],
+    [
+     "2026-12-11",
+     13.65
+    ],
+    [
+     "2026-12-14",
+     13.65
+    ],
+    [
+     "2026-12-15",
+     13.65
+    ],
+    [
+     "2026-12-16",
+     13.65
+    ],
+    [
+     "2026-12-17",
+     13.65
+    ],
+    [
+     "2026-12-18",
+     13.65
+    ],
+    [
+     "2026-12-21",
+     13.65
+    ],
+    [
+     "2026-12-22",
+     13.65
+    ],
+    [
+     "2026-12-23",
+     13.65
+    ],
+    [
+     "2026-12-24",
+     13.65
+    ],
+    [
+     "2026-12-28",
+     13.65
+    ],
+    [
+     "2026-12-29",
+     13.65
+    ],
+    [
+     "2026-12-30",
+     13.65
+    ]
+   ],
+   "at": "2026-12-31T21:40:58.817Z",
+   "fonte": "Banco Central · SGS 4389",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicotaxasjuros"
+  },
+  "dolarBcb": {
+   "v": 5.6768,
+   "ref": "2026-12-31",
+   "hist": [
+    [
+     "2026-12-03",
+     5.6065
+    ],
+    [
+     "2026-12-04",
+     5.6934
+    ],
+    [
+     "2026-12-07",
+     5.6706
+    ],
+    [
+     "2026-12-08",
+     5.7726
+    ],
+    [
+     "2026-12-09",
+     5.6853
+    ],
+    [
+     "2026-12-10",
+     5.7344
+    ],
+    [
+     "2026-12-11",
+     5.7407
+    ],
+    [
+     "2026-12-14",
+     5.7686
+    ],
+    [
+     "2026-12-15",
+     5.7868
+    ],
+    [
+     "2026-12-16",
+     5.7691
+    ],
+    [
+     "2026-12-17",
+     5.7256
+    ],
+    [
+     "2026-12-18",
+     5.6807
+    ],
+    [
+     "2026-12-21",
+     5.6759
+    ],
+    [
+     "2026-12-22",
+     5.6635
+    ],
+    [
+     "2026-12-23",
+     5.6568
+    ],
+    [
+     "2026-12-24",
+     5.6779
+    ],
+    [
+     "2026-12-28",
+     5.6691
+    ],
+    [
+     "2026-12-29",
+     5.6797
+    ],
+    [
+     "2026-12-30",
+     5.6768
+    ],
+    [
+     "2026-12-31",
+     5.6768
+    ]
+   ],
+   "at": "2026-12-31T21:40:58.817Z",
+   "fonte": "Banco Central · SGS 1",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
+  },
+  "ipca12": {
+   "v": 4.82,
+   "ref": "2026-11",
+   "hist": [
+    [
+     "2025-11",
+     4.46
+    ],
+    [
+     "2025-12",
+     4.26
+    ],
+    [
+     "2026-01",
+     4.44
+    ],
+    [
+     "2026-02",
+     3.81
+    ],
+    [
+     "2026-03",
+     4.14
+    ],
+    [
+     "2026-04",
+     4.39
+    ],
+    [
+     "2026-05",
+     4.72
+    ],
+    [
+     "2026-06",
+     4.64
+    ],
+    [
+     "2026-07",
+     4.44
+    ],
+    [
+     "2026-08",
+     4.22
+    ],
+    [
+     "2026-09",
+     4.58
+    ],
+    [
+     "2026-10",
+     4.63
+    ],
+    [
+     "2026-11",
+     4.82
+    ]
+   ],
+   "at": "2026-12-31T21:40:58.817Z",
+   "fonte": "IBGE via Banco Central · SGS 13522",
+   "url": "https://www.ibge.gov.br/explica/inflacao.php"
+  },
   "selic": {
    "v": 13.75,
    "ref": "2026-12-31",
@@ -132,159 +371,9 @@
      13.75
     ]
    ],
-   "at": "2026-12-31T17:59:14.210Z",
+   "at": "2026-12-31T21:40:58.817Z",
    "fonte": "Banco Central · SGS 432",
    "url": "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
-  },
-  "cdi": {
-   "v": 13.65,
-   "ref": "2026-12-30",
-   "hist": [
-    [
-     "2026-12-02",
-     13.65
-    ],
-    [
-     "2026-12-03",
-     13.65
-    ],
-    [
-     "2026-12-04",
-     13.65
-    ],
-    [
-     "2026-12-07",
-     13.65
-    ],
-    [
-     "2026-12-08",
-     13.65
-    ],
-    [
-     "2026-12-09",
-     13.65
-    ],
-    [
-     "2026-12-10",
-     13.65
-    ],
-    [
-     "2026-12-11",
-     13.65
-    ],
-    [
-     "2026-12-14",
-     13.65
-    ],
-    [
-     "2026-12-15",
-     13.65
-    ],
-    [
-     "2026-12-16",
-     13.65
-    ],
-    [
-     "2026-12-17",
-     13.65
-    ],
-    [
-     "2026-12-18",
-     13.65
-    ],
-    [
-     "2026-12-21",
-     13.65
-    ],
-    [
-     "2026-12-22",
-     13.65
-    ],
-    [
-     "2026-12-23",
-     13.65
-    ],
-    [
-     "2026-12-24",
-     13.65
-    ],
-    [
-     "2026-12-28",
-     13.65
-    ],
-    [
-     "2026-12-29",
-     13.65
-    ],
-    [
-     "2026-12-30",
-     13.65
-    ]
-   ],
-   "at": "2026-12-31T17:59:14.210Z",
-   "fonte": "Banco Central · SGS 4389",
-   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicotaxasjuros"
-  },
-  "ipca12": {
-   "v": 4.82,
-   "ref": "2026-11",
-   "hist": [
-    [
-     "2025-11",
-     4.46
-    ],
-    [
-     "2025-12",
-     4.26
-    ],
-    [
-     "2026-01",
-     4.44
-    ],
-    [
-     "2026-02",
-     3.81
-    ],
-    [
-     "2026-03",
-     4.14
-    ],
-    [
-     "2026-04",
-     4.39
-    ],
-    [
-     "2026-05",
-     4.72
-    ],
-    [
-     "2026-06",
-     4.64
-    ],
-    [
-     "2026-07",
-     4.44
-    ],
-    [
-     "2026-08",
-     4.22
-    ],
-    [
-     "2026-09",
-     4.58
-    ],
-    [
-     "2026-10",
-     4.63
-    ],
-    [
-     "2026-11",
-     4.82
-    ]
-   ],
-   "at": "2026-12-31T17:59:14.210Z",
-   "fonte": "IBGE via Banco Central · SGS 13522",
-   "url": "https://www.ibge.gov.br/explica/inflacao.php"
   },
   "ipcaMes": {
    "v": 0.36,
@@ -343,98 +432,9 @@
      0.36
     ]
    ],
-   "at": "2026-12-31T17:59:14.210Z",
+   "at": "2026-12-31T21:40:58.817Z",
    "fonte": "IBGE via Banco Central · SGS 433",
    "url": "https://www.ibge.gov.br/explica/inflacao.php"
-  },
-  "dolarBcb": {
-   "v": 5.6768,
-   "ref": "2026-12-31",
-   "hist": [
-    [
-     "2026-12-03",
-     5.6065
-    ],
-    [
-     "2026-12-04",
-     5.6934
-    ],
-    [
-     "2026-12-07",
-     5.6706
-    ],
-    [
-     "2026-12-08",
-     5.7726
-    ],
-    [
-     "2026-12-09",
-     5.6853
-    ],
-    [
-     "2026-12-10",
-     5.7344
-    ],
-    [
-     "2026-12-11",
-     5.7407
-    ],
-    [
-     "2026-12-14",
-     5.7686
-    ],
-    [
-     "2026-12-15",
-     5.7868
-    ],
-    [
-     "2026-12-16",
-     5.7691
-    ],
-    [
-     "2026-12-17",
-     5.7256
-    ],
-    [
-     "2026-12-18",
-     5.6807
-    ],
-    [
-     "2026-12-21",
-     5.6759
-    ],
-    [
-     "2026-12-22",
-     5.6635
-    ],
-    [
-     "2026-12-23",
-     5.6568
-    ],
-    [
-     "2026-12-24",
-     5.6779
-    ],
-    [
-     "2026-12-28",
-     5.6691
-    ],
-    [
-     "2026-12-29",
-     5.6797
-    ],
-    [
-     "2026-12-30",
-     5.6768
-    ],
-    [
-     "2026-12-31",
-     5.6768
-    ]
-   ],
-   "at": "2026-12-31T17:59:14.210Z",
-   "fonte": "Banco Central · SGS 1",
-   "url": "https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes"
   },
   "focusIpca": {
    "v": 5.2133,
@@ -448,7 +448,7 @@
     "v": 5.3818
    },
    "ano": 2026,
-   "at": "2026-12-31T17:59:14.210Z",
+   "at": "2026-12-31T21:40:58.817Z",
    "fonte": "Banco Central · Boletim Focus",
    "url": "https://www.bcb.gov.br/publicacoes/focus"
   },
@@ -464,74 +464,74 @@
     "v": 12.75
    },
    "ano": 2026,
-   "at": "2026-12-31T17:59:14.210Z",
+   "at": "2026-12-31T21:40:58.817Z",
    "fonte": "Banco Central · Boletim Focus",
    "url": "https://www.bcb.gov.br/publicacoes/focus"
   }
  },
  "estado": {
-  "selic": {
-   "ok": true,
-   "em": "2026-12-31T17:59:14.210Z",
-   "ms": 405
-  },
   "cdi": {
    "ok": true,
-   "em": "2026-12-31T17:59:14.210Z",
-   "ms": 742
-  },
-  "ipca12": {
-   "ok": true,
-   "em": "2026-12-31T17:59:14.210Z",
-   "ms": 835
-  },
-  "ipcaMes": {
-   "ok": true,
-   "em": "2026-12-31T17:59:14.210Z",
-   "ms": 870
+   "em": "2026-12-31T21:40:58.817Z",
+   "ms": 361
   },
   "dolarBcb": {
    "ok": true,
-   "em": "2026-12-31T17:59:14.210Z",
-   "ms": 1022
+   "em": "2026-12-31T21:40:58.817Z",
+   "ms": 479
+  },
+  "ipca12": {
+   "ok": true,
+   "em": "2026-12-31T21:40:58.817Z",
+   "ms": 761
+  },
+  "selic": {
+   "ok": true,
+   "em": "2026-12-31T21:40:58.817Z",
+   "ms": 824
+  },
+  "ipcaMes": {
+   "ok": true,
+   "em": "2026-12-31T21:40:58.817Z",
+   "ms": 823
   },
   "focusIpca": {
    "ok": true,
-   "em": "2026-12-31T17:59:14.210Z",
-   "ms": 1094
+   "em": "2026-12-31T21:40:58.817Z",
+   "ms": 984
   },
   "focusSelic": {
    "ok": true,
-   "em": "2026-12-31T17:59:14.210Z",
-   "ms": 1187
+   "em": "2026-12-31T21:40:58.817Z",
+   "ms": 1141
   },
   "dolar": {
    "ok": false,
-   "em": "2026-12-31T17:59:14.210Z",
+   "em": "2026-12-31T21:40:58.817Z",
    "erro": "HTTP 429 (2 tentativas)",
-   "ms": 5663
+   "ms": 5553
   },
   "mercado.ibov": {
    "ok": true,
-   "em": "2026-12-31T17:59:14.210Z"
+   "em": "2026-12-31T21:40:58.817Z"
   },
   "mercado.ifix": {
    "ok": true,
-   "em": "2026-12-31T17:59:14.210Z"
+   "em": "2026-12-31T21:40:58.817Z"
   },
   "noticias.g1 Economia": {
    "ok": true,
-   "em": "2026-12-31T17:59:14.210Z",
+   "em": "2026-12-31T21:40:58.817Z",
    "itens": 100
   },
   "noticias.InfoMoney": {
    "ok": true,
-   "em": "2026-12-31T17:59:14.210Z",
+   "em": "2026-12-31T21:40:58.817Z",
    "itens": 10
   },
   "noticias.Google Notícias": {
    "ok": true,
-   "em": "2026-12-31T17:59:14.210Z",
+   "em": "2026-12-31T21:40:58.817Z",
    "itens": 100
   }
  },
@@ -541,7 +541,7 @@
    "ref": "2026-12-30",
    "cot": 1798665600000,
    "var": -0.07189775598157923,
-   "at": "2026-12-31T17:59:14.210Z",
+   "at": "2026-12-31T21:40:58.817Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://finance.yahoo.com/quote/%5EBVSP"
   },
@@ -550,12 +550,32 @@
    "ref": "2026-12-30",
    "cot": 1798665600000,
    "var": null,
-   "at": "2026-12-31T17:59:14.210Z",
+   "at": "2026-12-31T21:40:58.817Z",
    "fonte": "Yahoo Finance (não oficial, indicativo)",
    "url": "https://www.b3.com.br/pt_br/market-data-e-indices/indices/indices-de-segmentos-e-setoriais/indice-de-fundos-de-investimentos-imobiliarios-ifix.htm"
   }
  },
  "noticias": [
+  {
+   "titulo": "Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027",
+   "url": "https://www.infomoney.com.br/politica/governo-de-sao-paulo-sanciona-orcamento-de-r-4112-bilhoes-para-2027/",
+   "fonte": "InfoMoney",
+   "ts": 1798751280000,
+   "resumo": "Legislação estima as receitas e prevê despesas de R$ 411,2 bilhões"
+  },
+  {
+   "titulo": "Saiba qual renda fixa no Tesouro Direto pagou mais de 14% em 2026",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlNyTm90RWRtcmtmaS1McmxrMUtBblpmRlZnM19rQ09kQ1l4cHY2UWxPWHFwTlBkMlk4S2hIZFBxX1JOOHFoMDVPZ21FQVVERXNKOGJoV0pTQzBIY0ZxQmRjMjBKcHptLVR5Y1dKTjlkSXR3blVudWtZZXRwRWtUbURTMFM0Wmd5TE5laUpHOEtoQkRTNS1XN2x1bWVvSHBYRk5lU3FmOVZHOERwcnfSAbMBQVVfeXFMTWRwcGNwcV9FcE55QUNZV1NidE1VdzBNRGF4WG95ZFpzblZPLTNVUjBBS3A0UzJ1SzNYTlo4SF83M3dNeXJYaV85Wmpmb0FTa2plYUhYTERTbUl1b0hjWTlnVnA0cU1jenR6cmtsdGVUdHZ2MFpvdGh2VFFKM3pXLTNOSV9tSi1OeWxXN0Via19zMlotQV9WM3pwZ2pKdzRkQzIwQ0cwdFhxV0dTNWlxX2c4R0k?oc=5",
+   "fonte": "Investidor10",
+   "ts": 1798741740000
+  },
+  {
+   "titulo": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
+   "url": "https://www.infomoney.com.br/mercados/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil/",
+   "fonte": "InfoMoney",
+   "ts": 1798741620000,
+   "resumo": "Aberturas ocorrem após a conclusão das negociações sanitárias e fitossanitárias pelo governo brasileiro"
+  },
   {
    "titulo": "Boletim Cambial 2026: como Dólar, Euro, Libra e outras moedas fecharam o ano",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpYU9Ua1ZIUFlQN2VtN2M1dGk0WS1VYTdqbVNMT3ZUSE5ySDBadWJqS3Ziei1wekxybVRpdnZPQzVUYkhSZnp3bjZzYzBPLWk3V3ZIZHRhXzk?oc=5",
@@ -633,7 +653,7 @@
    "titulo": "Inflação na RMF acumula alta de 5,04% até novembro",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sNFBYa0N1V1p5VXR6NnRQRjhpS2FBQnN1b0FVdHhwaFpvdlZqYktnWUY3QzdIZFBUcW5TTUl4SmVVazQ3LTVTcmxvZXh5UG4wcVRiSTZYd2ZtWXhiOFZ4N0NzRzBnNzhMNDRFU3M1M3p3ZDNH?oc=5",
    "fonte": "TrendsCE",
-   "ts": 1798722104000
+   "ts": 1798722074000
   },
   {
    "titulo": "Como o ajuste fiscal influencia os juros e os investimentos?",
@@ -779,26 +799,6 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY3JMdWY2SUw3LUFlb0lURE9sajgyQ0xxVUxOc2lGNkU3V0RfZ1BLdlI2SmI5aXhZSV9FZi1lcnV4ejF4OTNsVjFzYXVTaDZnTEU4T1JrNHBjLThIN0VDcFM1eGRTa2FMMGlZS1ZnQ1ZMRHpBaVRyYzdobVdkT1RnUmRURmJxR1FfOHdObg?oc=5",
    "fonte": "Secretaria de Estado de Economia",
    "ts": 1798671960000
-  },
-  {
-   "titulo": "Ibovespa sobe 4,3% em 2026, mas 44 ações do índice acumulam queda",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RVW9lZzU2cGpGTE5OY3JSTHc4VExHQmNIR2pGZnozc2wyRXNSNTJKVEkxWDJiZVUxS293WDlfQk9ZUmFkWndMcDAzYzFvMGtOWEVNR1d6dGJMb2VyMFhoMUQ5LTk4VEtrVEVF?oc=5",
-   "fonte": "Exame",
-   "ts": 1798671294000
-  },
-  {
-   "titulo": "Petrobras prorroga crédito de R$ 2,35 bi à Braskem até março de 2027",
-   "url": "https://www.infomoney.com.br/mercados/petrobras-prorroga-credito-de-r-235-bi-a-braskem-ate-marco-de-2027/",
-   "fonte": "InfoMoney",
-   "ts": 1798670828000,
-   "resumo": "Limite para compra de matérias-primas com pagamento em 30 dias havia sido ampliado em agosto, de R$ 350 milhões para R$ 2,35 bilhões"
-  },
-  {
-   "titulo": "Só 10 ações sobem em dezembro e 7 caem mais de 14%: os destaques do mês no Ibovespa",
-   "url": "https://www.infomoney.com.br/mercados/so-10-acoes-sobem-em-dezembro-e-7-caem-mais-de-14-os-destaques-do-mes-no-ibovespa/",
-   "fonte": "InfoMoney",
-   "ts": 1798669684000,
-   "resumo": "O índice brasileiro terminou o último pregão de 2026 com queda de 0,07%, a 168.104,04 pontos, mas com alta de 4,3% no acumulado do ano"
   }
  ]
 }
